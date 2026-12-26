@@ -1,0 +1,80 @@
+{
+  "name": "Katapull",
+  "title": "Katapull unified architecture",
+  "description": "A commerce software group seen product by product: the group hub and its eight platforms, which bricks of one platform rely on another, and which customers they share. There is no portfolio view and no evidence.",
+  "disclaimer": "Illustrative. Independent models built from public sources, not Katapull's own architecture. A link says what public pages document or what we inferred; the choice of bricks at each end is our reading.",
+  "views": [
+    {
+      "id": "hub",
+      "type": "product",
+      "title": "Commerce Hub",
+      "scope": "The group as a whole: the customers the platforms share, with one summary brick per platform.",
+      "project": "../productscape-examples",
+      "domain": "katapull-group/katapull-commerce-hub"
+    },
+    {
+      "id": "highbiza",
+      "type": "product",
+      "title": "Highbiza",
+      "scope": "Own webshops for wholesalers, technical wholesalers, retailers and jewellers.",
+      "project": "../productscape-examples",
+      "domain": "katapull-group/b2b-wholesale-ecommerce-platform"
+    },
+    {
+      "id": "effectconnect",
+      "type": "product",
+      "title": "EffectConnect",
+      "scope": "Selling through 50+ European marketplaces.",
+      "project": "../productscape-examples",
+      "domain": "katapull-group/marketplace-channel-integration-platform"
+    },
+    {
+      "id": "vendit",
+      "type": "product",
+      "title": "Vendit",
+      "scope": "Till, stock and store management for specialty retailers and chains.",
+      "project": "../productscape-examples",
+      "domain": "katapull-group/retail-pos-and-store-management-platform"
+    },
+    {
+      "id": "logic4",
+      "type": "product",
+      "title": "Logic4",
+      "scope": "Webshop and ERP in one system for trading companies.",
+      "project": "../productscape-examples",
+      "domain": "katapull-group/omnichannel-commerce-erp-platform"
+    },
+    {
+      "id": "transus",
+      "type": "product",
+      "title": "Transus",
+      "scope": "EDI and e-invoicing between suppliers and retailers.",
+      "project": "../productscape-examples",
+      "domain": "katapull-group/edi-and-b2b-document-exchange-platform"
+    },
+    {
+      "id": "picqer",
+      "type": "product",
+      "title": "Picqer",
+      "scope": "Warehouse management for online stores, wholesalers and fulfilment companies.",
+      "project": "../productscape-examples",
+      "domain": "katapull-group/warehouse-management-and-fulfilment-platform"
+    },
+    {
+      "id": "deliverymatch",
+      "type": "product",
+      "title": "DeliveryMatch",
+      "scope": "Shipping, carrier selection and tracking.",
+      "project": "../productscape-examples",
+      "domain": "katapull-group/shipping-and-carrier-management-platform"
+    },
+    {
+      "id": "returnista",
+      "type": "product",
+      "title": "Returnista",
+      "scope": "Returns portal, exchanges and refunds.",
+      "project": "../productscape-examples",
+      "domain": "katapull-group/ecommerce-returns-management-platform"
+    }
+  ]
+}

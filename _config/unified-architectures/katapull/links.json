@@ -1,0 +1,328 @@
+{
+  "description": "Links between the nine Katapull product views, from the integration evidence and the persona mapping in the hub's DOMAIN.md. Confidence of uses links: high = documented; medium = partner listing, or stated by one side while the other side shows none; low = inferred. same-as links follow the hub's merged personas, except where one persona merges several of one platform (Vendit ownr, chnr and rsoh in rtlr) or one platform persona is in two of them (DeliveryMatch whsl is linked to opsl, not to supb). The hub's inferred bricks (hubc, hubv) have no links.",
+  "brickLinks": [],
+  "productLinks": [],
+  "dataLinks": [],
+  "customerLinks": [],
+  "viewLinks": [
+    {
+      "type": "uses",
+      "from": "highbiza:brick/erpi",
+      "to": "vendit:brick/hbzc",
+      "confidence": "high",
+      "note": "Documented: Highbiza webshops sync articles, stock and orders with Vendit."
+    },
+    {
+      "type": "uses",
+      "from": "highbiza:brick/erpi",
+      "to": "logic4:brick/apig",
+      "confidence": "medium",
+      "note": "Highbiza lists Logic4 as an ERP integration; the Logic4 model found no documented connector."
+    },
+    {
+      "type": "uses",
+      "from": "highbiza:brick/mkti",
+      "to": "effectconnect:brick/erpi",
+      "confidence": "high",
+      "note": "Documented: EffectConnect is Highbiza's marketplace integrator."
+    },
+    {
+      "type": "uses",
+      "from": "highbiza:brick/shpo",
+      "to": "deliverymatch:brick/ktpl",
+      "confidence": "high",
+      "note": "Documented: DeliveryMatch is a Highbiza carrier integration and publishes a Highbiza page."
+    },
+    {
+      "type": "uses",
+      "from": "vendit:brick/mrkt",
+      "to": "effectconnect:brick/erpi",
+      "confidence": "high",
+      "note": "Documented: the Vendit marketplace module syncs stock, prices and content, and imports orders, through EffectConnect."
+    },
+    {
+      "type": "uses",
+      "from": "vendit:brick/ship",
+      "to": "deliverymatch:brick/ktpl",
+      "confidence": "high",
+      "note": "Documented: labels and shipment announcement from Vendit."
+    },
+    {
+      "type": "uses",
+      "from": "vendit:brick/supi",
+      "to": "transus:brick/kpch",
+      "confidence": "high",
+      "note": "Documented: Transus EDI is coupled with Vendit for supplier ordering."
+    },
+    {
+      "type": "uses",
+      "from": "vendit:brick/retn",
+      "to": "returnista:brick/erpw",
+      "confidence": "medium",
+      "note": "Partner listing only: how deep the integration goes is not documented."
+    },
+    {
+      "type": "uses",
+      "from": "logic4:brick/mkpl",
+      "to": "effectconnect:brick/erpi",
+      "confidence": "high",
+      "note": "Documented: order export with payment ledger IDs, shipping-method and VAT mapping."
+    },
+    {
+      "type": "uses",
+      "from": "logic4:brick/ship",
+      "to": "deliverymatch:brick/ktpl",
+      "confidence": "medium",
+      "note": "DeliveryMatch says Logic4 is coupled; no connector page was found on the Logic4 side."
+    },
+    {
+      "type": "uses",
+      "from": "logic4:brick/edig",
+      "to": "transus:brick/kpch",
+      "confidence": "low",
+      "note": "Inferred: Logic4 lists EDI integrations and Transus lists Logic4 as a partner. Is there a real connector?"
+    },
+    {
+      "type": "uses",
+      "from": "logic4:brick/apig",
+      "to": "picqer:brick/ktpl",
+      "confidence": "low",
+      "note": "Inferred: Katapull positions Picqer as the warehouse step-up for Logic4 customers. No connector was found."
+    },
+    {
+      "type": "uses",
+      "from": "transus:brick/kpch",
+      "to": "picqer:brick/ktpl",
+      "confidence": "medium",
+      "note": "Partner listing only: the retailer order and despatch advice flows are assumed."
+    },
+    {
+      "type": "uses",
+      "from": "picqer:brick/ship",
+      "to": "deliverymatch:brick/ktpl",
+      "confidence": "high",
+      "note": "Documented on both sites: shipments created in Picqer get DeliveryMatch carrier selection and labels."
+    },
+    {
+      "type": "uses",
+      "from": "deliverymatch:brick/ordi",
+      "to": "effectconnect:brick/embd",
+      "confidence": "high",
+      "note": "Documented: DeliveryMatch is the reference partner for EffectConnect Embedded Integrations."
+    },
+    {
+      "type": "uses",
+      "from": "deliverymatch:brick/ktpl",
+      "to": "transus:brick/kpch",
+      "confidence": "high",
+      "note": "Documented: Transus exchanges orders, packing slips and invoices while DeliveryMatch handles carriers and labels."
+    },
+    {
+      "type": "uses",
+      "from": "returnista:brick/erpw",
+      "to": "picqer:brick/retu",
+      "confidence": "high",
+      "note": "Documented: returns are pre-registered in Picqer, then scanned and restocked there."
+    },
+    {
+      "type": "uses",
+      "from": "returnista:brick/rlbl",
+      "to": "deliverymatch:brick/retn",
+      "confidence": "medium",
+      "note": "DeliveryMatch says it handles return transport for Returnista; Returnista's own integrations page does not list it."
+    },
+    {
+      "type": "uses",
+      "from": "returnista:brick/erpw",
+      "to": "logic4:brick/rtrn",
+      "confidence": "low",
+      "note": "Inferred from the group positioning: refund and credit sync with Logic4. No connector was found."
+    },
+    {
+      "type": "same-as",
+      "from": "hub:customer/twow",
+      "to": "highbiza:customer/ownr"
+    },
+    {
+      "type": "same-as",
+      "from": "hub:customer/twow",
+      "to": "logic4:customer/ownr"
+    },
+    {
+      "type": "same-as",
+      "from": "hub:customer/twow",
+      "to": "effectconnect:customer/mown"
+    },
+    {
+      "type": "same-as",
+      "from": "hub:customer/twow",
+      "to": "returnista:customer/eown"
+    },
+    {
+      "type": "same-as",
+      "from": "hub:customer/twow",
+      "to": "picqer:customer/wsop"
+    },
+    {
+      "type": "same-as",
+      "from": "hub:customer/ecmm",
+      "to": "highbiza:customer/ecom"
+    },
+    {
+      "type": "same-as",
+      "from": "hub:customer/ecmm",
+      "to": "logic4:customer/ecom"
+    },
+    {
+      "type": "same-as",
+      "from": "hub:customer/ecmm",
+      "to": "effectconnect:customer/mmgr"
+    },
+    {
+      "type": "same-as",
+      "from": "hub:customer/ecmm",
+      "to": "returnista:customer/ecan"
+    },
+    {
+      "type": "same-as",
+      "from": "hub:customer/ecmm",
+      "to": "deliverymatch:customer/ecom"
+    },
+    {
+      "type": "same-as",
+      "from": "hub:customer/opsl",
+      "to": "picqer:customer/whmg"
+    },
+    {
+      "type": "same-as",
+      "from": "hub:customer/opsl",
+      "to": "logic4:customer/whse"
+    },
+    {
+      "type": "same-as",
+      "from": "hub:customer/opsl",
+      "to": "effectconnect:customer/mops"
+    },
+    {
+      "type": "same-as",
+      "from": "hub:customer/opsl",
+      "to": "returnista:customer/rops"
+    },
+    {
+      "type": "same-as",
+      "from": "hub:customer/opsl",
+      "to": "deliverymatch:customer/whsl"
+    },
+    {
+      "type": "same-as",
+      "from": "hub:customer/itin",
+      "to": "highbiza:customer/itop"
+    },
+    {
+      "type": "same-as",
+      "from": "hub:customer/itin",
+      "to": "transus:customer/itmg"
+    },
+    {
+      "type": "same-as",
+      "from": "hub:customer/itin",
+      "to": "effectconnect:customer/itld"
+    },
+    {
+      "type": "same-as",
+      "from": "hub:customer/fico",
+      "to": "logic4:customer/fina"
+    },
+    {
+      "type": "same-as",
+      "from": "hub:customer/fico",
+      "to": "transus:customer/sfin"
+    },
+    {
+      "type": "same-as",
+      "from": "hub:customer/rtlr",
+      "to": "logic4:customer/stor"
+    },
+    {
+      "type": "same-as",
+      "from": "hub:customer/supb",
+      "to": "transus:customer/sord"
+    },
+    {
+      "type": "same-as",
+      "from": "hub:customer/supb",
+      "to": "vendit:customer/supl"
+    },
+    {
+      "type": "same-as",
+      "from": "hub:customer/supb",
+      "to": "effectconnect:customer/brnd"
+    },
+    {
+      "type": "same-as",
+      "from": "hub:customer/tpls",
+      "to": "picqer:customer/fulf"
+    },
+    {
+      "type": "same-as",
+      "from": "hub:customer/tpls",
+      "to": "deliverymatch:customer/tpls"
+    },
+    {
+      "type": "same-as",
+      "from": "hub:customer/tpls",
+      "to": "returnista:customer/fulp"
+    },
+    {
+      "type": "same-as",
+      "from": "hub:customer/fcln",
+      "to": "picqer:customer/fcli"
+    },
+    {
+      "type": "same-as",
+      "from": "hub:customer/sipt",
+      "to": "effectconnect:customer/sasp"
+    },
+    {
+      "type": "same-as",
+      "from": "hub:customer/sipt",
+      "to": "deliverymatch:customer/swpt"
+    },
+    {
+      "type": "same-as",
+      "from": "hub:customer/sipt",
+      "to": "picqer:customer/ptnr"
+    },
+    {
+      "type": "same-as",
+      "from": "hub:customer/sipt",
+      "to": "transus:customer/impl"
+    },
+    {
+      "type": "same-as",
+      "from": "hub:customer/shpr",
+      "to": "highbiza:customer/cons"
+    },
+    {
+      "type": "same-as",
+      "from": "hub:customer/shpr",
+      "to": "returnista:customer/shpr"
+    },
+    {
+      "type": "same-as",
+      "from": "hub:customer/shpr",
+      "to": "deliverymatch:customer/rcpt"
+    },
+    {
+      "type": "same-as",
+      "from": "hub:customer/shpr",
+      "to": "vendit:customer/shop"
+    },
+    {
+      "type": "same-as",
+      "from": "hub:customer/trdb",
+      "to": "highbiza:customer/pbuy"
+    }
+  ],
+  "rules": {}
+}

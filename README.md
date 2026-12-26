@@ -10,6 +10,7 @@ previously called `org-atlas-examples`.
 | --- | --- |
 | [Odido](_config/unified-architectures/odido/architecture.json) | The illustrative Odido product view and portfolio view, linked, with synthetic evidence |
 | [BUX](_config/unified-architectures/bux/architecture.json) | The illustrative BUX product view and portfolio view (a neobroker moving onto ABN AMRO group platforms), linked, with synthetic evidence |
+| [Katapull](_config/unified-architectures/katapull/architecture.json) | Nine product views of a commerce software group, with no portfolio view: which platform relies on which, and which customers they share. No evidence |
 
 ## Build
 
@@ -36,7 +37,7 @@ still load, but the address bar cannot follow navigation inside them.
 
 ## The evidence is synthetic
 
-Each example has its own generator in `tools/synthetic-evidence/`:
+Odido and BUX each have their own generator in `tools/synthetic-evidence/`:
 `generate_odido_evidence.py` and `generate_bux_evidence.py`. Each generator:
 
 - reads the portfolio view's sources from `../ea-examples` and the links from
