@@ -19,7 +19,7 @@ planted findings so the reconciliation view has something to show:
 - applications with no observed footprint at all
 
 People data is aggregated to organization units; there are no individual records.
-Run from the org-atlas-examples root: python3 tools/synthetic-evidence/generate_bux_evidence.py
+Run from the unified-architecture-examples root: python3 tools/synthetic-evidence/generate_bux_evidence.py
 """
 import datetime
 import json
