@@ -1,8 +1,8 @@
 {
   "name": "Adobe",
   "title": "Adobe unified architecture",
-  "description": "Adobe for large companies, seen family by family: the enterprise view and its four product families, which bricks of one family rely on another, and which customers they share. There is no portfolio view and no evidence.",
-  "disclaimer": "Illustrative. Independent models built from public sources, not Adobe's own architecture. A link says what the source models document, announce or infer; the choice of bricks at each end is often our reading.",
+  "description": "Adobe for large companies seen two ways: five product views (the enterprise view and its four product families) and one portfolio view of the platforms and shared services behind them. The links show which bricks of one family rely on another, which applications each brick runs on, and where the plan for one shared foundation asks a product family to change. There is no evidence.",
+  "disclaimer": "Illustrative. Independent models, not Adobe's own architecture. The product views are built from public sources; the portfolio view was written after them and its internal systems, ratings, plans and dates are invented. Links are judgment calls, and agreement between the views is not independent confirmation.",
   "views": [
     {
       "id": "enterprise",
@@ -43,6 +43,14 @@
       "scope": "CX Enterprise Coworker, Brand Intelligence and Brand Visibility.",
       "project": "../productscape-examples",
       "domain": "adobe/adobe-agentic-and-brand-intelligence"
+    },
+    {
+      "id": "portfolio",
+      "type": "portfolio",
+      "title": "Adobe Portfolio",
+      "scope": "The product platforms, the services they share and the corporate systems around them, with a plan for one shared foundation.",
+      "project": "../ea-examples",
+      "architecture": "software/adobe"
     }
   ]
 }

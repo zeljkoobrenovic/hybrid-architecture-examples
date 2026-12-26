@@ -11,7 +11,7 @@ previously called `org-atlas-examples`.
 | [Odido](_config/unified-architectures/odido/architecture.json) | The illustrative Odido product view and portfolio view, linked, with synthetic evidence |
 | [BUX](_config/unified-architectures/bux/architecture.json) | The illustrative BUX product view, BUX portfolio view and ABN AMRO group portfolio view: a neobroker moving onto group platforms that are changing themselves. Linked, with synthetic evidence |
 | [Katapull](_config/unified-architectures/katapull/architecture.json) | Nine product views of a commerce software group, with no portfolio view: which platform relies on which, and which customers they share. No evidence |
-| [Adobe](_config/unified-architectures/adobe/architecture.json) | Five product views: Adobe for large companies and its four product families, with no portfolio view. Which family relies on which, and which customers they share. No evidence |
+| [Adobe](_config/unified-architectures/adobe/architecture.json) | Five product views (Adobe for large companies and its four product families) and one illustrative portfolio view: which family relies on which, and what a plan for one shared foundation asks of each. No evidence |
 
 ## Build
 

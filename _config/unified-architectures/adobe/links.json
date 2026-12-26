@@ -1,9 +1,2956 @@
 {
-  "description": "Links between the five Adobe product views, from the external systems recorded on each family's bricks and the persona table and product connections in the enterprise view's DOMAIN.md. Confidence of uses links: high = the enterprise view calls the connection documented; medium = recorded by a family, but inferred or not listed by the enterprise view; low = announced, inferred only, or undocumented. The enterprise view's summary bricks are not linked to the bricks they summarise, because a summary is not the same thing as one of its parts; only its two shared bricks (heid, hedv) are linked. Connections inside one family are left to that family's productscape. The source models show no Acrobat Sign link to Experience Platform or Coworker, so there is none here.",
-  "brickLinks": [],
-  "productLinks": [],
-  "dataLinks": [],
-  "customerLinks": [],
+  "description": "Links between the five Adobe product views, and from them to the Adobe portfolio view. Links between product views come from the external systems recorded on each family's bricks and the persona table and product connections in the enterprise view's DOMAIN.md. Confidence of uses links: high = the enterprise view calls the connection documented; medium = recorded by a family, but inferred or not listed by the enterprise view; low = announced, inferred only, or undocumented. The enterprise view's summary bricks are not linked to the bricks they summarise, because a summary is not the same thing as one of its parts; only its two shared bricks (heid, hedv) are linked. Connections inside one family are left to that family's productscape. The source models show no Acrobat Sign link to Experience Platform or Coworker, so there is none here. Links to the portfolio view: high = the application is the named product the brick belongs to; medium = a reading of which shared or internal system is involved; low = the sources do not settle it. The portfolio view was written after the product views, so these links are easier to make than they would be between two independent models.",
+  "brickLinks": [
+    {
+      "brick": "creative:brick/crap",
+      "capabilities": [
+        "portfolio:cap-pro-creation"
+      ],
+      "applications": [
+        "portfolio:app-cc-apps"
+      ],
+      "confidence": "high"
+    },
+    {
+      "brick": "creative:brick/crag",
+      "capabilities": [
+        "portfolio:cap-pro-creation",
+        "portfolio:cap-agent-orch"
+      ],
+      "applications": [
+        "portfolio:app-cc-apps"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "brick": "creative:brick/crlb",
+      "capabilities": [
+        "portfolio:cap-self-service-design"
+      ],
+      "applications": [
+        "portfolio:app-cc-libraries"
+      ],
+      "confidence": "high"
+    },
+    {
+      "brick": "creative:brick/crsk",
+      "capabilities": [
+        "portfolio:cap-content-licensing"
+      ],
+      "applications": [
+        "portfolio:app-cc-libraries",
+        "portfolio:app-stock"
+      ],
+      "confidence": "high"
+    },
+    {
+      "brick": "creative:brick/crff",
+      "capabilities": [
+        "portfolio:cap-generative"
+      ],
+      "applications": [
+        "portfolio:app-firefly"
+      ],
+      "confidence": "high"
+    },
+    {
+      "brick": "creative:brick/crcm",
+      "capabilities": [
+        "portfolio:cap-generative"
+      ],
+      "applications": [
+        "portfolio:app-firefly-custom"
+      ],
+      "confidence": "high"
+    },
+    {
+      "brick": "creative:brick/crcr",
+      "capabilities": [
+        "portfolio:cap-metering"
+      ],
+      "applications": [
+        "portfolio:app-firefly-credits"
+      ],
+      "confidence": "medium",
+      "note": "The portfolio plans to replace this meter with a shared one by the end of FY2028."
+    },
+    {
+      "brick": "creative:brick/crsv",
+      "capabilities": [
+        "portfolio:cap-generative",
+        "portfolio:cap-developer"
+      ],
+      "applications": [
+        "portfolio:app-firefly-services"
+      ],
+      "confidence": "high"
+    },
+    {
+      "brick": "creative:brick/crbk",
+      "capabilities": [
+        "portfolio:cap-activation",
+        "portfolio:cap-generative"
+      ],
+      "applications": [
+        "portfolio:app-firefly-services"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "brick": "creative:brick/crcc",
+      "capabilities": [
+        "portfolio:cap-provenance"
+      ],
+      "applications": [
+        "portfolio:app-content-credentials"
+      ],
+      "confidence": "high"
+    },
+    {
+      "brick": "creative:brick/crcg",
+      "capabilities": [
+        "portfolio:cap-review-approval"
+      ],
+      "applications": [
+        "portfolio:app-frameio"
+      ],
+      "confidence": "high"
+    },
+    {
+      "brick": "creative:brick/crms",
+      "capabilities": [
+        "portfolio:cap-review-approval"
+      ],
+      "applications": [
+        "portfolio:app-frameio"
+      ],
+      "confidence": "high"
+    },
+    {
+      "brick": "creative:brick/crrv",
+      "capabilities": [
+        "portfolio:cap-review-approval"
+      ],
+      "applications": [
+        "portfolio:app-frameio",
+        "portfolio:app-proof-legacy"
+      ],
+      "confidence": "high",
+      "note": "The older proof viewer still serves some Workfront customers."
+    },
+    {
+      "brick": "creative:brick/crsh",
+      "capabilities": [
+        "portfolio:cap-review-approval"
+      ],
+      "applications": [
+        "portfolio:app-frameio"
+      ],
+      "confidence": "high"
+    },
+    {
+      "brick": "creative:brick/crxt",
+      "capabilities": [
+        "portfolio:cap-self-service-design",
+        "portfolio:cap-brand-knowledge"
+      ],
+      "applications": [
+        "portfolio:app-express",
+        "portfolio:app-cc-libraries"
+      ],
+      "confidence": "high"
+    },
+    {
+      "brick": "creative:brick/crxe",
+      "capabilities": [
+        "portfolio:cap-self-service-design"
+      ],
+      "applications": [
+        "portfolio:app-express"
+      ],
+      "confidence": "high"
+    },
+    {
+      "brick": "creative:brick/crxa",
+      "capabilities": [
+        "portfolio:cap-self-service-design",
+        "portfolio:cap-developer"
+      ],
+      "applications": [
+        "portfolio:app-express"
+      ],
+      "confidence": "high"
+    },
+    {
+      "brick": "creative:brick/crwf",
+      "capabilities": [
+        "portfolio:cap-work-mgmt"
+      ],
+      "applications": [
+        "portfolio:app-workfront"
+      ],
+      "confidence": "high"
+    },
+    {
+      "brick": "creative:brick/crwa",
+      "capabilities": [
+        "portfolio:cap-review-approval"
+      ],
+      "applications": [
+        "portfolio:app-workfront"
+      ],
+      "confidence": "high"
+    },
+    {
+      "brick": "creative:brick/crgb",
+      "capabilities": [
+        "portfolio:cap-brand-knowledge"
+      ],
+      "applications": [
+        "portfolio:app-genstudio"
+      ],
+      "confidence": "high"
+    },
+    {
+      "brick": "creative:brick/crgc",
+      "capabilities": [
+        "portfolio:cap-activation"
+      ],
+      "applications": [
+        "portfolio:app-genstudio"
+      ],
+      "confidence": "high"
+    },
+    {
+      "brick": "creative:brick/crga",
+      "capabilities": [
+        "portfolio:cap-activation"
+      ],
+      "applications": [
+        "portfolio:app-genstudio"
+      ],
+      "confidence": "high"
+    },
+    {
+      "brick": "creative:brick/crgi",
+      "capabilities": [
+        "portfolio:cap-activation",
+        "portfolio:cap-analytics"
+      ],
+      "applications": [
+        "portfolio:app-genstudio"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "brick": "creative:brick/crad",
+      "capabilities": [
+        "portfolio:cap-identity",
+        "portfolio:cap-entitlement"
+      ],
+      "applications": [
+        "portfolio:app-ims",
+        "portfolio:app-admin-console"
+      ],
+      "confidence": "high"
+    },
+    {
+      "brick": "creative:brick/crst",
+      "capabilities": [
+        "portfolio:cap-storage"
+      ],
+      "applications": [
+        "portfolio:app-cloud-storage"
+      ],
+      "confidence": "high"
+    },
+    {
+      "brick": "creative:brick/crpo",
+      "capabilities": [
+        "portfolio:cap-entitlement",
+        "portfolio:cap-audit"
+      ],
+      "applications": [
+        "portfolio:app-admin-console",
+        "portfolio:app-product-logs"
+      ],
+      "confidence": "medium",
+      "note": "Policy sits in the Admin Console; the audit log is assumed to be one of the product logs."
+    },
+    {
+      "brick": "document:brick/dced",
+      "capabilities": [
+        "portfolio:cap-pdf"
+      ],
+      "applications": [
+        "portfolio:app-acrobat"
+      ],
+      "confidence": "high"
+    },
+    {
+      "brick": "document:brick/dccv",
+      "capabilities": [
+        "portfolio:cap-pdf"
+      ],
+      "applications": [
+        "portfolio:app-acrobat"
+      ],
+      "confidence": "high"
+    },
+    {
+      "brick": "document:brick/dcrv",
+      "capabilities": [
+        "portfolio:cap-pdf"
+      ],
+      "applications": [
+        "portfolio:app-acrobat"
+      ],
+      "confidence": "high"
+    },
+    {
+      "brick": "document:brick/dcrd",
+      "capabilities": [
+        "portfolio:cap-pdf"
+      ],
+      "applications": [
+        "portfolio:app-acrobat"
+      ],
+      "confidence": "high"
+    },
+    {
+      "brick": "document:brick/dcac",
+      "capabilities": [
+        "portfolio:cap-pdf"
+      ],
+      "applications": [
+        "portfolio:app-acrobat"
+      ],
+      "confidence": "high"
+    },
+    {
+      "brick": "document:brick/dcai",
+      "capabilities": [
+        "portfolio:cap-doc-intelligence"
+      ],
+      "applications": [
+        "portfolio:app-doc-ai"
+      ],
+      "confidence": "high"
+    },
+    {
+      "brick": "document:brick/dcsp",
+      "capabilities": [
+        "portfolio:cap-doc-intelligence"
+      ],
+      "applications": [
+        "portfolio:app-doc-knowledge"
+      ],
+      "confidence": "high"
+    },
+    {
+      "brick": "document:brick/dckb",
+      "capabilities": [
+        "portfolio:cap-doc-intelligence"
+      ],
+      "applications": [
+        "portfolio:app-doc-knowledge"
+      ],
+      "confidence": "high"
+    },
+    {
+      "brick": "document:brick/dcan",
+      "capabilities": [
+        "portfolio:cap-doc-intelligence"
+      ],
+      "applications": [
+        "portfolio:app-doc-knowledge"
+      ],
+      "confidence": "high"
+    },
+    {
+      "brick": "document:brick/dcpa",
+      "capabilities": [
+        "portfolio:cap-doc-intelligence"
+      ],
+      "applications": [
+        "portfolio:app-doc-ai",
+        "portfolio:app-acrobat"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "brick": "document:brick/dcex",
+      "capabilities": [
+        "portfolio:cap-self-service-design",
+        "portfolio:cap-doc-intelligence"
+      ],
+      "applications": [
+        "portfolio:app-doc-ai",
+        "portfolio:app-express"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "brick": "document:brick/dcgn",
+      "capabilities": [
+        "portfolio:cap-doc-intelligence",
+        "portfolio:cap-model-access"
+      ],
+      "applications": [
+        "portfolio:app-doc-ai"
+      ],
+      "confidence": "high"
+    },
+    {
+      "brick": "document:brick/dcag",
+      "capabilities": [
+        "portfolio:cap-esign"
+      ],
+      "applications": [
+        "portfolio:app-sign"
+      ],
+      "confidence": "high"
+    },
+    {
+      "brick": "document:brick/dcfa",
+      "capabilities": [
+        "portfolio:cap-esign"
+      ],
+      "applications": [
+        "portfolio:app-sign"
+      ],
+      "confidence": "high"
+    },
+    {
+      "brick": "document:brick/dcwf",
+      "capabilities": [
+        "portfolio:cap-esign"
+      ],
+      "applications": [
+        "portfolio:app-sign"
+      ],
+      "confidence": "high"
+    },
+    {
+      "brick": "document:brick/dcbk",
+      "capabilities": [
+        "portfolio:cap-esign"
+      ],
+      "applications": [
+        "portfolio:app-sign"
+      ],
+      "confidence": "high"
+    },
+    {
+      "brick": "document:brick/dcsg",
+      "capabilities": [
+        "portfolio:cap-esign"
+      ],
+      "applications": [
+        "portfolio:app-sign"
+      ],
+      "confidence": "high"
+    },
+    {
+      "brick": "document:brick/dcid",
+      "capabilities": [
+        "portfolio:cap-signer-identity"
+      ],
+      "applications": [
+        "portfolio:app-sign"
+      ],
+      "confidence": "high"
+    },
+    {
+      "brick": "document:brick/dcds",
+      "capabilities": [
+        "portfolio:cap-signer-identity"
+      ],
+      "applications": [
+        "portfolio:app-sign"
+      ],
+      "confidence": "high"
+    },
+    {
+      "brick": "document:brick/dctr",
+      "capabilities": [
+        "portfolio:cap-esign"
+      ],
+      "applications": [
+        "portfolio:app-sign"
+      ],
+      "confidence": "high"
+    },
+    {
+      "brick": "document:brick/dcau",
+      "capabilities": [
+        "portfolio:cap-esign"
+      ],
+      "applications": [
+        "portfolio:app-sign"
+      ],
+      "confidence": "high",
+      "note": "The audit report is legal evidence and stays with Acrobat Sign; it is not part of the audit hub plan."
+    },
+    {
+      "brick": "document:brick/dcin",
+      "capabilities": [
+        "portfolio:cap-esign"
+      ],
+      "applications": [
+        "portfolio:app-sign"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "brick": "document:brick/dcsa",
+      "capabilities": [
+        "portfolio:cap-esign",
+        "portfolio:cap-developer"
+      ],
+      "applications": [
+        "portfolio:app-sign",
+        "portfolio:app-sign-credentials"
+      ],
+      "confidence": "high",
+      "note": "Client registration moves to the developer platform by the end of FY2028."
+    },
+    {
+      "brick": "document:brick/dcps",
+      "capabilities": [
+        "portfolio:cap-pdf",
+        "portfolio:cap-developer"
+      ],
+      "applications": [
+        "portfolio:app-acrobat-services"
+      ],
+      "confidence": "high"
+    },
+    {
+      "brick": "document:brick/dcad",
+      "capabilities": [
+        "portfolio:cap-entitlement",
+        "portfolio:cap-metering"
+      ],
+      "applications": [
+        "portfolio:app-admin-console",
+        "portfolio:app-document-usage"
+      ],
+      "confidence": "medium",
+      "note": "The usage part moves to the shared meter by the end of FY2028."
+    },
+    {
+      "brick": "document:brick/dcst",
+      "capabilities": [
+        "portfolio:cap-storage"
+      ],
+      "applications": [
+        "portfolio:app-cloud-storage",
+        "portfolio:app-acrobat"
+      ],
+      "confidence": "low",
+      "note": "The document model describes its own storage; whether it is the shared Adobe storage was not established."
+    },
+    {
+      "brick": "document:brick/dccp",
+      "capabilities": [
+        "portfolio:cap-entitlement",
+        "portfolio:cap-trust"
+      ],
+      "applications": [
+        "portfolio:app-admin-console",
+        "portfolio:app-trust-register"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "brick": "experience:brick/exdc",
+      "capabilities": [
+        "portfolio:cap-data-collection"
+      ],
+      "applications": [
+        "portfolio:app-aep"
+      ],
+      "confidence": "high"
+    },
+    {
+      "brick": "experience:brick/exsc",
+      "capabilities": [
+        "portfolio:cap-data-collection"
+      ],
+      "applications": [
+        "portfolio:app-aep"
+      ],
+      "confidence": "high"
+    },
+    {
+      "brick": "experience:brick/exdl",
+      "capabilities": [
+        "portfolio:cap-data-collection"
+      ],
+      "applications": [
+        "portfolio:app-aep"
+      ],
+      "confidence": "high"
+    },
+    {
+      "brick": "experience:brick/exid",
+      "capabilities": [
+        "portfolio:cap-profile"
+      ],
+      "applications": [
+        "portfolio:app-aep"
+      ],
+      "confidence": "high"
+    },
+    {
+      "brick": "experience:brick/expr",
+      "capabilities": [
+        "portfolio:cap-profile"
+      ],
+      "applications": [
+        "portfolio:app-aep"
+      ],
+      "confidence": "high"
+    },
+    {
+      "brick": "experience:brick/exau",
+      "capabilities": [
+        "portfolio:cap-audience"
+      ],
+      "applications": [
+        "portfolio:app-rtcdp"
+      ],
+      "confidence": "high"
+    },
+    {
+      "brick": "experience:brick/exds",
+      "capabilities": [
+        "portfolio:cap-audience"
+      ],
+      "applications": [
+        "portfolio:app-rtcdp"
+      ],
+      "confidence": "high"
+    },
+    {
+      "brick": "experience:brick/exgv",
+      "capabilities": [
+        "portfolio:cap-consent"
+      ],
+      "applications": [
+        "portfolio:app-aep"
+      ],
+      "confidence": "high"
+    },
+    {
+      "brick": "experience:brick/expl",
+      "capabilities": [
+        "portfolio:cap-developer",
+        "portfolio:cap-data-collection"
+      ],
+      "applications": [
+        "portfolio:app-aep",
+        "portfolio:app-dev-platform"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "brick": "experience:brick/exml",
+      "capabilities": [
+        "portfolio:cap-profile"
+      ],
+      "applications": [
+        "portfolio:app-aep"
+      ],
+      "confidence": "high"
+    },
+    {
+      "brick": "experience:brick/exaa",
+      "capabilities": [
+        "portfolio:cap-analytics"
+      ],
+      "applications": [
+        "portfolio:app-analytics"
+      ],
+      "confidence": "high"
+    },
+    {
+      "brick": "experience:brick/excj",
+      "capabilities": [
+        "portfolio:cap-analytics"
+      ],
+      "applications": [
+        "portfolio:app-cja"
+      ],
+      "confidence": "high"
+    },
+    {
+      "brick": "experience:brick/exws",
+      "capabilities": [
+        "portfolio:cap-analytics"
+      ],
+      "applications": [
+        "portfolio:app-analytics",
+        "portfolio:app-cja"
+      ],
+      "confidence": "high"
+    },
+    {
+      "brick": "experience:brick/exca",
+      "capabilities": [
+        "portfolio:cap-analytics"
+      ],
+      "applications": [
+        "portfolio:app-cja"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "brick": "experience:brick/exmm",
+      "capabilities": [
+        "portfolio:cap-measurement"
+      ],
+      "applications": [
+        "portfolio:app-campaign-analytics"
+      ],
+      "confidence": "high"
+    },
+    {
+      "brick": "experience:brick/exst",
+      "capabilities": [
+        "portfolio:cap-web-content"
+      ],
+      "applications": [
+        "portfolio:app-aem-sites"
+      ],
+      "confidence": "high"
+    },
+    {
+      "brick": "experience:brick/exed",
+      "capabilities": [
+        "portfolio:cap-web-content"
+      ],
+      "applications": [
+        "portfolio:app-aem-sites"
+      ],
+      "confidence": "high"
+    },
+    {
+      "brick": "experience:brick/exas",
+      "capabilities": [
+        "portfolio:cap-asset-mgmt"
+      ],
+      "applications": [
+        "portfolio:app-aem-assets"
+      ],
+      "confidence": "high"
+    },
+    {
+      "brick": "experience:brick/exjo",
+      "capabilities": [
+        "portfolio:cap-journeys"
+      ],
+      "applications": [
+        "portfolio:app-journey-optimizer"
+      ],
+      "confidence": "high"
+    },
+    {
+      "brick": "experience:brick/exco",
+      "capabilities": [
+        "portfolio:cap-journeys"
+      ],
+      "applications": [
+        "portfolio:app-campaign",
+        "portfolio:app-journey-optimizer"
+      ],
+      "confidence": "high"
+    },
+    {
+      "brick": "experience:brick/exch",
+      "capabilities": [
+        "portfolio:cap-journeys"
+      ],
+      "applications": [
+        "portfolio:app-journey-optimizer",
+        "portfolio:app-campaign"
+      ],
+      "confidence": "high"
+    },
+    {
+      "brick": "experience:brick/exod",
+      "capabilities": [
+        "portfolio:cap-journeys"
+      ],
+      "applications": [
+        "portfolio:app-journey-optimizer"
+      ],
+      "confidence": "high"
+    },
+    {
+      "brick": "experience:brick/extg",
+      "capabilities": [
+        "portfolio:cap-experiment"
+      ],
+      "applications": [
+        "portfolio:app-target",
+        "portfolio:app-journey-optimizer"
+      ],
+      "confidence": "high"
+    },
+    {
+      "brick": "experience:brick/exss",
+      "capabilities": [
+        "portfolio:cap-media"
+      ],
+      "applications": [
+        "portfolio:app-advertising"
+      ],
+      "confidence": "high"
+    },
+    {
+      "brick": "experience:brick/exdp",
+      "capabilities": [
+        "portfolio:cap-media"
+      ],
+      "applications": [
+        "portfolio:app-advertising"
+      ],
+      "confidence": "high"
+    },
+    {
+      "brick": "experience:brick/excf",
+      "capabilities": [
+        "portfolio:cap-commerce"
+      ],
+      "applications": [
+        "portfolio:app-commerce"
+      ],
+      "confidence": "high"
+    },
+    {
+      "brick": "experience:brick/excx",
+      "capabilities": [
+        "portfolio:cap-commerce"
+      ],
+      "applications": [
+        "portfolio:app-commerce"
+      ],
+      "confidence": "high"
+    },
+    {
+      "brick": "experience:brick/exbb",
+      "capabilities": [
+        "portfolio:cap-commerce"
+      ],
+      "applications": [
+        "portfolio:app-commerce"
+      ],
+      "confidence": "high"
+    },
+    {
+      "brick": "experience:brick/exmd",
+      "capabilities": [
+        "portfolio:cap-commerce"
+      ],
+      "applications": [
+        "portfolio:app-commerce-optimizer"
+      ],
+      "confidence": "high"
+    },
+    {
+      "brick": "experience:brick/exci",
+      "capabilities": [
+        "portfolio:cap-commerce",
+        "portfolio:cap-developer"
+      ],
+      "applications": [
+        "portfolio:app-commerce",
+        "portfolio:app-dev-platform"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "brick": "agentic:brick/agin",
+      "capabilities": [
+        "portfolio:cap-agent-orch"
+      ],
+      "applications": [
+        "portfolio:app-coworker"
+      ],
+      "confidence": "high"
+    },
+    {
+      "brick": "agentic:brick/agpl",
+      "capabilities": [
+        "portfolio:cap-agent-orch"
+      ],
+      "applications": [
+        "portfolio:app-coworker"
+      ],
+      "confidence": "high"
+    },
+    {
+      "brick": "agentic:brick/agpj",
+      "capabilities": [
+        "portfolio:cap-agent-orch",
+        "portfolio:cap-work-mgmt"
+      ],
+      "applications": [
+        "portfolio:app-coworker"
+      ],
+      "confidence": "high"
+    },
+    {
+      "brick": "agentic:brick/agau",
+      "capabilities": [
+        "portfolio:cap-agent-orch",
+        "portfolio:cap-audience"
+      ],
+      "applications": [
+        "portfolio:app-coworker"
+      ],
+      "confidence": "high"
+    },
+    {
+      "brick": "agentic:brick/agex",
+      "capabilities": [
+        "portfolio:cap-agent-orch",
+        "portfolio:cap-experiment"
+      ],
+      "applications": [
+        "portfolio:app-coworker"
+      ],
+      "confidence": "high"
+    },
+    {
+      "brick": "agentic:brick/agrp",
+      "capabilities": [
+        "portfolio:cap-agent-orch",
+        "portfolio:cap-analytics"
+      ],
+      "applications": [
+        "portfolio:app-coworker"
+      ],
+      "confidence": "high"
+    },
+    {
+      "brick": "agentic:brick/agtm",
+      "capabilities": [
+        "portfolio:cap-agent-orch",
+        "portfolio:cap-journeys"
+      ],
+      "applications": [
+        "portfolio:app-coworker"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "brick": "agentic:brick/agrg",
+      "capabilities": [
+        "portfolio:cap-agent-orch"
+      ],
+      "applications": [
+        "portfolio:app-coworker"
+      ],
+      "confidence": "high"
+    },
+    {
+      "brick": "agentic:brick/aggw",
+      "capabilities": [
+        "portfolio:cap-agent-orch",
+        "portfolio:cap-developer"
+      ],
+      "applications": [
+        "portfolio:app-coworker",
+        "portfolio:app-dev-platform"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "brick": "agentic:brick/agsp",
+      "capabilities": [
+        "portfolio:cap-agent-orch"
+      ],
+      "applications": [
+        "portfolio:app-agent-orchestrator"
+      ],
+      "confidence": "high"
+    },
+    {
+      "brick": "agentic:brick/agac",
+      "capabilities": [
+        "portfolio:cap-agent-control",
+        "portfolio:cap-metering"
+      ],
+      "applications": [
+        "portfolio:app-coworker",
+        "portfolio:app-agent-credits"
+      ],
+      "confidence": "medium",
+      "note": "Credit counting moves to the shared meter by the end of FY2028; access follows the Admin Console from FY2027."
+    },
+    {
+      "brick": "agentic:brick/agap",
+      "capabilities": [
+        "portfolio:cap-agent-control"
+      ],
+      "applications": [
+        "portfolio:app-coworker"
+      ],
+      "confidence": "high"
+    },
+    {
+      "brick": "agentic:brick/agsf",
+      "capabilities": [
+        "portfolio:cap-model-access",
+        "portfolio:cap-agent-control"
+      ],
+      "applications": [
+        "portfolio:app-model-gateway",
+        "portfolio:app-coworker"
+      ],
+      "confidence": "low",
+      "note": "The shared gateway is planned and invented; today the controls are assumed to sit in Coworker."
+    },
+    {
+      "brick": "agentic:brick/agad",
+      "capabilities": [
+        "portfolio:cap-audit",
+        "portfolio:cap-agent-control"
+      ],
+      "applications": [
+        "portfolio:app-product-logs",
+        "portfolio:app-audit-hub"
+      ],
+      "confidence": "medium",
+      "note": "The audit hub is planned for the end of FY2028."
+    },
+    {
+      "brick": "agentic:brick/agbo",
+      "capabilities": [
+        "portfolio:cap-brand-knowledge"
+      ],
+      "applications": [
+        "portfolio:app-brand-intelligence"
+      ],
+      "confidence": "high"
+    },
+    {
+      "brick": "agentic:brick/agbl",
+      "capabilities": [
+        "portfolio:cap-brand-knowledge"
+      ],
+      "applications": [
+        "portfolio:app-brand-intelligence"
+      ],
+      "confidence": "high"
+    },
+    {
+      "brick": "agentic:brick/agbv",
+      "capabilities": [
+        "portfolio:cap-brand-knowledge"
+      ],
+      "applications": [
+        "portfolio:app-brand-intelligence"
+      ],
+      "confidence": "high"
+    },
+    {
+      "brick": "agentic:brick/agba",
+      "capabilities": [
+        "portfolio:cap-brand-knowledge",
+        "portfolio:cap-activation"
+      ],
+      "applications": [
+        "portfolio:app-brand-intelligence"
+      ],
+      "confidence": "high"
+    },
+    {
+      "brick": "agentic:brick/agpr",
+      "capabilities": [
+        "portfolio:cap-ai-visibility"
+      ],
+      "applications": [
+        "portfolio:app-brand-visibility"
+      ],
+      "confidence": "high"
+    },
+    {
+      "brick": "agentic:brick/agan",
+      "capabilities": [
+        "portfolio:cap-ai-visibility"
+      ],
+      "applications": [
+        "portfolio:app-brand-visibility"
+      ],
+      "confidence": "high"
+    },
+    {
+      "brick": "agentic:brick/agsv",
+      "capabilities": [
+        "portfolio:cap-ai-visibility"
+      ],
+      "applications": [
+        "portfolio:app-brand-visibility"
+      ],
+      "confidence": "high"
+    },
+    {
+      "brick": "agentic:brick/agtr",
+      "capabilities": [
+        "portfolio:cap-ai-visibility",
+        "portfolio:cap-analytics"
+      ],
+      "applications": [
+        "portfolio:app-brand-visibility"
+      ],
+      "confidence": "high"
+    },
+    {
+      "brick": "agentic:brick/agmk",
+      "capabilities": [
+        "portfolio:cap-market-intel"
+      ],
+      "applications": [
+        "portfolio:app-semrush"
+      ],
+      "confidence": "high"
+    },
+    {
+      "brick": "agentic:brick/agop",
+      "capabilities": [
+        "portfolio:cap-ai-visibility"
+      ],
+      "applications": [
+        "portfolio:app-brand-visibility"
+      ],
+      "confidence": "high"
+    },
+    {
+      "brick": "agentic:brick/aged",
+      "capabilities": [
+        "portfolio:cap-ai-visibility",
+        "portfolio:cap-web-content"
+      ],
+      "applications": [
+        "portfolio:app-brand-visibility"
+      ],
+      "confidence": "high"
+    },
+    {
+      "brick": "agentic:brick/agim",
+      "capabilities": [
+        "portfolio:cap-ai-visibility"
+      ],
+      "applications": [
+        "portfolio:app-brand-visibility"
+      ],
+      "confidence": "high"
+    },
+    {
+      "brick": "agentic:brick/agcn",
+      "capabilities": [
+        "portfolio:cap-brand-conversation"
+      ],
+      "applications": [
+        "portfolio:app-brand-concierge"
+      ],
+      "confidence": "high"
+    },
+    {
+      "brick": "enterprise:brick/hecc",
+      "capabilities": [
+        "portfolio:cap-pro-creation"
+      ],
+      "applications": [
+        "portfolio:app-cc-apps",
+        "portfolio:app-cc-libraries",
+        "portfolio:app-stock"
+      ],
+      "confidence": "high"
+    },
+    {
+      "brick": "enterprise:brick/heff",
+      "capabilities": [
+        "portfolio:cap-generative"
+      ],
+      "applications": [
+        "portfolio:app-firefly",
+        "portfolio:app-firefly-custom",
+        "portfolio:app-firefly-services"
+      ],
+      "confidence": "high"
+    },
+    {
+      "brick": "enterprise:brick/hefi",
+      "capabilities": [
+        "portfolio:cap-review-approval"
+      ],
+      "applications": [
+        "portfolio:app-frameio"
+      ],
+      "confidence": "high"
+    },
+    {
+      "brick": "enterprise:brick/heex",
+      "capabilities": [
+        "portfolio:cap-self-service-design"
+      ],
+      "applications": [
+        "portfolio:app-express"
+      ],
+      "confidence": "high"
+    },
+    {
+      "brick": "enterprise:brick/hegs",
+      "capabilities": [
+        "portfolio:cap-work-mgmt",
+        "portfolio:cap-review-approval",
+        "portfolio:cap-activation"
+      ],
+      "applications": [
+        "portfolio:app-workfront",
+        "portfolio:app-genstudio"
+      ],
+      "confidence": "high"
+    },
+    {
+      "brick": "enterprise:brick/heac",
+      "capabilities": [
+        "portfolio:cap-pdf",
+        "portfolio:cap-doc-intelligence"
+      ],
+      "applications": [
+        "portfolio:app-acrobat",
+        "portfolio:app-doc-ai",
+        "portfolio:app-doc-knowledge"
+      ],
+      "confidence": "high"
+    },
+    {
+      "brick": "enterprise:brick/hesg",
+      "capabilities": [
+        "portfolio:cap-esign",
+        "portfolio:cap-signer-identity"
+      ],
+      "applications": [
+        "portfolio:app-sign"
+      ],
+      "confidence": "high"
+    },
+    {
+      "brick": "enterprise:brick/heep",
+      "capabilities": [
+        "portfolio:cap-data-collection",
+        "portfolio:cap-profile",
+        "portfolio:cap-audience",
+        "portfolio:cap-consent"
+      ],
+      "applications": [
+        "portfolio:app-aep",
+        "portfolio:app-rtcdp"
+      ],
+      "confidence": "high"
+    },
+    {
+      "brick": "enterprise:brick/hean",
+      "capabilities": [
+        "portfolio:cap-analytics",
+        "portfolio:cap-measurement"
+      ],
+      "applications": [
+        "portfolio:app-analytics",
+        "portfolio:app-cja",
+        "portfolio:app-campaign-analytics"
+      ],
+      "confidence": "high"
+    },
+    {
+      "brick": "enterprise:brick/heem",
+      "capabilities": [
+        "portfolio:cap-web-content",
+        "portfolio:cap-asset-mgmt"
+      ],
+      "applications": [
+        "portfolio:app-aem-sites",
+        "portfolio:app-aem-assets"
+      ],
+      "confidence": "high"
+    },
+    {
+      "brick": "enterprise:brick/heje",
+      "capabilities": [
+        "portfolio:cap-journeys",
+        "portfolio:cap-experiment"
+      ],
+      "applications": [
+        "portfolio:app-journey-optimizer",
+        "portfolio:app-campaign",
+        "portfolio:app-target"
+      ],
+      "confidence": "high"
+    },
+    {
+      "brick": "enterprise:brick/head",
+      "capabilities": [
+        "portfolio:cap-media"
+      ],
+      "applications": [
+        "portfolio:app-advertising"
+      ],
+      "confidence": "high"
+    },
+    {
+      "brick": "enterprise:brick/hecm",
+      "capabilities": [
+        "portfolio:cap-commerce"
+      ],
+      "applications": [
+        "portfolio:app-commerce",
+        "portfolio:app-commerce-optimizer"
+      ],
+      "confidence": "high"
+    },
+    {
+      "brick": "enterprise:brick/hecw",
+      "capabilities": [
+        "portfolio:cap-agent-orch",
+        "portfolio:cap-agent-control"
+      ],
+      "applications": [
+        "portfolio:app-coworker",
+        "portfolio:app-agent-orchestrator"
+      ],
+      "confidence": "high"
+    },
+    {
+      "brick": "enterprise:brick/hebi",
+      "capabilities": [
+        "portfolio:cap-brand-knowledge"
+      ],
+      "applications": [
+        "portfolio:app-brand-intelligence"
+      ],
+      "confidence": "high"
+    },
+    {
+      "brick": "enterprise:brick/hebv",
+      "capabilities": [
+        "portfolio:cap-ai-visibility",
+        "portfolio:cap-market-intel",
+        "portfolio:cap-brand-conversation"
+      ],
+      "applications": [
+        "portfolio:app-brand-visibility",
+        "portfolio:app-semrush",
+        "portfolio:app-brand-concierge"
+      ],
+      "confidence": "high"
+    },
+    {
+      "brick": "enterprise:brick/heid",
+      "capabilities": [
+        "portfolio:cap-identity",
+        "portfolio:cap-entitlement",
+        "portfolio:cap-metering"
+      ],
+      "applications": [
+        "portfolio:app-ims",
+        "portfolio:app-admin-console"
+      ],
+      "confidence": "high"
+    },
+    {
+      "brick": "enterprise:brick/hedv",
+      "capabilities": [
+        "portfolio:cap-developer"
+      ],
+      "applications": [
+        "portfolio:app-dev-platform"
+      ],
+      "confidence": "high"
+    }
+  ],
+  "productLinks": [
+    {
+      "product": "enterprise:product/he-creative-cloud",
+      "owner": "portfolio:org-creative",
+      "applications": [
+        "portfolio:app-cc-apps",
+        "portfolio:app-cc-libraries"
+      ],
+      "managementMode": "product"
+    },
+    {
+      "product": "enterprise:product/he-genstudio",
+      "owner": "portfolio:org-creative",
+      "applications": [
+        "portfolio:app-genstudio",
+        "portfolio:app-workfront"
+      ],
+      "managementMode": "product"
+    },
+    {
+      "product": "enterprise:product/he-acrobat-studio",
+      "owner": "portfolio:org-document",
+      "applications": [
+        "portfolio:app-acrobat",
+        "portfolio:app-doc-ai",
+        "portfolio:app-doc-knowledge"
+      ],
+      "managementMode": "product"
+    },
+    {
+      "product": "enterprise:product/he-experience-platform",
+      "owner": "portfolio:org-experience",
+      "applications": [
+        "portfolio:app-aep"
+      ],
+      "managementMode": "product"
+    },
+    {
+      "product": "enterprise:product/he-coworker",
+      "owner": "portfolio:org-agentic",
+      "applications": [
+        "portfolio:app-coworker",
+        "portfolio:app-agent-orchestrator"
+      ],
+      "managementMode": "product"
+    },
+    {
+      "product": "enterprise:product/he-firefly",
+      "owner": "portfolio:org-ai",
+      "applications": [
+        "portfolio:app-firefly",
+        "portfolio:app-firefly-custom"
+      ],
+      "managementMode": "product"
+    },
+    {
+      "product": "enterprise:product/he-frameio",
+      "owner": "portfolio:org-creative",
+      "applications": [
+        "portfolio:app-frameio"
+      ],
+      "managementMode": "product"
+    },
+    {
+      "product": "enterprise:product/he-express",
+      "owner": "portfolio:org-creative",
+      "applications": [
+        "portfolio:app-express"
+      ],
+      "managementMode": "product"
+    },
+    {
+      "product": "enterprise:product/he-acrobat-sign",
+      "owner": "portfolio:org-document",
+      "applications": [
+        "portfolio:app-sign"
+      ],
+      "managementMode": "product"
+    },
+    {
+      "product": "enterprise:product/he-analytics",
+      "owner": "portfolio:org-experience",
+      "applications": [
+        "portfolio:app-analytics",
+        "portfolio:app-cja",
+        "portfolio:app-campaign-analytics"
+      ],
+      "managementMode": "product"
+    },
+    {
+      "product": "enterprise:product/he-experience-manager",
+      "owner": "portfolio:org-experience",
+      "applications": [
+        "portfolio:app-aem-sites",
+        "portfolio:app-aem-assets"
+      ],
+      "managementMode": "product"
+    },
+    {
+      "product": "enterprise:product/he-journeys-campaign",
+      "owner": "portfolio:org-experience",
+      "applications": [
+        "portfolio:app-journey-optimizer",
+        "portfolio:app-campaign",
+        "portfolio:app-target"
+      ],
+      "managementMode": "product"
+    },
+    {
+      "product": "enterprise:product/he-advertising",
+      "owner": "portfolio:org-experience",
+      "applications": [
+        "portfolio:app-advertising"
+      ],
+      "managementMode": "product"
+    },
+    {
+      "product": "enterprise:product/he-commerce",
+      "owner": "portfolio:org-experience",
+      "applications": [
+        "portfolio:app-commerce",
+        "portfolio:app-commerce-optimizer"
+      ],
+      "managementMode": "product"
+    },
+    {
+      "product": "enterprise:product/he-brand-intelligence",
+      "owner": "portfolio:org-agentic",
+      "applications": [
+        "portfolio:app-brand-intelligence"
+      ],
+      "managementMode": "product"
+    },
+    {
+      "product": "enterprise:product/he-brand-visibility",
+      "owner": "portfolio:org-agentic",
+      "applications": [
+        "portfolio:app-brand-visibility"
+      ],
+      "managementMode": "product"
+    },
+    {
+      "product": "creative:product/creative-cloud-enterprise",
+      "owner": "portfolio:org-creative",
+      "applications": [
+        "portfolio:app-cc-apps",
+        "portfolio:app-cc-libraries",
+        "portfolio:app-cloud-storage"
+      ],
+      "managementMode": "product"
+    },
+    {
+      "product": "creative:product/adobe-stock-enterprise",
+      "owner": "portfolio:org-creative",
+      "applications": [
+        "portfolio:app-stock"
+      ],
+      "managementMode": "product"
+    },
+    {
+      "product": "creative:product/adobe-firefly-enterprise",
+      "owner": "portfolio:org-ai",
+      "applications": [
+        "portfolio:app-firefly",
+        "portfolio:app-firefly-custom",
+        "portfolio:app-firefly-credits"
+      ],
+      "managementMode": "product"
+    },
+    {
+      "product": "creative:product/firefly-services-and-production",
+      "owner": "portfolio:org-ai",
+      "applications": [
+        "portfolio:app-firefly-services",
+        "portfolio:app-firefly-credits"
+      ],
+      "managementMode": "product"
+    },
+    {
+      "product": "creative:product/frameio-enterprise",
+      "owner": "portfolio:org-creative",
+      "applications": [
+        "portfolio:app-frameio",
+        "portfolio:app-cloud-storage"
+      ],
+      "managementMode": "product"
+    },
+    {
+      "product": "creative:product/express-enterprise",
+      "owner": "portfolio:org-creative",
+      "applications": [
+        "portfolio:app-express",
+        "portfolio:app-cc-libraries"
+      ],
+      "managementMode": "product"
+    },
+    {
+      "product": "creative:product/adobe-genstudio",
+      "owner": "portfolio:org-creative",
+      "applications": [
+        "portfolio:app-genstudio",
+        "portfolio:app-workfront"
+      ],
+      "managementMode": "product"
+    },
+    {
+      "product": "creative:product/genstudio-performance-marketing",
+      "owner": "portfolio:org-creative",
+      "applications": [
+        "portfolio:app-genstudio"
+      ],
+      "managementMode": "product"
+    },
+    {
+      "product": "creative:product/workfront",
+      "owner": "portfolio:org-creative",
+      "applications": [
+        "portfolio:app-workfront"
+      ],
+      "managementMode": "product"
+    },
+    {
+      "product": "document:product/acrobat-studio",
+      "owner": "portfolio:org-document",
+      "applications": [
+        "portfolio:app-acrobat",
+        "portfolio:app-doc-ai",
+        "portfolio:app-doc-knowledge",
+        "portfolio:app-express"
+      ],
+      "managementMode": "product"
+    },
+    {
+      "product": "document:product/acrobat-pro",
+      "owner": "portfolio:org-document",
+      "applications": [
+        "portfolio:app-acrobat",
+        "portfolio:app-sign"
+      ],
+      "managementMode": "product"
+    },
+    {
+      "product": "document:product/acrobat-ai-assistant",
+      "owner": "portfolio:org-document",
+      "applications": [
+        "portfolio:app-doc-ai"
+      ],
+      "managementMode": "product"
+    },
+    {
+      "product": "document:product/pdf-spaces",
+      "owner": "portfolio:org-document",
+      "applications": [
+        "portfolio:app-doc-knowledge",
+        "portfolio:app-doc-ai"
+      ],
+      "managementMode": "product"
+    },
+    {
+      "product": "document:product/express-premium-in-acrobat",
+      "owner": "portfolio:org-document",
+      "applications": [
+        "portfolio:app-express",
+        "portfolio:app-doc-ai"
+      ],
+      "managementMode": "product"
+    },
+    {
+      "product": "document:product/knowledge-base-in-acrobat",
+      "owner": "portfolio:org-document",
+      "applications": [
+        "portfolio:app-doc-knowledge"
+      ],
+      "managementMode": "product"
+    },
+    {
+      "product": "document:product/analyzer-in-acrobat",
+      "owner": "portfolio:org-document",
+      "applications": [
+        "portfolio:app-doc-knowledge"
+      ],
+      "managementMode": "product"
+    },
+    {
+      "product": "document:product/acrobat-sign",
+      "owner": "portfolio:org-document",
+      "applications": [
+        "portfolio:app-sign",
+        "portfolio:app-sign-credentials",
+        "portfolio:app-document-usage"
+      ],
+      "managementMode": "product"
+    },
+    {
+      "product": "document:product/acrobat-services-apis",
+      "owner": "portfolio:org-document",
+      "applications": [
+        "portfolio:app-acrobat-services",
+        "portfolio:app-document-usage"
+      ],
+      "managementMode": "product"
+    },
+    {
+      "product": "experience:product/experience-platform-and-sensei",
+      "owner": "portfolio:org-experience",
+      "applications": [
+        "portfolio:app-aep"
+      ],
+      "managementMode": "product"
+    },
+    {
+      "product": "experience:product/real-time-cdp",
+      "owner": "portfolio:org-experience",
+      "applications": [
+        "portfolio:app-rtcdp",
+        "portfolio:app-aep"
+      ],
+      "managementMode": "product"
+    },
+    {
+      "product": "experience:product/adobe-analytics",
+      "owner": "portfolio:org-experience",
+      "applications": [
+        "portfolio:app-analytics"
+      ],
+      "managementMode": "product"
+    },
+    {
+      "product": "experience:product/customer-journey-analytics",
+      "owner": "portfolio:org-experience",
+      "applications": [
+        "portfolio:app-cja",
+        "portfolio:app-aep"
+      ],
+      "managementMode": "product"
+    },
+    {
+      "product": "experience:product/content-analytics",
+      "owner": "portfolio:org-experience",
+      "applications": [
+        "portfolio:app-cja"
+      ],
+      "managementMode": "product"
+    },
+    {
+      "product": "experience:product/marketing-campaign-analytics",
+      "owner": "portfolio:org-experience",
+      "applications": [
+        "portfolio:app-campaign-analytics"
+      ],
+      "managementMode": "product"
+    },
+    {
+      "product": "experience:product/experience-manager-sites",
+      "owner": "portfolio:org-experience",
+      "applications": [
+        "portfolio:app-aem-sites"
+      ],
+      "managementMode": "product"
+    },
+    {
+      "product": "experience:product/experience-manager-assets",
+      "owner": "portfolio:org-experience",
+      "applications": [
+        "portfolio:app-aem-assets"
+      ],
+      "managementMode": "product"
+    },
+    {
+      "product": "experience:product/journey-optimizer",
+      "owner": "portfolio:org-experience",
+      "applications": [
+        "portfolio:app-journey-optimizer",
+        "portfolio:app-aep"
+      ],
+      "managementMode": "product"
+    },
+    {
+      "product": "experience:product/adobe-campaign",
+      "owner": "portfolio:org-experience",
+      "applications": [
+        "portfolio:app-campaign"
+      ],
+      "managementMode": "product"
+    },
+    {
+      "product": "experience:product/adobe-target",
+      "owner": "portfolio:org-experience",
+      "applications": [
+        "portfolio:app-target"
+      ],
+      "managementMode": "product"
+    },
+    {
+      "product": "experience:product/adobe-advertising",
+      "owner": "portfolio:org-experience",
+      "applications": [
+        "portfolio:app-advertising"
+      ],
+      "managementMode": "product"
+    },
+    {
+      "product": "experience:product/adobe-commerce",
+      "owner": "portfolio:org-experience",
+      "applications": [
+        "portfolio:app-commerce"
+      ],
+      "managementMode": "product"
+    },
+    {
+      "product": "experience:product/commerce-optimizer",
+      "owner": "portfolio:org-experience",
+      "applications": [
+        "portfolio:app-commerce-optimizer"
+      ],
+      "managementMode": "product"
+    },
+    {
+      "product": "agentic:product/ag-cx-enterprise-coworker",
+      "owner": "portfolio:org-agentic",
+      "applications": [
+        "portfolio:app-coworker",
+        "portfolio:app-agent-credits"
+      ],
+      "managementMode": "product"
+    },
+    {
+      "product": "agentic:product/ag-coworker-projects",
+      "owner": "portfolio:org-agentic",
+      "applications": [
+        "portfolio:app-coworker"
+      ],
+      "managementMode": "product"
+    },
+    {
+      "product": "agentic:product/ag-coworker-for-teams",
+      "owner": "portfolio:org-agentic",
+      "applications": [
+        "portfolio:app-coworker"
+      ],
+      "managementMode": "product"
+    },
+    {
+      "product": "agentic:product/ag-agent-orchestrator",
+      "owner": "portfolio:org-agentic",
+      "applications": [
+        "portfolio:app-agent-orchestrator"
+      ],
+      "managementMode": "product"
+    },
+    {
+      "product": "agentic:product/ag-brand-intelligence",
+      "owner": "portfolio:org-agentic",
+      "applications": [
+        "portfolio:app-brand-intelligence"
+      ],
+      "managementMode": "product"
+    },
+    {
+      "product": "agentic:product/ag-brand-visibility",
+      "owner": "portfolio:org-agentic",
+      "applications": [
+        "portfolio:app-brand-visibility",
+        "portfolio:app-semrush"
+      ],
+      "managementMode": "product"
+    },
+    {
+      "product": "agentic:product/ag-llm-optimizer",
+      "owner": "portfolio:org-agentic",
+      "applications": [
+        "portfolio:app-brand-visibility"
+      ],
+      "managementMode": "product"
+    },
+    {
+      "product": "agentic:product/ag-brand-concierge",
+      "owner": "portfolio:org-agentic",
+      "applications": [
+        "portfolio:app-brand-concierge"
+      ],
+      "managementMode": "product"
+    },
+    {
+      "product": "agentic:product/ag-semrush",
+      "owner": "portfolio:org-agentic",
+      "applications": [
+        "portfolio:app-semrush"
+      ],
+      "managementMode": "product"
+    }
+  ],
+  "dataLinks": [
+    {
+      "dataAsset": "enterprise:data/he-organisation-user",
+      "dataEntities": [
+        "portfolio:de-org-user"
+      ],
+      "confidence": "high"
+    },
+    {
+      "dataAsset": "enterprise:data/he-product-entitlement",
+      "dataEntities": [
+        "portfolio:de-entitlement",
+        "portfolio:de-usage"
+      ],
+      "confidence": "high"
+    },
+    {
+      "dataAsset": "enterprise:data/he-integration-credential",
+      "dataEntities": [
+        "portfolio:de-credential"
+      ],
+      "confidence": "high"
+    },
+    {
+      "dataAsset": "enterprise:data/he-campaign-plan",
+      "dataEntities": [
+        "portfolio:de-work"
+      ],
+      "confidence": "high"
+    },
+    {
+      "dataAsset": "enterprise:data/he-creative-asset",
+      "dataEntities": [
+        "portfolio:de-asset"
+      ],
+      "confidence": "high"
+    },
+    {
+      "dataAsset": "enterprise:data/he-brand-rule",
+      "dataEntities": [
+        "portfolio:de-brand-rule"
+      ],
+      "confidence": "high"
+    },
+    {
+      "dataAsset": "enterprise:data/he-approval-decision",
+      "dataEntities": [
+        "portfolio:de-review"
+      ],
+      "confidence": "high"
+    },
+    {
+      "dataAsset": "enterprise:data/he-content-provenance",
+      "dataEntities": [
+        "portfolio:de-provenance"
+      ],
+      "confidence": "high"
+    },
+    {
+      "dataAsset": "enterprise:data/he-customer-profile",
+      "dataEntities": [
+        "portfolio:de-profile"
+      ],
+      "confidence": "high"
+    },
+    {
+      "dataAsset": "enterprise:data/he-consent-purpose",
+      "dataEntities": [
+        "portfolio:de-consent"
+      ],
+      "confidence": "high"
+    },
+    {
+      "dataAsset": "enterprise:data/he-audience",
+      "dataEntities": [
+        "portfolio:de-audience"
+      ],
+      "confidence": "high"
+    },
+    {
+      "dataAsset": "enterprise:data/he-experience-result",
+      "dataEntities": [
+        "portfolio:de-analysis",
+        "portfolio:de-measurement"
+      ],
+      "confidence": "high"
+    },
+    {
+      "dataAsset": "enterprise:data/he-product-and-order",
+      "dataEntities": [
+        "portfolio:de-catalog",
+        "portfolio:de-order"
+      ],
+      "confidence": "high"
+    },
+    {
+      "dataAsset": "enterprise:data/he-business-document",
+      "dataEntities": [
+        "portfolio:de-document",
+        "portfolio:de-doc-knowledge"
+      ],
+      "confidence": "high"
+    },
+    {
+      "dataAsset": "enterprise:data/he-signed-agreement",
+      "dataEntities": [
+        "portfolio:de-agreement",
+        "portfolio:de-signer-evidence"
+      ],
+      "confidence": "high"
+    },
+    {
+      "dataAsset": "enterprise:data/he-agent-plan-audit",
+      "dataEntities": [
+        "portfolio:de-agent-work",
+        "portfolio:de-audit-event"
+      ],
+      "confidence": "high"
+    },
+    {
+      "dataAsset": "enterprise:data/he-ai-visibility",
+      "dataEntities": [
+        "portfolio:de-ai-visibility"
+      ],
+      "confidence": "high"
+    },
+    {
+      "dataAsset": "creative:data/cr-org-identity",
+      "dataEntities": [
+        "portfolio:de-org-user"
+      ],
+      "confidence": "high"
+    },
+    {
+      "dataAsset": "creative:data/cr-license-entitlement",
+      "dataEntities": [
+        "portfolio:de-entitlement"
+      ],
+      "confidence": "high"
+    },
+    {
+      "dataAsset": "creative:data/cr-generative-credit-ledger",
+      "dataEntities": [
+        "portfolio:de-usage"
+      ],
+      "confidence": "high"
+    },
+    {
+      "dataAsset": "creative:data/cr-content-policy",
+      "dataEntities": [
+        "portfolio:de-policy"
+      ],
+      "confidence": "high"
+    },
+    {
+      "dataAsset": "creative:data/cr-admin-audit-event",
+      "dataEntities": [
+        "portfolio:de-audit-event"
+      ],
+      "confidence": "high"
+    },
+    {
+      "dataAsset": "creative:data/cr-creative-file",
+      "dataEntities": [
+        "portfolio:de-creative-file"
+      ],
+      "confidence": "high"
+    },
+    {
+      "dataAsset": "creative:data/cr-library-element",
+      "dataEntities": [
+        "portfolio:de-design-element"
+      ],
+      "confidence": "high"
+    },
+    {
+      "dataAsset": "creative:data/cr-licensed-content-record",
+      "dataEntities": [
+        "portfolio:de-licensed-content"
+      ],
+      "confidence": "high"
+    },
+    {
+      "dataAsset": "creative:data/cr-brand-kit",
+      "dataEntities": [
+        "portfolio:de-design-element"
+      ],
+      "confidence": "high"
+    },
+    {
+      "dataAsset": "creative:data/cr-locked-template",
+      "dataEntities": [
+        "portfolio:de-design-element"
+      ],
+      "confidence": "high"
+    },
+    {
+      "dataAsset": "creative:data/cr-training-set",
+      "dataEntities": [
+        "portfolio:de-custom-model"
+      ],
+      "confidence": "high"
+    },
+    {
+      "dataAsset": "creative:data/cr-custom-model",
+      "dataEntities": [
+        "portfolio:de-custom-model"
+      ],
+      "confidence": "high"
+    },
+    {
+      "dataAsset": "creative:data/cr-generation-job",
+      "dataEntities": [
+        "portfolio:de-generation"
+      ],
+      "confidence": "high"
+    },
+    {
+      "dataAsset": "creative:data/cr-production-workflow",
+      "dataEntities": [
+        "portfolio:de-generation"
+      ],
+      "confidence": "high"
+    },
+    {
+      "dataAsset": "creative:data/cr-content-credential",
+      "dataEntities": [
+        "portfolio:de-provenance"
+      ],
+      "confidence": "high"
+    },
+    {
+      "dataAsset": "creative:data/cr-media-asset",
+      "dataEntities": [
+        "portfolio:de-media"
+      ],
+      "confidence": "high"
+    },
+    {
+      "dataAsset": "creative:data/cr-media-search-index",
+      "dataEntities": [
+        "portfolio:de-media"
+      ],
+      "confidence": "high"
+    },
+    {
+      "dataAsset": "creative:data/cr-review-comment",
+      "dataEntities": [
+        "portfolio:de-review"
+      ],
+      "confidence": "high"
+    },
+    {
+      "dataAsset": "creative:data/cr-approval-decision",
+      "dataEntities": [
+        "portfolio:de-review"
+      ],
+      "confidence": "high"
+    },
+    {
+      "dataAsset": "creative:data/cr-share-link",
+      "dataEntities": [
+        "portfolio:de-media"
+      ],
+      "confidence": "high"
+    },
+    {
+      "dataAsset": "creative:data/cr-work-project",
+      "dataEntities": [
+        "portfolio:de-work"
+      ],
+      "confidence": "high"
+    },
+    {
+      "dataAsset": "creative:data/cr-brand-guideline",
+      "dataEntities": [
+        "portfolio:de-brand-rule"
+      ],
+      "confidence": "high"
+    },
+    {
+      "dataAsset": "creative:data/cr-content-variant",
+      "dataEntities": [
+        "portfolio:de-variant"
+      ],
+      "confidence": "high"
+    },
+    {
+      "dataAsset": "creative:data/cr-activation-record",
+      "dataEntities": [
+        "portfolio:de-variant"
+      ],
+      "confidence": "high"
+    },
+    {
+      "dataAsset": "creative:data/cr-content-performance",
+      "dataEntities": [
+        "portfolio:de-variant"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "dataAsset": "document:data/dc-pdf-document",
+      "dataEntities": [
+        "portfolio:de-document"
+      ],
+      "confidence": "high"
+    },
+    {
+      "dataAsset": "document:data/dc-review-comment-set",
+      "dataEntities": [
+        "portfolio:de-document"
+      ],
+      "confidence": "high"
+    },
+    {
+      "dataAsset": "document:data/dc-redaction-mark-set",
+      "dataEntities": [
+        "portfolio:de-document"
+      ],
+      "confidence": "high"
+    },
+    {
+      "dataAsset": "document:data/dc-accessibility-report",
+      "dataEntities": [
+        "portfolio:de-document"
+      ],
+      "confidence": "high"
+    },
+    {
+      "dataAsset": "document:data/dc-extracted-content",
+      "dataEntities": [
+        "portfolio:de-document"
+      ],
+      "confidence": "high"
+    },
+    {
+      "dataAsset": "document:data/dc-ai-chat-history",
+      "dataEntities": [
+        "portfolio:de-doc-chat"
+      ],
+      "confidence": "high"
+    },
+    {
+      "dataAsset": "document:data/dc-pdf-space",
+      "dataEntities": [
+        "portfolio:de-doc-knowledge"
+      ],
+      "confidence": "high"
+    },
+    {
+      "dataAsset": "document:data/dc-custom-assistant-definition",
+      "dataEntities": [
+        "portfolio:de-doc-knowledge"
+      ],
+      "confidence": "high"
+    },
+    {
+      "dataAsset": "document:data/dc-knowledge-collection",
+      "dataEntities": [
+        "portfolio:de-doc-knowledge"
+      ],
+      "confidence": "high"
+    },
+    {
+      "dataAsset": "document:data/dc-attribute-extraction-set",
+      "dataEntities": [
+        "portfolio:de-doc-knowledge"
+      ],
+      "confidence": "high"
+    },
+    {
+      "dataAsset": "document:data/dc-generated-creation",
+      "dataEntities": [
+        "portfolio:de-doc-chat"
+      ],
+      "confidence": "high"
+    },
+    {
+      "dataAsset": "document:data/dc-space-engagement",
+      "dataEntities": [
+        "portfolio:de-doc-knowledge"
+      ],
+      "confidence": "high"
+    },
+    {
+      "dataAsset": "document:data/dc-agreement",
+      "dataEntities": [
+        "portfolio:de-agreement"
+      ],
+      "confidence": "high"
+    },
+    {
+      "dataAsset": "document:data/dc-library-template",
+      "dataEntities": [
+        "portfolio:de-agreement-template"
+      ],
+      "confidence": "high"
+    },
+    {
+      "dataAsset": "document:data/dc-workflow-definition",
+      "dataEntities": [
+        "portfolio:de-agreement-template"
+      ],
+      "confidence": "high"
+    },
+    {
+      "dataAsset": "document:data/dc-bulk-batch-and-web-form",
+      "dataEntities": [
+        "portfolio:de-agreement-template"
+      ],
+      "confidence": "high"
+    },
+    {
+      "dataAsset": "document:data/dc-agreement-field-data",
+      "dataEntities": [
+        "portfolio:de-agreement"
+      ],
+      "confidence": "high"
+    },
+    {
+      "dataAsset": "document:data/dc-signer-identity-evidence",
+      "dataEntities": [
+        "portfolio:de-signer-evidence"
+      ],
+      "confidence": "high"
+    },
+    {
+      "dataAsset": "document:data/dc-signature-certificate-evidence",
+      "dataEntities": [
+        "portfolio:de-signer-evidence"
+      ],
+      "confidence": "high"
+    },
+    {
+      "dataAsset": "document:data/dc-audit-trail-and-report",
+      "dataEntities": [
+        "portfolio:de-signer-evidence"
+      ],
+      "confidence": "high"
+    },
+    {
+      "dataAsset": "document:data/dc-user-entitlement",
+      "dataEntities": [
+        "portfolio:de-org-user",
+        "portfolio:de-entitlement"
+      ],
+      "confidence": "high"
+    },
+    {
+      "dataAsset": "document:data/dc-governance-policy",
+      "dataEntities": [
+        "portfolio:de-policy"
+      ],
+      "confidence": "high"
+    },
+    {
+      "dataAsset": "document:data/dc-connector-credential",
+      "dataEntities": [
+        "portfolio:de-credential"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "dataAsset": "document:data/dc-usage-ledger",
+      "dataEntities": [
+        "portfolio:de-usage"
+      ],
+      "confidence": "high"
+    },
+    {
+      "dataAsset": "experience:data/ex-xdm-schema",
+      "dataEntities": [
+        "portfolio:de-schema"
+      ],
+      "confidence": "high"
+    },
+    {
+      "dataAsset": "experience:data/ex-experience-event",
+      "dataEntities": [
+        "portfolio:de-event"
+      ],
+      "confidence": "high"
+    },
+    {
+      "dataAsset": "experience:data/ex-connector-dataflow",
+      "dataEntities": [
+        "portfolio:de-schema"
+      ],
+      "confidence": "high"
+    },
+    {
+      "dataAsset": "experience:data/ex-identity-graph",
+      "dataEntities": [
+        "portfolio:de-profile"
+      ],
+      "confidence": "high"
+    },
+    {
+      "dataAsset": "experience:data/ex-customer-profile",
+      "dataEntities": [
+        "portfolio:de-profile"
+      ],
+      "confidence": "high"
+    },
+    {
+      "dataAsset": "experience:data/ex-audience",
+      "dataEntities": [
+        "portfolio:de-audience"
+      ],
+      "confidence": "high"
+    },
+    {
+      "dataAsset": "experience:data/ex-prediction-score",
+      "dataEntities": [
+        "portfolio:de-profile"
+      ],
+      "confidence": "high"
+    },
+    {
+      "dataAsset": "experience:data/ex-usage-policy",
+      "dataEntities": [
+        "portfolio:de-consent"
+      ],
+      "confidence": "high"
+    },
+    {
+      "dataAsset": "experience:data/ex-consent-preference",
+      "dataEntities": [
+        "portfolio:de-consent"
+      ],
+      "confidence": "high"
+    },
+    {
+      "dataAsset": "experience:data/ex-privacy-request",
+      "dataEntities": [
+        "portfolio:de-consent"
+      ],
+      "confidence": "high"
+    },
+    {
+      "dataAsset": "experience:data/ex-platform-access",
+      "dataEntities": [
+        "portfolio:de-policy"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "dataAsset": "experience:data/ex-report-suite",
+      "dataEntities": [
+        "portfolio:de-analysis"
+      ],
+      "confidence": "high"
+    },
+    {
+      "dataAsset": "experience:data/ex-journey-view",
+      "dataEntities": [
+        "portfolio:de-analysis"
+      ],
+      "confidence": "high"
+    },
+    {
+      "dataAsset": "experience:data/ex-analysis-project",
+      "dataEntities": [
+        "portfolio:de-analysis"
+      ],
+      "confidence": "high"
+    },
+    {
+      "dataAsset": "experience:data/ex-content-feature",
+      "dataEntities": [
+        "portfolio:de-analysis"
+      ],
+      "confidence": "high"
+    },
+    {
+      "dataAsset": "experience:data/ex-measurement-plan",
+      "dataEntities": [
+        "portfolio:de-measurement"
+      ],
+      "confidence": "high"
+    },
+    {
+      "dataAsset": "experience:data/ex-journey-definition",
+      "dataEntities": [
+        "portfolio:de-journey"
+      ],
+      "confidence": "high"
+    },
+    {
+      "dataAsset": "experience:data/ex-message-log",
+      "dataEntities": [
+        "portfolio:de-journey"
+      ],
+      "confidence": "high"
+    },
+    {
+      "dataAsset": "experience:data/ex-decision-policy",
+      "dataEntities": [
+        "portfolio:de-journey"
+      ],
+      "confidence": "high"
+    },
+    {
+      "dataAsset": "experience:data/ex-experiment",
+      "dataEntities": [
+        "portfolio:de-experiment"
+      ],
+      "confidence": "high"
+    },
+    {
+      "dataAsset": "experience:data/ex-site-content",
+      "dataEntities": [
+        "portfolio:de-site-content"
+      ],
+      "confidence": "high"
+    },
+    {
+      "dataAsset": "experience:data/ex-digital-asset",
+      "dataEntities": [
+        "portfolio:de-asset"
+      ],
+      "confidence": "high"
+    },
+    {
+      "dataAsset": "experience:data/ex-media-campaign",
+      "dataEntities": [
+        "portfolio:de-ad"
+      ],
+      "confidence": "high"
+    },
+    {
+      "dataAsset": "experience:data/ex-ad-delivery",
+      "dataEntities": [
+        "portfolio:de-ad"
+      ],
+      "confidence": "high"
+    },
+    {
+      "dataAsset": "experience:data/ex-product-catalog",
+      "dataEntities": [
+        "portfolio:de-catalog"
+      ],
+      "confidence": "high"
+    },
+    {
+      "dataAsset": "experience:data/ex-merchandising-view",
+      "dataEntities": [
+        "portfolio:de-catalog"
+      ],
+      "confidence": "high"
+    },
+    {
+      "dataAsset": "experience:data/ex-order",
+      "dataEntities": [
+        "portfolio:de-order"
+      ],
+      "confidence": "high"
+    },
+    {
+      "dataAsset": "experience:data/ex-company-account",
+      "dataEntities": [
+        "portfolio:de-order"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "dataAsset": "experience:data/ex-commerce-integration",
+      "dataEntities": [
+        "portfolio:de-credential"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "dataAsset": "agentic:data/ag-conversation-and-files",
+      "dataEntities": [
+        "portfolio:de-agent-work"
+      ],
+      "confidence": "high"
+    },
+    {
+      "dataAsset": "agentic:data/ag-user-preference-memory",
+      "dataEntities": [
+        "portfolio:de-agent-work"
+      ],
+      "confidence": "high"
+    },
+    {
+      "dataAsset": "agentic:data/ag-work-plan",
+      "dataEntities": [
+        "portfolio:de-agent-work"
+      ],
+      "confidence": "high"
+    },
+    {
+      "dataAsset": "agentic:data/ag-project-and-template",
+      "dataEntities": [
+        "portfolio:de-agent-work"
+      ],
+      "confidence": "high"
+    },
+    {
+      "dataAsset": "agentic:data/ag-campaign-health-finding",
+      "dataEntities": [
+        "portfolio:de-agent-work"
+      ],
+      "confidence": "high"
+    },
+    {
+      "dataAsset": "agentic:data/ag-user-access-policy",
+      "dataEntities": [
+        "portfolio:de-policy"
+      ],
+      "confidence": "high"
+    },
+    {
+      "dataAsset": "agentic:data/ag-approval-request",
+      "dataEntities": [
+        "portfolio:de-agent-work"
+      ],
+      "confidence": "high"
+    },
+    {
+      "dataAsset": "agentic:data/ag-audit-event",
+      "dataEntities": [
+        "portfolio:de-audit-event"
+      ],
+      "confidence": "high"
+    },
+    {
+      "dataAsset": "agentic:data/ag-skill-and-connector-catalog",
+      "dataEntities": [
+        "portfolio:de-agent-catalog"
+      ],
+      "confidence": "high"
+    },
+    {
+      "dataAsset": "agentic:data/ag-experiment-knowledge",
+      "dataEntities": [
+        "portfolio:de-experiment"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "dataAsset": "agentic:data/ag-team-campaign",
+      "dataEntities": [
+        "portfolio:de-agent-work"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "dataAsset": "agentic:data/ag-brand-source-material",
+      "dataEntities": [
+        "portfolio:de-brand-rule"
+      ],
+      "confidence": "high"
+    },
+    {
+      "dataAsset": "agentic:data/ag-brand-ontology",
+      "dataEntities": [
+        "portfolio:de-brand-rule"
+      ],
+      "confidence": "high"
+    },
+    {
+      "dataAsset": "agentic:data/ag-brand-finding",
+      "dataEntities": [
+        "portfolio:de-brand-rule"
+      ],
+      "confidence": "high"
+    },
+    {
+      "dataAsset": "agentic:data/ag-review-feedback",
+      "dataEntities": [
+        "portfolio:de-brand-rule"
+      ],
+      "confidence": "high"
+    },
+    {
+      "dataAsset": "agentic:data/ag-prompt-library",
+      "dataEntities": [
+        "portfolio:de-ai-visibility"
+      ],
+      "confidence": "high"
+    },
+    {
+      "dataAsset": "agentic:data/ag-ai-answer-record",
+      "dataEntities": [
+        "portfolio:de-ai-visibility"
+      ],
+      "confidence": "high"
+    },
+    {
+      "dataAsset": "agentic:data/ag-visibility-metric",
+      "dataEntities": [
+        "portfolio:de-ai-visibility"
+      ],
+      "confidence": "high"
+    },
+    {
+      "dataAsset": "agentic:data/ag-agentic-traffic-aggregate",
+      "dataEntities": [
+        "portfolio:de-ai-visibility"
+      ],
+      "confidence": "high"
+    },
+    {
+      "dataAsset": "agentic:data/ag-market-intelligence-dataset",
+      "dataEntities": [
+        "portfolio:de-market-data"
+      ],
+      "confidence": "high"
+    },
+    {
+      "dataAsset": "agentic:data/ag-optimization-opportunity",
+      "dataEntities": [
+        "portfolio:de-ai-visibility"
+      ],
+      "confidence": "high"
+    },
+    {
+      "dataAsset": "agentic:data/ag-edge-optimization-configuration",
+      "dataEntities": [
+        "portfolio:de-ai-visibility"
+      ],
+      "confidence": "high"
+    },
+    {
+      "dataAsset": "agentic:data/ag-impact-measurement",
+      "dataEntities": [
+        "portfolio:de-ai-visibility"
+      ],
+      "confidence": "high"
+    },
+    {
+      "dataAsset": "agentic:data/ag-concierge-configuration",
+      "dataEntities": [
+        "portfolio:de-visitor-chat"
+      ],
+      "confidence": "high"
+    },
+    {
+      "dataAsset": "agentic:data/ag-concierge-conversation",
+      "dataEntities": [
+        "portfolio:de-visitor-chat"
+      ],
+      "confidence": "high"
+    }
+  ],
+  "customerLinks": [
+    {
+      "customer": "enterprise:customer/cito",
+      "stakeholders": [
+        "portfolio:sh-customer-owners"
+      ]
+    },
+    {
+      "customer": "enterprise:customer/cmoe",
+      "stakeholders": [
+        "portfolio:sh-marketing-buyers"
+      ]
+    },
+    {
+      "customer": "enterprise:customer/mktr",
+      "stakeholders": [
+        "portfolio:sh-marketing-buyers"
+      ]
+    },
+    {
+      "customer": "enterprise:customer/brnd",
+      "stakeholders": [
+        "portfolio:sh-marketing-buyers"
+      ]
+    },
+    {
+      "customer": "enterprise:customer/crop",
+      "stakeholders": [
+        "portfolio:sh-creative-users"
+      ]
+    },
+    {
+      "customer": "enterprise:customer/itad",
+      "stakeholders": [
+        "portfolio:sh-customer-admins"
+      ]
+    },
+    {
+      "customer": "enterprise:customer/scgv",
+      "stakeholders": [
+        "portfolio:sh-customer-security"
+      ]
+    },
+    {
+      "customer": "enterprise:customer/devl",
+      "stakeholders": [
+        "portfolio:sh-customer-developers"
+      ]
+    },
+    {
+      "customer": "enterprise:customer/cons",
+      "stakeholders": [
+        "portfolio:sh-recipients"
+      ]
+    },
+    {
+      "customer": "creative:customer/crtv",
+      "stakeholders": [
+        "portfolio:sh-creative-users"
+      ]
+    },
+    {
+      "customer": "creative:customer/crop",
+      "stakeholders": [
+        "portfolio:sh-creative-users"
+      ]
+    },
+    {
+      "customer": "creative:customer/mktr",
+      "stakeholders": [
+        "portfolio:sh-marketing-buyers"
+      ]
+    },
+    {
+      "customer": "creative:customer/brnd",
+      "stakeholders": [
+        "portfolio:sh-marketing-buyers"
+      ]
+    },
+    {
+      "customer": "creative:customer/itad",
+      "stakeholders": [
+        "portfolio:sh-customer-admins"
+      ]
+    },
+    {
+      "customer": "creative:customer/scgv",
+      "stakeholders": [
+        "portfolio:sh-customer-security"
+      ]
+    },
+    {
+      "customer": "creative:customer/devl",
+      "stakeholders": [
+        "portfolio:sh-customer-developers"
+      ]
+    },
+    {
+      "customer": "document:customer/know",
+      "stakeholders": [
+        "portfolio:sh-document-users"
+      ]
+    },
+    {
+      "customer": "document:customer/lega",
+      "stakeholders": [
+        "portfolio:sh-document-users"
+      ]
+    },
+    {
+      "customer": "document:customer/send",
+      "stakeholders": [
+        "portfolio:sh-document-users"
+      ]
+    },
+    {
+      "customer": "document:customer/cons",
+      "stakeholders": [
+        "portfolio:sh-recipients"
+      ]
+    },
+    {
+      "customer": "document:customer/itad",
+      "stakeholders": [
+        "portfolio:sh-customer-admins"
+      ]
+    },
+    {
+      "customer": "document:customer/scgv",
+      "stakeholders": [
+        "portfolio:sh-customer-security"
+      ]
+    },
+    {
+      "customer": "document:customer/devl",
+      "stakeholders": [
+        "portfolio:sh-customer-developers"
+      ]
+    },
+    {
+      "customer": "experience:customer/mktr",
+      "stakeholders": [
+        "portfolio:sh-marketing-buyers"
+      ]
+    },
+    {
+      "customer": "experience:customer/webl",
+      "stakeholders": [
+        "portfolio:sh-digital-teams"
+      ]
+    },
+    {
+      "customer": "experience:customer/medi",
+      "stakeholders": [
+        "portfolio:sh-digital-teams"
+      ]
+    },
+    {
+      "customer": "experience:customer/merc",
+      "stakeholders": [
+        "portfolio:sh-digital-teams"
+      ]
+    },
+    {
+      "customer": "experience:customer/anly",
+      "stakeholders": [
+        "portfolio:sh-digital-teams"
+      ]
+    },
+    {
+      "customer": "experience:customer/cmoe",
+      "stakeholders": [
+        "portfolio:sh-marketing-buyers"
+      ]
+    },
+    {
+      "customer": "experience:customer/devl",
+      "stakeholders": [
+        "portfolio:sh-customer-developers"
+      ]
+    },
+    {
+      "customer": "experience:customer/scgv",
+      "stakeholders": [
+        "portfolio:sh-customer-security"
+      ]
+    },
+    {
+      "customer": "experience:customer/cons",
+      "stakeholders": [
+        "portfolio:sh-recipients"
+      ]
+    },
+    {
+      "customer": "agentic:customer/mktr",
+      "stakeholders": [
+        "portfolio:sh-marketing-buyers"
+      ]
+    },
+    {
+      "customer": "agentic:customer/brnd",
+      "stakeholders": [
+        "portfolio:sh-marketing-buyers"
+      ]
+    },
+    {
+      "customer": "agentic:customer/geov",
+      "stakeholders": [
+        "portfolio:sh-digital-teams"
+      ]
+    },
+    {
+      "customer": "agentic:customer/cmoe",
+      "stakeholders": [
+        "portfolio:sh-marketing-buyers"
+      ]
+    },
+    {
+      "customer": "agentic:customer/itad",
+      "stakeholders": [
+        "portfolio:sh-customer-admins"
+      ]
+    },
+    {
+      "customer": "agentic:customer/scgv",
+      "stakeholders": [
+        "portfolio:sh-customer-security"
+      ]
+    },
+    {
+      "customer": "agentic:customer/cons",
+      "stakeholders": [
+        "portfolio:sh-recipients"
+      ]
+    }
+  ],
   "viewLinks": [
     {
       "type": "uses",
