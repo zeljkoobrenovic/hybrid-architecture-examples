@@ -1,0 +1,384 @@
+{
+  "config": {
+    "generated_at": "2026-12-15T06:00:00Z",
+    "source": "synthetic: ABN AMRO group platform service report",
+    "synthetic": true,
+    "note": "Synthetic evidence invented for the illustrative BUX architecture.",
+    "summary": {
+      "platforms": 13
+    }
+  },
+  "fragments": [
+    {
+      "id": "group-service/ciam",
+      "type": "platform-service",
+      "icon": "evidence-dc.png",
+      "title": "Group CIAM (modelled)",
+      "description": "Quarterly service report of the group platform.",
+      "facts": [
+        {
+          "key": "consumers",
+          "label": "group companies served",
+          "value": 3
+        },
+        {
+          "key": "p1Incidents90d",
+          "label": "P1 incidents (90 days)",
+          "value": 0,
+          "summable": true
+        }
+      ],
+      "links": [],
+      "tags": [
+        "group",
+        "service-report"
+      ],
+      "subjects": [
+        "abn-group:app-ciam"
+      ]
+    },
+    {
+      "id": "group-service/workforce-iam",
+      "type": "platform-service",
+      "icon": "evidence-dc.png",
+      "title": "Workforce Identity (modelled)",
+      "description": "Quarterly service report of the group platform.",
+      "facts": [
+        {
+          "key": "consumers",
+          "label": "group companies served",
+          "value": 2
+        },
+        {
+          "key": "p1Incidents90d",
+          "label": "P1 incidents (90 days)",
+          "value": 1,
+          "summable": true
+        }
+      ],
+      "links": [],
+      "tags": [
+        "group",
+        "service-report"
+      ],
+      "subjects": [
+        "abn-group:app-workforce-iam"
+      ]
+    },
+    {
+      "id": "group-service/soc",
+      "type": "platform-service",
+      "icon": "evidence-dc.png",
+      "title": "Group SOC Service (modelled)",
+      "description": "Quarterly service report of the group platform.",
+      "facts": [
+        {
+          "key": "consumers",
+          "label": "group companies served",
+          "value": 2
+        },
+        {
+          "key": "p1Incidents90d",
+          "label": "P1 incidents (90 days)",
+          "value": 1,
+          "summable": true
+        }
+      ],
+      "links": [],
+      "tags": [
+        "group",
+        "service-report"
+      ],
+      "subjects": [
+        "abn-group:app-soc"
+      ]
+    },
+    {
+      "id": "group-service/ict-register",
+      "type": "platform-service",
+      "icon": "evidence-dc.png",
+      "title": "ICT & Third-Party Register (modelled)",
+      "description": "Quarterly service report of the group platform.",
+      "facts": [
+        {
+          "key": "consumers",
+          "label": "group companies served",
+          "value": 3
+        },
+        {
+          "key": "p1Incidents90d",
+          "label": "P1 incidents (90 days)",
+          "value": 0,
+          "summable": true
+        }
+      ],
+      "links": [],
+      "tags": [
+        "group",
+        "service-report"
+      ],
+      "subjects": [
+        "abn-group:app-ict-register"
+      ]
+    },
+    {
+      "id": "group-service/savings-ledger",
+      "type": "platform-service",
+      "icon": "evidence-dc.png",
+      "title": "Savings Ledger (modelled)",
+      "description": "Quarterly service report of the group platform.",
+      "facts": [
+        {
+          "key": "consumers",
+          "label": "group companies served",
+          "value": 6
+        },
+        {
+          "key": "p1Incidents90d",
+          "label": "P1 incidents (90 days)",
+          "value": 3,
+          "summable": true
+        }
+      ],
+      "links": [],
+      "tags": [
+        "group",
+        "service-report"
+      ],
+      "subjects": [
+        "abn-group:app-savings-ledger"
+      ]
+    },
+    {
+      "id": "group-service/clearing",
+      "type": "platform-service",
+      "icon": "evidence-dc.png",
+      "title": "Clearing Custody & Settlement (modelled)",
+      "description": "Quarterly service report of the group platform.",
+      "facts": [
+        {
+          "key": "monthlyCost",
+          "label": "monthly charge to BUX",
+          "value": 33270.0,
+          "summable": true,
+          "unit": "EUR"
+        },
+        {
+          "key": "consumers",
+          "label": "group companies served",
+          "value": 14
+        },
+        {
+          "key": "p1Incidents90d",
+          "label": "P1 incidents (90 days)",
+          "value": 1,
+          "summable": true
+        }
+      ],
+      "links": [],
+      "tags": [
+        "group",
+        "service-report"
+      ],
+      "subjects": [
+        "abn-group:app-clearing"
+      ]
+    },
+    {
+      "id": "group-service/clearing-files",
+      "type": "platform-service",
+      "icon": "evidence-dc.png",
+      "title": "Clearing File Exchange (modelled)",
+      "description": "Quarterly service report of the group platform.",
+      "facts": [
+        {
+          "key": "consumers",
+          "label": "group companies served",
+          "value": 14
+        },
+        {
+          "key": "p1Incidents90d",
+          "label": "P1 incidents (90 days)",
+          "value": 0,
+          "summable": true
+        }
+      ],
+      "links": [],
+      "tags": [
+        "group",
+        "service-report"
+      ],
+      "subjects": [
+        "abn-group:app-clearing-files"
+      ]
+    },
+    {
+      "id": "group-service/finance",
+      "type": "platform-service",
+      "icon": "evidence-dc.png",
+      "title": "Group Finance (modelled)",
+      "description": "Quarterly service report of the group platform.",
+      "facts": [
+        {
+          "key": "consumers",
+          "label": "group companies served",
+          "value": 6
+        },
+        {
+          "key": "p1Incidents90d",
+          "label": "P1 incidents (90 days)",
+          "value": 1,
+          "summable": true
+        }
+      ],
+      "links": [],
+      "tags": [
+        "group",
+        "service-report"
+      ],
+      "subjects": [
+        "abn-group:app-finance"
+      ]
+    },
+    {
+      "id": "group-service/treasury",
+      "type": "platform-service",
+      "icon": "evidence-dc.png",
+      "title": "Group Treasury (modelled)",
+      "description": "Quarterly service report of the group platform.",
+      "facts": [
+        {
+          "key": "consumers",
+          "label": "group companies served",
+          "value": 5
+        },
+        {
+          "key": "p1Incidents90d",
+          "label": "P1 incidents (90 days)",
+          "value": 1,
+          "summable": true
+        }
+      ],
+      "links": [],
+      "tags": [
+        "group",
+        "service-report"
+      ],
+      "subjects": [
+        "abn-group:app-treasury"
+      ]
+    },
+    {
+      "id": "group-service/legacy-consolidation",
+      "type": "platform-service",
+      "icon": "evidence-dc.png",
+      "title": "Legacy Consolidation Tool (modelled)",
+      "description": "Quarterly service report of the group platform.",
+      "facts": [
+        {
+          "key": "consumers",
+          "label": "group companies served",
+          "value": 5
+        },
+        {
+          "key": "p1Incidents90d",
+          "label": "P1 incidents (90 days)",
+          "value": 1,
+          "summable": true
+        }
+      ],
+      "links": [],
+      "tags": [
+        "group",
+        "service-report"
+      ],
+      "subjects": [
+        "abn-group:app-legacy-consolidation"
+      ]
+    },
+    {
+      "id": "group-service/api-platform",
+      "type": "platform-service",
+      "icon": "evidence-dc.png",
+      "title": "Group API Platform (modelled)",
+      "description": "Quarterly service report of the group platform.",
+      "facts": [
+        {
+          "key": "consumers",
+          "label": "group companies served",
+          "value": 3
+        },
+        {
+          "key": "p1Incidents90d",
+          "label": "P1 incidents (90 days)",
+          "value": 0,
+          "summable": true
+        }
+      ],
+      "links": [],
+      "tags": [
+        "group",
+        "service-report"
+      ],
+      "subjects": [
+        "abn-group:app-api-platform"
+      ]
+    },
+    {
+      "id": "group-service/data-lake",
+      "type": "platform-service",
+      "icon": "evidence-dc.png",
+      "title": "Group Data Lake (modelled)",
+      "description": "Quarterly service report of the group platform.",
+      "facts": [
+        {
+          "key": "consumers",
+          "label": "group companies served",
+          "value": 5
+        },
+        {
+          "key": "p1Incidents90d",
+          "label": "P1 incidents (90 days)",
+          "value": 0,
+          "summable": true
+        }
+      ],
+      "links": [],
+      "tags": [
+        "group",
+        "service-report"
+      ],
+      "subjects": [
+        "abn-group:app-data-lake"
+      ]
+    },
+    {
+      "id": "group-service/workplace",
+      "type": "platform-service",
+      "icon": "evidence-dc.png",
+      "title": "Group Workplace (modelled)",
+      "description": "Quarterly service report of the group platform.",
+      "facts": [
+        {
+          "key": "consumers",
+          "label": "group companies served",
+          "value": 5
+        },
+        {
+          "key": "p1Incidents90d",
+          "label": "P1 incidents (90 days)",
+          "value": 0,
+          "summable": true
+        }
+      ],
+      "links": [],
+      "tags": [
+        "group",
+        "service-report"
+      ],
+      "subjects": [
+        "abn-group:app-workplace"
+      ]
+    }
+  ]
+}

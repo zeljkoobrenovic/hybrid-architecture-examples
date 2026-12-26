@@ -1,5 +1,5 @@
 {
-  "description": "Authored links between the BUX product view (Productscape) and the BUX portfolio view (EA). Each link is a judgment from names and descriptions on both sides, with a confidence level.",
+  "description": "Authored links between the BUX product view (Productscape), the BUX portfolio view (EA) and the ABN AMRO group portfolio view (EA). Each link is a judgment from names, descriptions, interfaces and work packages on both sides, with a confidence level.",
   "brickLinks": [
     {
       "brick": "bux-product:brick/onbd",
@@ -615,5 +615,175 @@
     "lowLicenceUtilisation": 0.7,
     "highP1Incidents90d": 3,
     "costRisingPercent": 10
-  }
+  },
+  "viewLinks": [
+    {
+      "type": "same-as",
+      "from": "bux-portfolio:app-group-ciam",
+      "to": "abn-group:app-ciam",
+      "confidence": "high",
+      "note": "BUX models the group platform as a boundary element; the group portfolio models the platform itself."
+    },
+    {
+      "type": "same-as",
+      "from": "bux-portfolio:app-abn-savings-ledger",
+      "to": "abn-group:app-savings-ledger",
+      "confidence": "high",
+      "note": "BUX models the group platform as a boundary element; the group portfolio models the platform itself."
+    },
+    {
+      "type": "same-as",
+      "from": "bux-portfolio:app-clearing-platform",
+      "to": "abn-group:app-clearing",
+      "confidence": "high",
+      "note": "BUX models the group platform as a boundary element; the group portfolio models the platform itself."
+    },
+    {
+      "type": "same-as",
+      "from": "bux-portfolio:app-group-finance",
+      "to": "abn-group:app-finance",
+      "confidence": "high",
+      "note": "BUX models the group platform as a boundary element; the group portfolio models the platform itself."
+    },
+    {
+      "type": "same-as",
+      "from": "bux-portfolio:app-group-soc",
+      "to": "abn-group:app-soc",
+      "confidence": "high",
+      "note": "BUX models the group platform as a boundary element; the group portfolio models the platform itself."
+    },
+    {
+      "type": "same-as",
+      "from": "bux-portfolio:app-group-workforce-iam",
+      "to": "abn-group:app-workforce-iam",
+      "confidence": "high",
+      "note": "BUX models the group platform as a boundary element; the group portfolio models the platform itself."
+    },
+    {
+      "type": "same-as",
+      "from": "bux-portfolio:tech-abn-landing-zone",
+      "to": "abn-group:tech-azure",
+      "confidence": "high",
+      "note": "The same group technology, listed in both technology portfolios."
+    },
+    {
+      "type": "same-as",
+      "from": "bux-portfolio:tech-group-ciam",
+      "to": "abn-group:tech-ciam",
+      "confidence": "high",
+      "note": "The same group technology, listed in both technology portfolios."
+    },
+    {
+      "type": "same-as",
+      "from": "bux-portfolio:tech-group-soc",
+      "to": "abn-group:tech-soc",
+      "confidence": "high",
+      "note": "The same group technology, listed in both technology portfolios."
+    },
+    {
+      "type": "same-as",
+      "from": "bux-portfolio:tech-sap-group",
+      "to": "abn-group:tech-sap",
+      "confidence": "high",
+      "note": "The same group technology, listed in both technology portfolios."
+    },
+    {
+      "type": "same-as",
+      "from": "bux-portfolio:tech-entra",
+      "to": "abn-group:tech-entra",
+      "confidence": "high",
+      "note": "The same group technology, listed in both technology portfolios."
+    },
+    {
+      "type": "same-as",
+      "from": "bux-portfolio:tech-m365",
+      "to": "abn-group:tech-m365",
+      "confidence": "high",
+      "note": "The same group technology, listed in both technology portfolios."
+    },
+    {
+      "type": "same-as",
+      "from": "bux-portfolio:org-abn-group",
+      "to": "abn-group:org-group",
+      "confidence": "high",
+      "note": "BUX shows the group platform functions as one aggregated unit; the group portfolio splits it into teams."
+    },
+    {
+      "type": "same-as",
+      "from": "bux-portfolio:de-savings-account",
+      "to": "abn-group:de-savings-account",
+      "confidence": "high",
+      "note": "One record: the group ledger holds the account, BUX shows it."
+    },
+    {
+      "type": "migrates-to",
+      "from": "bux-portfolio:app-client-identity",
+      "to": "abn-group:app-ciam",
+      "confidence": "high",
+      "note": "BUX work package wp-group-ciam."
+    },
+    {
+      "type": "migrates-to",
+      "from": "bux-portfolio:app-finance-erp",
+      "to": "abn-group:app-finance",
+      "confidence": "high",
+      "note": "BUX work package wp-group-finance."
+    },
+    {
+      "type": "migrates-to",
+      "from": "bux-portfolio:app-treasury-sheets",
+      "to": "abn-group:app-treasury",
+      "confidence": "high",
+      "note": "BUX work package wp-group-finance moves liquidity management to group treasury."
+    },
+    {
+      "type": "migrates-to",
+      "from": "bux-portfolio:app-security-monitoring",
+      "to": "abn-group:app-soc",
+      "confidence": "high",
+      "note": "BUX work package wp-group-security."
+    },
+    {
+      "type": "migrates-to",
+      "from": "bux-portfolio:app-workforce-iam",
+      "to": "abn-group:app-workforce-iam",
+      "confidence": "high",
+      "note": "BUX work package wp-group-security."
+    },
+    {
+      "type": "migrates-to",
+      "from": "bux-portfolio:app-workplace",
+      "to": "abn-group:app-workplace",
+      "confidence": "high",
+      "note": "BUX work package wp-group-security moves collaboration to the group Microsoft 365 tenant."
+    },
+    {
+      "type": "uses",
+      "from": "bux-portfolio:app-recon-legacy",
+      "to": "abn-group:app-clearing-files",
+      "confidence": "high",
+      "note": "Reads clearing positions as CSV over SFTP (BUX interface if-clearing-positions)."
+    },
+    {
+      "type": "uses",
+      "from": "bux-portfolio:app-recon-platform",
+      "to": "abn-group:app-clearing-files",
+      "confidence": "high",
+      "note": "Designed to read statement files over SFTP (BUX interface if-clearing-positions-new)."
+    },
+    {
+      "type": "uses",
+      "from": "bux-portfolio:app-corporate-actions",
+      "to": "abn-group:app-clearing-files",
+      "confidence": "high",
+      "note": "Reads corporate action files over SFTP (BUX interface if-clearing-ca)."
+    },
+    {
+      "type": "uses",
+      "from": "bux-portfolio:app-sec-lending",
+      "to": "abn-group:app-clearing-files",
+      "confidence": "medium",
+      "note": "Reads lending data as CSV over SFTP (BUX interface if-lending-agent). The link assumes it uses the same exchange."
+    }
+  ]
 }

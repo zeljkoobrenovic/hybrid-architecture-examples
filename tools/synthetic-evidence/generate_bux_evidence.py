@@ -17,6 +17,7 @@ planted findings so the reconciliation view has something to show:
 - low SaaS licence utilisation
 - orphan cloud accounts and repositories that map to nothing in either model
 - applications with no observed footprint at all
+- one cost seen from both sides: BUX's clearing recharge and the group's charge to BUX
 
 People data is aggregated to organization units; there are no individual records.
 Run from the unified-architecture-examples root: python3 tools/synthetic-evidence/generate_bux_evidence.py
@@ -28,6 +29,7 @@ import random
 
 ROOT = Path(__file__).resolve().parents[2]
 ARCH = ROOT.parent / 'ea-examples/_config/architectures/financial-services/bux'  # the portfolio view's sources
+GROUP_ARCH = ARCH.parent / 'abn-amro-group'  # the group portfolio view's sources
 ARCHITECTURE = ROOT / '_config/unified-architectures/bux'
 OUT = ARCHITECTURE / 'evidence'
 GENERATED_AT = '2026-12-15T06:00:00Z'
@@ -254,3 +256,21 @@ for unit in units:
                             fact('contractorShare', 'contractor share', round(rng.uniform(0.0, 0.35), 2))],
                   'links': [], 'tags': ['people', 'aggregated'], 'subjects': [f'bux-portfolio:{unit["id"]}']})
 write('organization.json', 'synthetic: HR Suite head count, aggregated per organization unit', teams, {'units': len(teams)})
+
+# ---------------------------------------------------------------- group platform service report (the group's side)
+CONSUMERS = {'app-clearing': 14, 'app-clearing-files': 14}  # group companies using a platform; others are drawn at random
+clearing = next(r for r in recharges if r['id'] == 'group/clearing-platform')
+charged = next(f['value'] for f in clearing['facts'] if f['key'] == 'monthlyCost')
+services = []
+for domain in json.loads((GROUP_ARCH / 'applications/applications.json').read_text(encoding='utf-8'))['domains']:
+    for app in domain['applications']:
+        if app['lifecycle'] in ('planned', 'retired'):
+            continue
+        facts = [fact('consumers', 'group companies served', CONSUMERS.get(app['id']) or rng.randint(2, 6)),
+                 fact('p1Incidents90d', 'P1 incidents (90 days)', 3 if app['id'] == 'app-savings-ledger' else rng.randint(0, 1), True)]
+        if app['id'] == 'app-clearing':  # planted: the same money as the recharge BUX pays
+            facts.insert(0, fact('monthlyCost', 'monthly charge to BUX', charged, True, 'EUR'))
+        services.append({'id': f'group-service/{app["id"].removeprefix("app-")}', 'type': 'platform-service', 'icon': 'evidence-dc.png',
+                         'title': app['name'], 'description': 'Quarterly service report of the group platform.', 'facts': facts,
+                         'links': [], 'tags': ['group', 'service-report'], 'subjects': [f'abn-group:{app["id"]}']})
+write('group-service-reports.json', 'synthetic: ABN AMRO group platform service report', services, {'platforms': len(services)})

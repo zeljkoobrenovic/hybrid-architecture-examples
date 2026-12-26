@@ -1,0 +1,381 @@
+{
+  "description": "Links between the five Adobe product views, from the external systems recorded on each family's bricks and the persona table and product connections in the enterprise view's DOMAIN.md. Confidence of uses links: high = the enterprise view calls the connection documented; medium = recorded by a family, but inferred or not listed by the enterprise view; low = announced, inferred only, or undocumented. The enterprise view's summary bricks are not linked to the bricks they summarise, because a summary is not the same thing as one of its parts; only its two shared bricks (heid, hedv) are linked. Connections inside one family are left to that family's productscape. The source models show no Acrobat Sign link to Experience Platform or Coworker, so there is none here.",
+  "brickLinks": [],
+  "productLinks": [],
+  "dataLinks": [],
+  "customerLinks": [],
+  "viewLinks": [
+    {
+      "type": "uses",
+      "from": "agentic:brick/agpj",
+      "to": "creative:brick/crwf",
+      "confidence": "high",
+      "note": "Documented: Coworker creates and updates tasks and requests in Workfront, through its MCP server."
+    },
+    {
+      "type": "uses",
+      "from": "agentic:brick/agbo",
+      "to": "creative:brick/crwa",
+      "confidence": "high",
+      "note": "Documented: Brand Intelligence learns from review comments and approval decisions in Workfront."
+    },
+    {
+      "type": "uses",
+      "from": "agentic:brick/agbo",
+      "to": "creative:brick/crrv",
+      "confidence": "medium",
+      "note": "Frame.io annotations as a source for brand rules; recorded by the agentic model only."
+    },
+    {
+      "type": "uses",
+      "from": "agentic:brick/agbv",
+      "to": "creative:brick/crwa",
+      "confidence": "high",
+      "note": "Documented: brand check findings are shown to Workfront reviewers."
+    },
+    {
+      "type": "uses",
+      "from": "agentic:brick/agbv",
+      "to": "creative:brick/crrv",
+      "confidence": "medium",
+      "note": "Brand check findings shown in Frame.io; recorded by the agentic model only."
+    },
+    {
+      "type": "uses",
+      "from": "agentic:brick/agba",
+      "to": "creative:brick/crff",
+      "confidence": "medium",
+      "note": "Drafts are edited and produced with Firefly; recorded by the agentic model only."
+    },
+    {
+      "type": "uses",
+      "from": "agentic:brick/agba",
+      "to": "creative:brick/crgc",
+      "confidence": "medium",
+      "note": "Drafts are reviewed and activated in GenStudio; recorded by the agentic model only."
+    },
+    {
+      "type": "uses",
+      "from": "agentic:brick/agba",
+      "to": "creative:brick/crap",
+      "confidence": "low",
+      "note": "Announced on 10 November 2026: Brand Intelligence inside Photoshop, Illustrator and InDesign. Check whether it has been released."
+    },
+    {
+      "type": "uses",
+      "from": "agentic:brick/agau",
+      "to": "experience:brick/exau",
+      "confidence": "high",
+      "note": "Documented: Coworker prepares audiences that are created and kept in Real-Time CDP."
+    },
+    {
+      "type": "uses",
+      "from": "agentic:brick/agau",
+      "to": "experience:brick/exjo",
+      "confidence": "high",
+      "note": "Documented: Coworker drafts journeys that are published in Journey Optimizer."
+    },
+    {
+      "type": "uses",
+      "from": "agentic:brick/agex",
+      "to": "experience:brick/extg",
+      "confidence": "high",
+      "note": "Documented: Coworker creates and reads Adobe Target activities. A separate agent page lists creating experiments as out of scope."
+    },
+    {
+      "type": "uses",
+      "from": "agentic:brick/agrp",
+      "to": "experience:brick/exws",
+      "confidence": "high",
+      "note": "Documented: Coworker reports from Customer Journey Analytics and Adobe Analytics."
+    },
+    {
+      "type": "uses",
+      "from": "agentic:brick/aggw",
+      "to": "experience:brick/expl",
+      "confidence": "high",
+      "note": "Documented: Coworker reaches Experience Platform through governed APIs; recorded on both sides."
+    },
+    {
+      "type": "uses",
+      "from": "agentic:brick/agsp",
+      "to": "experience:brick/expl",
+      "confidence": "high",
+      "note": "Documented: Agent Orchestrator reads audience, dataset and journey metadata from Experience Platform; recorded on both sides."
+    },
+    {
+      "type": "uses",
+      "from": "agentic:brick/agbo",
+      "to": "experience:brick/exas",
+      "confidence": "medium",
+      "note": "Approved assets from Experience Manager feed the brand rules; recorded by the agentic model only."
+    },
+    {
+      "type": "uses",
+      "from": "agentic:brick/agtr",
+      "to": "experience:brick/exws",
+      "confidence": "high",
+      "note": "Documented: agentic traffic is read with engagement and revenue from connected analytics."
+    },
+    {
+      "type": "uses",
+      "from": "agentic:brick/aged",
+      "to": "experience:brick/exst",
+      "confidence": "medium",
+      "note": "Fixes change source pages in Experience Manager Sites when the customer uses it; recorded by the agentic model, inferred by the enterprise model."
+    },
+    {
+      "type": "uses",
+      "from": "agentic:brick/agcn",
+      "to": "experience:brick/exdl",
+      "confidence": "medium",
+      "note": "Brand Concierge keeps catalogue data and permitted conversation events in Experience Platform; recorded by the agentic model only."
+    },
+    {
+      "type": "uses",
+      "from": "creative:brick/crwa",
+      "to": "experience:brick/exas",
+      "confidence": "medium",
+      "note": "Approved files and metadata are filed in Experience Manager Assets; recorded on both sides, but the enterprise model marks the route as inferred."
+    },
+    {
+      "type": "uses",
+      "from": "creative:brick/crap",
+      "to": "experience:brick/exas",
+      "confidence": "medium",
+      "note": "Finished files are filed through the asset connector; recorded on both sides, not listed by the enterprise model."
+    },
+    {
+      "type": "uses",
+      "from": "creative:brick/crgc",
+      "to": "experience:brick/exau",
+      "confidence": "medium",
+      "note": "Audience definitions from Real-Time CDP inform variants; recorded by the creative model only."
+    },
+    {
+      "type": "uses",
+      "from": "creative:brick/crbk",
+      "to": "agentic:brick/agbv",
+      "confidence": "low",
+      "note": "Announced: Brand Intelligence as a further brand check in Creative Production. Check whether it has been released."
+    },
+    {
+      "type": "uses",
+      "from": "creative:brick/crgb",
+      "to": "agentic:brick/agbo",
+      "confidence": "low",
+      "note": "GenStudio guidelines and Brand Intelligence both hold brand rules; how they exchange data is not documented. Which one leads?"
+    },
+    {
+      "type": "uses",
+      "from": "document:brick/dcex",
+      "to": "creative:brick/crxe",
+      "confidence": "high",
+      "note": "Documented: Acrobat Studio bundles Express Premium and opens files in Express."
+    },
+    {
+      "type": "uses",
+      "from": "document:brick/dcex",
+      "to": "creative:brick/crff",
+      "confidence": "medium",
+      "note": "Firefly images for slides; recorded by the document model only."
+    },
+    {
+      "type": "uses",
+      "from": "agentic:brick/agac",
+      "to": "enterprise:brick/heid",
+      "confidence": "high",
+      "note": "Documented: access is tied to organisation users. Coworker user groups did not yet synchronise with Admin Console in November 2026."
+    },
+    {
+      "type": "uses",
+      "from": "creative:brick/crad",
+      "to": "enterprise:brick/heid",
+      "confidence": "medium",
+      "note": "The creative model's part of the Admin Console; the enterprise model lists it as related."
+    },
+    {
+      "type": "uses",
+      "from": "document:brick/dcad",
+      "to": "enterprise:brick/heid",
+      "confidence": "medium",
+      "note": "Acrobat administration builds on Adobe identity and the Admin Console; an outside system in the document model."
+    },
+    {
+      "type": "uses",
+      "from": "creative:brick/crsv",
+      "to": "enterprise:brick/hedv",
+      "confidence": "low",
+      "note": "Inferred: Firefly Services calls need a registered project and credential."
+    },
+    {
+      "type": "uses",
+      "from": "document:brick/dcsa",
+      "to": "enterprise:brick/hedv",
+      "confidence": "low",
+      "note": "Inferred: agreement integrations use Acrobat Sign APIs, whose credentials are managed apart from some other Adobe products."
+    },
+    {
+      "type": "uses",
+      "from": "experience:brick/exci",
+      "to": "enterprise:brick/hedv",
+      "confidence": "low",
+      "note": "Inferred: Commerce extensions use Adobe APIs and events."
+    },
+    {
+      "type": "uses",
+      "from": "agentic:brick/aggw",
+      "to": "enterprise:brick/hedv",
+      "confidence": "low",
+      "note": "Inferred: custom skills and connections need controlled access to APIs."
+    },
+    {
+      "type": "same-as",
+      "from": "enterprise:customer/cmoe",
+      "to": "experience:customer/cmoe",
+      "confidence": "high",
+      "note": "The enterprise model merges this persona from the families."
+    },
+    {
+      "type": "same-as",
+      "from": "enterprise:customer/cmoe",
+      "to": "agentic:customer/cmoe",
+      "confidence": "high",
+      "note": "The enterprise model merges this persona from the families."
+    },
+    {
+      "type": "same-as",
+      "from": "enterprise:customer/mktr",
+      "to": "creative:customer/mktr",
+      "confidence": "high",
+      "note": "The enterprise model merges this persona from the families."
+    },
+    {
+      "type": "same-as",
+      "from": "enterprise:customer/mktr",
+      "to": "experience:customer/mktr",
+      "confidence": "high",
+      "note": "The enterprise model merges this persona from the families."
+    },
+    {
+      "type": "same-as",
+      "from": "enterprise:customer/mktr",
+      "to": "agentic:customer/mktr",
+      "confidence": "high",
+      "note": "The enterprise model merges this persona from the families."
+    },
+    {
+      "type": "same-as",
+      "from": "enterprise:customer/brnd",
+      "to": "creative:customer/brnd",
+      "confidence": "high",
+      "note": "The enterprise model merges this persona from the families."
+    },
+    {
+      "type": "same-as",
+      "from": "enterprise:customer/brnd",
+      "to": "agentic:customer/brnd",
+      "confidence": "high",
+      "note": "The enterprise model merges this persona from the families."
+    },
+    {
+      "type": "same-as",
+      "from": "enterprise:customer/crop",
+      "to": "creative:customer/crop",
+      "confidence": "high",
+      "note": "The enterprise model extends this persona from the creative family to asset, channel and agent products."
+    },
+    {
+      "type": "same-as",
+      "from": "enterprise:customer/itad",
+      "to": "creative:customer/itad",
+      "confidence": "high",
+      "note": "The enterprise model merges this persona from the families."
+    },
+    {
+      "type": "same-as",
+      "from": "enterprise:customer/itad",
+      "to": "document:customer/itad",
+      "confidence": "high",
+      "note": "The enterprise model merges this persona from the families."
+    },
+    {
+      "type": "same-as",
+      "from": "enterprise:customer/itad",
+      "to": "agentic:customer/itad",
+      "confidence": "high",
+      "note": "The enterprise model merges this persona from the families."
+    },
+    {
+      "type": "same-as",
+      "from": "enterprise:customer/scgv",
+      "to": "creative:customer/scgv",
+      "confidence": "high",
+      "note": "The enterprise model merges this persona from the families."
+    },
+    {
+      "type": "same-as",
+      "from": "enterprise:customer/scgv",
+      "to": "document:customer/scgv",
+      "confidence": "high",
+      "note": "The enterprise model merges this persona from the families."
+    },
+    {
+      "type": "same-as",
+      "from": "enterprise:customer/scgv",
+      "to": "experience:customer/scgv",
+      "confidence": "high",
+      "note": "The enterprise model merges this persona from the families."
+    },
+    {
+      "type": "same-as",
+      "from": "enterprise:customer/scgv",
+      "to": "agentic:customer/scgv",
+      "confidence": "high",
+      "note": "The enterprise model merges this persona from the families."
+    },
+    {
+      "type": "same-as",
+      "from": "enterprise:customer/devl",
+      "to": "creative:customer/devl",
+      "confidence": "high",
+      "note": "The enterprise model merges this persona from the families."
+    },
+    {
+      "type": "same-as",
+      "from": "enterprise:customer/devl",
+      "to": "document:customer/devl",
+      "confidence": "high",
+      "note": "The enterprise model merges this persona from the families."
+    },
+    {
+      "type": "same-as",
+      "from": "enterprise:customer/devl",
+      "to": "experience:customer/devl",
+      "confidence": "high",
+      "note": "The enterprise model merges this persona from the families."
+    },
+    {
+      "type": "same-as",
+      "from": "enterprise:customer/cons",
+      "to": "document:customer/cons",
+      "confidence": "medium",
+      "note": "One outside person in different situations: signing, buying or comparing brands. Not one Adobe account or shared profile."
+    },
+    {
+      "type": "same-as",
+      "from": "enterprise:customer/cons",
+      "to": "experience:customer/cons",
+      "confidence": "medium",
+      "note": "One outside person in different situations: signing, buying or comparing brands. Not one Adobe account or shared profile."
+    },
+    {
+      "type": "same-as",
+      "from": "enterprise:customer/cons",
+      "to": "agentic:customer/cons",
+      "confidence": "medium",
+      "note": "One outside person in different situations: signing, buying or comparing brands. Not one Adobe account or shared profile."
+    }
+  ],
+  "rules": {}
+}

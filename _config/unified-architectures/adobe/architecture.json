@@ -1,0 +1,48 @@
+{
+  "name": "Adobe",
+  "title": "Adobe unified architecture",
+  "description": "Adobe for large companies, seen family by family: the enterprise view and its four product families, which bricks of one family rely on another, and which customers they share. There is no portfolio view and no evidence.",
+  "disclaimer": "Illustrative. Independent models built from public sources, not Adobe's own architecture. A link says what the source models document, announce or infer; the choice of bricks at each end is often our reading.",
+  "views": [
+    {
+      "id": "enterprise",
+      "type": "product",
+      "title": "Adobe Enterprise",
+      "scope": "The whole: the customers the families share, one summary brick per product area, and shared administration.",
+      "project": "../productscape-examples",
+      "domain": "adobe/adobe-enterprise"
+    },
+    {
+      "id": "creative",
+      "type": "product",
+      "title": "Creative and Content",
+      "scope": "Creative Cloud, Firefly, Frame.io, Express, GenStudio and Workfront.",
+      "project": "../productscape-examples",
+      "domain": "adobe/adobe-creative-and-content-production"
+    },
+    {
+      "id": "document",
+      "type": "product",
+      "title": "Documents and Agreements",
+      "scope": "Acrobat Studio and Acrobat Sign.",
+      "project": "../productscape-examples",
+      "domain": "adobe/adobe-document-and-agreement-workflows"
+    },
+    {
+      "id": "experience",
+      "type": "product",
+      "title": "Experience, Data and Commerce",
+      "scope": "Experience Platform, analytics, Experience Manager, journeys, advertising and Commerce.",
+      "project": "../productscape-examples",
+      "domain": "adobe/adobe-experience-data-and-commerce"
+    },
+    {
+      "id": "agentic",
+      "type": "product",
+      "title": "Agents and Brand Intelligence",
+      "scope": "CX Enterprise Coworker, Brand Intelligence and Brand Visibility.",
+      "project": "../productscape-examples",
+      "domain": "adobe/adobe-agentic-and-brand-intelligence"
+    }
+  ]
+}

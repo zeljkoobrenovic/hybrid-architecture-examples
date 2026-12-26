@@ -1,0 +1,540 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Links (Adobe unified architecture)</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Ubuntu:400,500,700&display=swap">
+<style>
+    :root {
+        --bg: #ffffff; --panel: #ffffff; --surface: #f8fafc; --surface-muted: #eef2f7;
+        --ink: #1f2430; --ink-soft: #5b6472; --muted: #6b7280; --line: #e5e7eb; --line-strong: #d1d5db;
+        --accent: #2563eb; --accent-ink: #1d4ed8; --accent-soft: #eff4ff; --accent-line: #c9dbff; --highlight: #dbeafe;
+        --radius: 14px; --shadow: 0 1px 2px rgba(16, 24, 40, .04), 0 6px 18px rgba(16, 24, 40, .06);
+        --shadow-hover: 0 2px 6px rgba(16, 24, 40, .08), 0 14px 30px rgba(16, 24, 40, .12);
+        --product: #7c3aed; --product-soft: #f5f3ff; --product-line: #ddd6fe;
+        --portfolio: #1d4ed8; --portfolio-soft: #eff6ff; --portfolio-line: #bfdbfe;
+        --links: #0f766e; --links-soft: #f0fdfa; --links-line: #99f6e4;
+        --evidence: #b45309; --evidence-soft: #fffbeb; --evidence-line: #fde68a;
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--bg); color: var(--ink); font-family: Ubuntu, Optima, Segoe, 'Segoe UI', Candara, Calibri, Arial, sans-serif; }
+    a { color: inherit; text-decoration: none; }
+    button, input, select { font: inherit; color: inherit; }
+    .page { max-width: 1480px; margin: 0 auto; padding: 0 28px 40px; }
+    .muted { color: var(--muted); }
+    .small { font-size: 12.5px; }
+    code { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 11.5px; }
+
+    /* ---------- top navigation ---------- */
+    .ua-nav { display: flex; align-items: center; gap: 4px; flex-wrap: wrap; padding: 12px 0; border-bottom: 1px solid var(--line); font-size: 14px; }
+    .ua-nav .brand { display: flex; align-items: center; gap: 8px; font-weight: 500; margin-right: 14px; }
+    .ua-nav .brand svg { width: 26px; height: 26px; }
+    .ua-nav a.view { color: var(--muted); padding: 5px 11px; border-radius: 7px; display: inline-flex; align-items: center; gap: 6px; white-space: nowrap; }
+    .ua-nav a.view i { width: 8px; height: 8px; border-radius: 50%; background: var(--c); display: inline-block; }
+    .ua-nav a.view:hover { background: var(--surface); color: var(--ink); }
+    .ua-nav a.view.active { background: var(--highlight); color: var(--accent-ink); font-weight: 600; }
+    .ua-nav .nav-extra { margin-left: auto; font-size: 12.5px; color: var(--muted); }
+    .ua-nav .nav-extra a:hover { color: var(--ink); }
+    .ua-nav details.menu { position: relative; }
+    .ua-nav summary.view { color: var(--muted); padding: 5px 11px; border-radius: 7px; display: inline-flex; align-items: center; gap: 6px; white-space: nowrap; cursor: pointer; list-style: none; }
+    .ua-nav summary.view::-webkit-details-marker { display: none; }
+    .ua-nav summary.view::after { content: '\25BE'; }
+    .ua-nav summary.view i { width: 8px; height: 8px; border-radius: 50%; background: var(--c); }
+    .ua-nav summary.view b { font-weight: 500; font-size: 12px; }
+    .ua-nav summary.view:hover { background: var(--surface); color: var(--ink); }
+    .ua-nav summary.view.active { background: var(--highlight); color: var(--accent-ink); font-weight: 600; }
+    .ua-nav .menu > div { position: absolute; z-index: 20; top: calc(100% + 4px); left: 0; min-width: 240px; max-height: 70vh; overflow: auto; padding: 6px; background: #fff;
+        border: 1px solid var(--line); border-radius: 10px; box-shadow: var(--shadow-hover); }
+    .ua-nav .menu > div a.view { display: flex; }
+    .chip small { color: var(--muted); font-size: 11px; padding-left: 5px; border-left: 1px solid var(--edge); }
+    .ua-nav .sep { width: 1px; height: 20px; background: var(--line); margin: 0 6px; }
+
+    /* ---------- hero ---------- */
+    .hero { display: grid; grid-template-columns: 92px minmax(0, 1fr); gap: 22px; align-items: start; padding: 26px 0 14px; }
+    .hero-icon svg, .hero-icon img { width: 92px; height: 92px; }
+    .badge { display: inline-block; font-size: 11.5px; text-transform: uppercase; letter-spacing: .06em; color: var(--muted); border: 1px dashed var(--line-strong); border-radius: 999px; padding: 1px 9px; }
+    .hero h1 { margin: 6px 0 4px; font-size: 48px; line-height: 1.08; font-weight: 400; }
+    .hero .subtitle { margin: 0; color: var(--muted); font-size: 18px; line-height: 1.45; max-width: 1000px; }
+    .stats { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 12px; }
+    .stat { font-size: 12.5px; color: var(--accent-ink); background: var(--accent-soft); border: 1px solid var(--accent-line); border-radius: 999px; padding: 2px 10px; }
+    .stat b { font-weight: 700; }
+    @media (max-width: 800px) { .hero { grid-template-columns: 56px minmax(0, 1fr); } .hero-icon svg { width: 56px; height: 56px; } .hero h1 { font-size: 32px; } }
+
+    /* ---------- tabs ---------- */
+    .tabs { display: flex; gap: 2px; border-bottom: 1px solid var(--line); margin: 8px 0 18px; flex-wrap: wrap; }
+    .tabs button { border: 0; background: none; padding: 10px 16px; color: var(--muted); font-weight: 500; cursor: pointer; border-bottom: 2px solid transparent; margin-bottom: -1px; }
+    .tabs button.on { color: var(--accent-ink); border-bottom-color: var(--accent); }
+    .panel[hidden] { display: none; }
+
+    /* ---------- building blocks ---------- */
+    .section-title { margin: 26px 0 10px; font-size: 13px; letter-spacing: .08em; text-transform: uppercase; color: var(--ink-soft); font-weight: 500; }
+    .lead { color: var(--ink-soft); font-size: 14.5px; line-height: 1.55; max-width: 1000px; margin: 0 0 14px; }
+    .card { border: 1px solid var(--line); border-radius: var(--radius); background: var(--panel); padding: 14px 16px; box-shadow: var(--shadow); }
+    .grid { display: grid; gap: 14px; grid-template-columns: repeat(auto-fill, minmax(var(--min, 320px), 1fr)); }
+    .toolbar { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin: 0 0 14px; }
+    .toolbar input[type="search"], .toolbar select { border: 1px solid var(--line-strong); border-radius: 8px; padding: 6px 10px; background: #fff; font-size: 13.5px; }
+    .toolbar input[type="search"] { min-width: 240px; }
+    .toolbar label { font-size: 13.5px; color: var(--ink-soft); display: inline-flex; gap: 6px; align-items: center; }
+    .segmented { display: inline-flex; border: 1px solid var(--line-strong); border-radius: 8px; overflow: hidden; }
+    .segmented button { border: 0; background: #fff; padding: 6px 12px; font-size: 13px; cursor: pointer; color: var(--ink-soft); }
+    .segmented button + button { border-left: 1px solid var(--line-strong); }
+    .segmented button.on { background: var(--accent-soft); color: var(--accent-ink); font-weight: 500; }
+    .chip { display: inline-flex; align-items: center; gap: 5px; max-width: 100%; padding: 2px 9px 2px 7px; margin: 2px 3px 2px 0; border-radius: 999px; font-size: 12.5px; line-height: 1.35;
+        background: var(--soft); border: 1px solid var(--edge); color: var(--ink); }
+    .chip::before { content: ''; width: 7px; height: 7px; border-radius: 50%; background: var(--c); flex: none; }
+    .chip.product { --c: var(--product); --soft: var(--product-soft); --edge: var(--product-line); }
+    .chip.portfolio { --c: var(--portfolio); --soft: var(--portfolio-soft); --edge: var(--portfolio-line); }
+    a.chip:hover { border-color: var(--c); }
+    .pill { display: inline-block; font-size: 11px; line-height: 1.5; border-radius: 999px; padding: 0 7px; margin: 0 3px 0 0; border: 1px solid color-mix(in srgb, var(--pill) 35%, transparent);
+        background: color-mix(in srgb, var(--pill) 10%, white); color: color-mix(in srgb, var(--pill) 80%, black); white-space: nowrap; }
+    .sev { display: inline-block; font-size: 10.5px; border-radius: 999px; padding: 1px 8px; font-weight: 500; text-transform: uppercase; letter-spacing: .04em; }
+    .sev.high { background: #fde2e1; color: #991b1b; }
+    .sev.medium { background: #fdf0d5; color: #92400e; }
+    .sev.low { background: #e8eef6; color: #334155; }
+    table.data { width: 100%; border-collapse: collapse; font-size: 13.5px; background: #fff; border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; }
+    table.data th { text-align: left; font-weight: 500; color: var(--ink-soft); background: var(--surface); padding: 9px 10px; border-bottom: 1px solid var(--line); font-size: 12.5px; }
+    table.data td { padding: 8px 10px; border-bottom: 1px solid var(--line); vertical-align: top; }
+    table.data tr:last-child td { border-bottom: 0; }
+    .num { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+    .empty-note { color: var(--muted); font-size: 13.5px; padding: 14px; border: 1px dashed var(--line-strong); border-radius: 10px; }
+    .note-box { background: #fff7ed; border: 1px solid #fed7aa; color: #9a3412; border-radius: 10px; padding: 8px 12px; font-size: 13px; margin: 0 0 14px; }
+    .footer { margin-top: 36px; padding-top: 14px; border-top: 1px solid var(--line); font-size: 12px; color: var(--muted); line-height: 1.5; }
+</style>
+
+    <style>
+        .xw-wrap { display: grid; grid-template-columns: minmax(0, 1fr) 320px; gap: 18px; align-items: start; }
+        @media (max-width: 1200px) { .xw-wrap { grid-template-columns: 1fr; } }
+        .xw { position: relative; display: grid; grid-template-columns: 0.8fr 1fr 1fr 1fr; gap: 64px; padding: 8px 4px; }
+        .xw svg.edges { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; overflow: visible; }
+        .col h3 { margin: 0 0 2px; font-size: 13px; font-weight: 500; text-transform: uppercase; letter-spacing: .06em; }
+        .col .sub { font-size: 11.5px; color: var(--muted); margin-bottom: 10px; }
+        .col.product h3 { color: var(--product); }
+        .col.backbone h3 { color: var(--links); }
+        .col.portfolio h3 { color: var(--portfolio); }
+        .grp { font-size: 10.5px; text-transform: uppercase; letter-spacing: .06em; color: var(--muted); margin: 10px 0 4px; }
+        .item { position: relative; z-index: 1; display: flex; align-items: center; gap: 6px; padding: 4px 8px; margin: 0 0 5px; border-radius: 8px; font-size: 12.5px; line-height: 1.25;
+            border: 1px solid var(--edge); background: var(--soft); cursor: pointer; transition: opacity .15s ease, box-shadow .15s ease; }
+        .item .nm { flex: 1; min-width: 0; }
+        .item .pill { flex: none; }
+        .item.product { --soft: var(--product-soft); --edge: var(--product-line); }
+        .item.backbone { --soft: var(--links-soft); --edge: var(--links-line); }
+        .item.portfolio { --soft: var(--portfolio-soft); --edge: var(--portfolio-line); }
+        .item.only { border-style: dashed; background: #fff; color: var(--muted); }
+        .item:hover { box-shadow: 0 0 0 2px var(--edge); }
+        .item.sel { box-shadow: 0 0 0 2px var(--ink); }
+        .xw.focus .item:not(.hit) { opacity: .22; }
+        .xw.focus .grp { opacity: .35; }
+        .detail { position: sticky; top: 14px; }
+        .detail h3 { margin: 4px 0 4px; font-size: 18px; font-weight: 500; }
+        .detail h4 { margin: 12px 0 4px; font-size: 11px; text-transform: uppercase; letter-spacing: .06em; color: var(--muted); font-weight: 500; }
+        .detail .note { font-size: 12.5px; color: var(--ink-soft); background: var(--surface); border-radius: 8px; padding: 6px 8px; margin-top: 6px; }
+        .legend { display: flex; flex-wrap: wrap; gap: 14px; font-size: 12.5px; color: var(--ink-soft); }
+        .legend i { display: inline-block; width: 22px; height: 0; border-top: 2px solid var(--c); vertical-align: middle; margin-right: 5px; }
+        .legend i.dash { border-top-style: dashed; }
+        table.matrix { width: auto; }
+        table.matrix th, table.matrix td { text-align: center; }
+        table.matrix th:first-child { text-align: left; }
+        table.matrix td.on { background: var(--links-soft); font-weight: 500; }
+        table.matrix td.self { background: var(--surface); }
+        table.matrix td small { display: block; font-size: 10.5px; color: var(--muted); font-weight: 400; }
+        .gaps { display: grid; grid-template-columns: repeat(auto-fill, minmax(340px, 1fr)); gap: 14px; }
+        .gaps h3 { margin: 0 0 4px; font-size: 16px; font-weight: 500; }
+        .item .vw { font-size: 10.5px; color: var(--muted); }
+        .gaps p { margin: 0 0 8px; font-size: 13px; color: var(--muted); }
+    </style>
+</head>
+<body>
+<div class="page">
+    <div id="nav"></div>
+    <header class="hero" id="hero"></header>
+    <div class="tabs" id="tabs">
+        <button data-tab="crosswalk">Crosswalk</button>
+        <button data-tab="products">Products</button>
+        <button data-tab="data">Data</button>
+        <button data-tab="customers">Customers</button>
+        <button data-tab="between" id="tab_between">Between views</button>
+        <button data-tab="gaps">One view only</button>
+    </div>
+    <section class="panel" id="panel_crosswalk">
+        <p class="lead">Each line is an authored link. A product is assembled from bricks (product view); a brick delivers capabilities and runs on applications (portfolio view). Click any item to follow its chain across both views; click it again to clear.</p>
+        <div class="toolbar">
+            <input type="search" id="q" placeholder="Find an item...">
+            <span id="viewFilter"></span>
+            <label><input type="checkbox" id="showAll"> show portfolio-only capabilities and applications</label>
+            <div class="legend"><span><i style="--c:#7c3aed"></i>brick → capability</span><span><i style="--c:#1d4ed8"></i>capability → application</span><span><i class="dash" style="--c:#94a3b8"></i>low-confidence link</span></div>
+        </div>
+        <div class="xw-wrap">
+            <div class="xw" id="xw"></div>
+            <aside class="card detail" id="detail"></aside>
+        </div>
+    </section>
+    <section class="panel" id="panel_products" hidden>
+        <p class="lead">Each product as the product view sees it, with the unit that owns it in a portfolio view, how it is managed, and the applications it runs on.</p>
+        <div id="products"></div>
+    </section>
+    <section class="panel" id="panel_data" hidden>
+        <p class="lead">Data assets are named by product teams for what a brick needs; data entities are the enterprise's conceptual data model. The link says which entities a data asset is a view of.</p>
+        <div id="data"></div>
+    </section>
+    <section class="panel" id="panel_customers" hidden>
+        <p class="lead">Customer types in the product view are people with jobs to be done; in the portfolio view they are stakeholder groups with concerns.</p>
+        <div id="customers"></div>
+    </section>
+    <section class="panel" id="panel_between" hidden>
+        <p class="lead">Links between two product views or two portfolio views: the same thing modelled twice, something one view uses from another, or something replaced by an item in another view. Evidence on two items that are the same is counted once.</p>
+        <div id="between"></div>
+    </section>
+    <section class="panel" id="panel_gaps" hidden>
+        <p class="lead">What has no link lives in one view only. Portfolio-only items are run as a portfolio (internal platforms, back office, SaaS); product-only items have no enterprise counterpart yet.</p>
+        <div class="gaps" id="gaps"></div>
+    </section>
+    <div id="footer"></div>
+</div>
+<script src="../architecture.js"></script>
+<script>
+    /* Shared helpers. Reads window.UNIFIED_ARCHITECTURE (architecture.js). ROOT is the path from
+       this page to the architecture folder. Every ref starts with its view id: "<view>:<rest>". */
+    const A = (() => {
+        const D = window.UNIFIED_ARCHITECTURE;
+        const ROOT = '../';
+        const esc = value => String(value ?? '').replace(/[&<>"']/g, ch => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'}[ch]));
+        const KEYS = {product: 'products', brick: 'bricks', data: 'dataAssets', customer: 'customers'};
+        const LABEL = {product: 'Product', brick: 'Product brick', data: 'Data asset', customer: 'Customer'};
+        const views = Object.fromEntries(D.views.map(v => [v.id, v]));
+        const viewsOf = type => D.views.filter(v => v.type === type);
+        const viewOf = ref => views[String(ref).split(':')[0]];
+        const several = type => viewsOf(type).length > 1;
+        const productIndex = {};
+        Object.entries(KEYS).forEach(([kind, key]) => D[key].forEach(item => productIndex[item.ref] = {...item, kind}));
+        const P = D.elements;
+        const ofType = (type, view) => Object.values(P).filter(e => e.type === type && (!view || e.view === view));
+        const productItem = ref => productIndex[ref];
+        const item = ref => productIndex[ref] || P[ref];
+        const typeName = ref => productIndex[ref] ? LABEL[productIndex[ref].kind] : P[ref] ? viewOf(ref).typeNames[P[ref].type] : 'Item';
+        /* siteUrl points straight into a view's site; viewUrl shows that page under the nav (views/<id>/ frame page). */
+        const siteUrl = (view, page) => ROOT + views[view].site + page;
+        const viewUrl = (view, page = 'start/index.html') => ROOT + 'views/' + view + '/index.html#' + page;
+        const url = ref => item(ref) ? viewUrl(viewOf(ref).id, item(ref).page) : '';
+
+        /* The view's title is added only when there are several views of that type. */
+        function chip(ref, label) {
+            const found = item(ref), view = viewOf(ref), type = view ? view.type : 'product';
+            const text = esc(label || (found ? found.name : ref)) + (view && several(type) ? `<small>${esc(view.title)}</small>` : '');
+            return found ? `<a class="chip ${type}" href="${esc(url(ref))}" title="${esc(typeName(ref) + ' in ' + view.title)}">${text}</a>` : `<span class="chip ${type}">${text}</span>`;
+        }
+        const COLORS = {
+            time: {invest: '#16a34a', tolerate: '#d97706', migrate: '#2563eb', eliminate: '#dc2626'},
+            status: {invest: '#16a34a', sustaining: '#2563eb', explore: '#7c3aed', sunset: '#d97706', divest: '#dc2626'},
+            lifecycle: {planned: '#7c3aed', active: '#16a34a', 'phasing-out': '#d97706', retired: '#9ca3af'},
+            standard: {standard: '#16a34a', emerging: '#7c3aed', containment: '#d97706', retired: '#dc2626'},
+            confidence: {high: '#16a34a', medium: '#d97706', low: '#dc2626'},
+        };
+        const pill = (vocab, value) => value ? `<span class="pill" style="--pill:${(COLORS[vocab] || {})[value] || '#64748b'}">${esc(value)}</span>` : '';
+        const money = value => 'EUR ' + Math.round(value || 0).toLocaleString('en-US');
+        const compact = value => value >= 1e6 ? (value / 1e6).toFixed(1) + 'M' : value >= 1e3 ? Math.round(value / 1e3) + 'k' : String(Math.round(value || 0));
+        /* Items linked by same-as are one real thing: count it once when adding up. */
+        const sameAs = ref => (D.same[ref] || []).filter(x => x !== ref);
+        const distinct = refs => [...new Map(refs.map(ref => [(D.same[ref] || [ref])[0], ref])).values()];
+        const viewLinksOf = ref => D.links.viewLinks.filter(l => l.from === ref || l.to === ref);
+        const rating = ref => { const i = item(ref) || {}, p = i.props || {}; return pill('time', p.time) + pill('standard', p.standardStatus) + pill('status', i.status); };
+        const observed = id => D.reconciliation.observed[id] || null;
+        const setText = (id, html) => { const node = document.getElementById(id); if (node) node.innerHTML = html; };
+
+        const ICONS = {
+            unified: '<circle cx="12" cy="12" r="9.5"/><path d="M2.5 12h19M12 2.5c2.6 2.6 3.9 5.8 3.9 9.5s-1.3 6.9-3.9 9.5M12 2.5C9.4 5.1 8.1 8.3 8.1 12s1.3 6.9 3.9 9.5"/>',
+            product: '<path d="M12 2.8l8 4.4v9.6l-8 4.4-8-4.4V7.2z"/><path d="M4 7.2l8 4.4 8-4.4M12 11.6v9.6"/>',
+            portfolio: '<rect x="3" y="3.5" width="7.5" height="7.5" rx="1.2"/><rect x="13.5" y="3.5" width="7.5" height="7.5" rx="1.2"/><rect x="3" y="13" width="7.5" height="7.5" rx="1.2"/><rect x="13.5" y="13" width="7.5" height="7.5" rx="1.2"/>',
+            links: '<circle cx="5" cy="6" r="2.2"/><circle cx="5" cy="18" r="2.2"/><circle cx="19" cy="6" r="2.2"/><circle cx="19" cy="18" r="2.2"/><circle cx="12" cy="12" r="2.2"/><path d="M7 7l3.3 3.6M7 17l3.3-3.6M17 7l-3.3 3.6M17 17l-3.3-3.6"/>',
+            evidence: '<path d="M4 20V10M9.3 20V4M14.6 20v-7M20 20V7"/><path d="M2.5 20.5h19"/>',
+        };
+        const icon = (name, color = '#111827', width = 1.5) => `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="${color}" stroke-width="${width}" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${ICONS[name]}</svg>`;
+        const VIEW = {
+            product: {title: 'Product views', color: 'var(--product)', hex: '#7c3aed'},
+            portfolio: {title: 'Portfolio views', color: 'var(--portfolio)', hex: '#1d4ed8'},
+            links: {title: 'Links', color: 'var(--links)', hex: '#0f766e'},
+            evidence: {title: 'Evidence', color: 'var(--evidence)', hex: '#b45309'},
+        };
+
+        /* active: 'home', 'links', 'evidence' or a view id. Several views of one type share a menu. */
+        function nav(active) {
+            const link = (on, href, color, title) => `<a class="view${on ? ' active' : ''}" href="${esc(href)}" style="--c:${color}"><i></i>${esc(title)}</a>`;
+            const group = type => {
+                const list = viewsOf(type), color = VIEW[type].color;
+                const links = list.map(v => link(v.id === active, viewUrl(v.id), color, v.title)).join('');
+                const current = list.find(v => v.id === active);
+                return list.length < 2 ? links : `<details class="menu"><summary class="view${current ? ' active' : ''}" style="--c:${color}"><i></i>${esc(current ? current.title : VIEW[type].title)} <b>${list.length}</b></summary><div>${links}</div></details>`;
+            };
+            setText('nav', `<nav class="ua-nav" aria-label="Views"><a class="brand" href="${ROOT}index.html">${icon('unified')}<span>${esc(D.architecture.name)}</span></a>` +
+                `<a class="view${active === 'home' ? ' active' : ''}" href="${ROOT}index.html">Home</a><span class="sep"></span>` +
+                group('product') + group('portfolio') +
+                ['links', 'evidence'].map(v => link(v === active, ROOT + v + '/index.html', VIEW[v].color, VIEW[v].title)).join('') +
+                '<span class="nav-extra" id="nav_extra"></span></nav>');
+            const menus = [...document.querySelectorAll('.ua-nav details')];
+            document.addEventListener('click', event => menus.forEach(m => { if (!m.contains(event.target)) m.open = false; }));
+        }
+        function hero({view, badge, title, subtitle, stats}) {
+            setText('hero', `<div class="hero-icon">${icon(view, VIEW[view] ? VIEW[view].hex : '#111827')}</div><div><span class="badge">${esc(badge)}</span>` +
+                `<h1>${esc(title)}</h1><p class="subtitle">${esc(subtitle)}</p>` +
+                `<div class="stats">${(stats || []).map(([v, l]) => `<span class="stat"><b>${esc(v)}</b> ${esc(l)}</span>`).join('')}</div></div>`);
+        }
+        function tabs(containerId, initial) {
+            const bar = document.getElementById(containerId);
+            const buttons = [...bar.querySelectorAll('button[data-tab]')];
+            function open(name, push = true) {
+                if (!buttons.some(b => b.dataset.tab === name)) name = buttons[0].dataset.tab;
+                buttons.forEach(b => {
+                    b.classList.toggle('on', b.dataset.tab === name);
+                    document.getElementById('panel_' + b.dataset.tab).hidden = b.dataset.tab !== name;
+                });
+                if (push) history.replaceState(null, '', '#' + name);
+                window.dispatchEvent(new CustomEvent('ua-tab', {detail: name}));
+            }
+            bar.addEventListener('click', event => { const b = event.target.closest('button[data-tab]'); if (b) open(b.dataset.tab); });
+            window.addEventListener('hashchange', () => open(location.hash.slice(1), false));
+            open(location.hash.slice(1) || initial, false);
+            return open;
+        }
+        const footer = () => setText('footer', `<div class="footer">${esc(D.architecture.disclaimer || '')}<br>${D.views.map(v => `${esc(v.title)}: ${esc(v.name)} (${v.type === 'product' ? 'Productscape' : 'ea-factory'})`).join(' · ')}. Built with unified-architecture-factory.</div>`);
+
+        return {D, ROOT, P, views, viewsOf, viewOf, several, esc, ofType, item, productItem, typeName, url, siteUrl, viewUrl, chip, pill, rating, sameAs, distinct, viewLinksOf, money, compact, observed,
+            setText, icon, VIEW, nav, hero, tabs, footer};
+    })();
+</script>
+
+<script>
+    const D = A.D, L = D.links;
+    /* With views of one type only, there is nothing to cross: only the links between them remain. */
+    const both = A.viewsOf('product').length > 0 && A.viewsOf('portfolio').length > 0;
+    A.nav('links');
+    const capsLinked = new Set(L.brickLinks.flatMap(l => l.capabilities || []));
+    const appsLinked = new Set(L.brickLinks.flatMap(l => l.applications || []));
+    const bricksLinked = new Set(L.brickLinks.map(l => l.brick));
+    const allCaps = A.ofType('capability').filter(c => c.parent);
+    const allApps = A.ofType('application');
+    const toReview = [...L.brickLinks, ...L.viewLinks].filter(l => (l.confidence || 'high') !== 'high').length;
+    A.hero({view: 'links', badge: 'Between the views', title: 'Links',
+        subtitle: !both ? `How the ${D.views[0].type}-centric views connect: what one view uses from another, and what they share.` : 'How product-centric abstractions (products, bricks, data assets, customers) connect to portfolio-centric ones (capabilities, applications, data entities, stakeholders), and how views of the same type connect.',
+        stats: both
+            ? [[`${bricksLinked.size}/${D.bricks.length}`, 'bricks linked'], [`${capsLinked.size}/${allCaps.length}`, 'capabilities behind a brick'],
+                [`${appsLinked.size}/${allApps.length}`, 'applications behind a brick'], [toReview, 'links to review']]
+            : [[D.views.length, 'views'], ...[['uses', 'dependencies'], ['same-as', 'shared items'], ['migrates-to', 'migrations']]
+                .map(([type, label]) => [L.viewLinks.filter(l => l.type === type).length, label]).filter(x => x[0]), [toReview, 'links to review']]});
+
+    // ---------- crosswalk ----------
+    /* Items are identified by their ref, so equal IDs in different views never mix. */
+    const bricksOf = ref => (A.productItem(ref) || {}).bricks || [];
+    const productsOf = brick => D.products.filter(p => p.bricks.includes(brick)).map(p => p.ref);
+    const linksOfBrick = brick => L.brickLinks.filter(l => l.brick === brick);
+    const kindOf = ref => A.productItem(ref) ? A.productItem(ref).kind : A.P[ref].type;
+    function chainOf(ref) {
+        const hit = new Set([ref]), kind = kindOf(ref);
+        const add = list => (list || []).forEach(x => hit.add(x));
+        const addBrick = (b, withProducts) => {
+            hit.add(b);
+            if (withProducts) add(productsOf(b));
+            linksOfBrick(b).forEach(l => { add(l.capabilities); add(l.applications); });
+        };
+        if (kind === 'product') bricksOf(ref).forEach(b => addBrick(b, false));
+        else if (kind === 'brick') addBrick(ref, true);
+        else {
+            const [own, other] = kind === 'capability' ? ['capabilities', 'applications'] : ['applications', 'capabilities'];
+            L.brickLinks.filter(l => (l[own] || []).includes(ref)).forEach(l => { hit.add(l.brick); add(productsOf(l.brick)); add(l[other]); });
+        }
+        return hit;
+    }
+    /* With several views of a type, a filter picks one of them. */
+    const filters = {product: '', portfolio: ''};
+    A.setText('viewFilter', ['product', 'portfolio'].filter(A.several).map(type => `<select data-type="${type}" aria-label="${A.VIEW[type].title}"><option value="">All ${A.VIEW[type].title.toLowerCase()}</option>` +
+        A.viewsOf(type).map(v => `<option value="${v.id}">${A.esc(v.title)}</option>`).join('') + '</select>').join(' '));
+    document.getElementById('viewFilter').addEventListener('change', event => {
+        filters[event.target.dataset.type] = event.target.value;
+        selected = null;
+        drawColumns(); detail();
+    });
+    const shown = (item, type) => !filters[type] || item.view === filters[type];
+    let selected = null;
+    function itemHtml(ref, cls, name, tag, only) {
+        return `<div class="item ${cls}${only ? ' only' : ''}" data-node="${ref}" title="${A.esc(name)}"><span class="nm">${A.esc(name)}</span>${tag || ''}</div>`;
+    }
+    function groupBy(list, key) {
+        const groups = [];
+        list.forEach(item => { const g = key(item); let entry = groups.find(x => x.g === g); if (!entry) groups.push(entry = {g, items: []}); entry.items.push(item); });
+        return groups;
+    }
+    function drawColumns() {
+        const all = document.getElementById('showAll').checked;
+        // Without "show all", keep only what the product views on screen link to.
+        const visible = new Set(L.brickLinks.filter(l => shown(A.productItem(l.brick), 'product')).flatMap(l => [...(l.capabilities || []), ...(l.applications || [])]));
+        const caps = allCaps.filter(c => shown(c, 'portfolio') && (all || visible.has(c.ref)));
+        const apps = allApps.filter(a => shown(a, 'portfolio') && (all || visible.has(a.ref)));
+        const products = D.products.filter(p => shown(p, 'product'));
+        const bricks = D.bricks.filter(b => shown(b, 'product'));
+        // Groups are per view, and name the view when there are several.
+        const groups = (list, type, name, render) => groupBy(list, x => JSON.stringify([x.view, name(x)])).map(g => {
+            const [view, title] = JSON.parse(g.g);
+            const label = [A.several(type) ? A.views[view].title : '', title].filter(Boolean).join(' · ');
+            return (label ? `<div class="grp">${A.esc(label)}</div>` : '') + g.items.map(render).join('');
+        }).join('');
+        A.setText('xw', '<svg class="edges" id="edges"></svg>' +
+            `<div class="col product"><h3>Products</h3><div class="sub">product view</div>${groups(products, 'product', () => '', p => itemHtml(p.ref, 'product', p.name))}</div>` +
+            `<div class="col product"><h3>Product bricks</h3><div class="sub">product view</div>${groups(bricks, 'product', b => b.group.split(' / ').slice(-1)[0],
+                b => itemHtml(b.ref, 'product', b.name, A.pill('status', b.status), !bricksLinked.has(b.ref)))}</div>` +
+            `<div class="col backbone"><h3>Capabilities</h3><div class="sub">portfolio view · the shared backbone</div>${groups(caps, 'portfolio', c => (A.P[c.parent] || {}).name || '',
+                c => itemHtml(c.ref, 'backbone', c.name, '', !capsLinked.has(c.ref)))}</div>` +
+            `<div class="col portfolio"><h3>Applications</h3><div class="sub">portfolio view</div>${groups(apps, 'portfolio', a => a.group || '',
+                a => itemHtml(a.ref, 'portfolio', a.name, A.pill('time', a.props.time), !appsLinked.has(a.ref)))}</div>`);
+        requestAnimationFrame(drawEdges);
+    }
+    function drawEdges() {
+        const box = document.getElementById('xw');
+        const svg = document.getElementById('edges');
+        if (!box || !svg || !box.offsetWidth) return;
+        const base = box.getBoundingClientRect();
+        const pos = {};
+        box.querySelectorAll('.item').forEach(el => { const r = el.getBoundingClientRect(); pos[el.dataset.node] = {l: r.left - base.left, r: r.right - base.left, y: r.top - base.top + r.height / 2}; });
+        const hit = selected ? chainOf(selected) : null;
+        let s = '';
+        const curve = (a, b, color, opacity, dashed) => {
+            if (!pos[a] || !pos[b]) return '';
+            const x1 = pos[a].r, x2 = pos[b].l, y1 = pos[a].y, y2 = pos[b].y, mid = (x2 - x1) / 2;
+            return `<path d="M${x1} ${y1} C ${x1 + mid} ${y1}, ${x2 - mid} ${y2}, ${x2} ${y2}" fill="none" stroke="${color}" stroke-opacity="${opacity}" stroke-width="${hit ? 1.8 : 1.2}"${dashed ? ' stroke-dasharray="4 3"' : ''}/>`;
+        };
+        const on = (a, b) => !hit || (hit.has(a) && hit.has(b));
+        if (hit) D.products.forEach(p => p.bricks.forEach(c => {
+            const a = p.ref;
+            if (hit.has(a) && hit.has(c)) s += curve(a, c, '#7c3aed', .5);
+        }));
+        L.brickLinks.forEach(l => {
+            const b = l.brick, dashed = l.confidence === 'low';
+            (l.capabilities || []).forEach(c => {
+                if (on(b, c)) s += curve(b, c, '#7c3aed', hit ? .75 : .3, dashed);
+                (l.applications || []).forEach(a => { if (A.viewOf(a) === A.viewOf(c) && on(c, a) && (!hit || hit.has(b))) s += curve(c, a, '#1d4ed8', hit ? .6 : .14, dashed); });
+            });
+        });
+        svg.innerHTML = s;
+        box.classList.toggle('focus', !!hit);
+        box.querySelectorAll('.item').forEach(el => { el.classList.toggle('hit', !!hit && hit.has(el.dataset.node)); el.classList.toggle('sel', el.dataset.node === selected); });
+    }
+    function detail() {
+        if (!selected) {
+            A.setText('detail', `<span class="badge">How to read</span><h3>Follow a chain</h3><p class="small muted">Pick a product to see the bricks it is built from and the portfolio behind them, ` +
+                `or pick an application to see which products depend on it. Dashed items have no link: they live in one view only.</p>` +
+                `<h4>Confidence</h4>${['high', 'medium', 'low'].map(c => A.pill('confidence', c) + ` <span class="small">${L.brickLinks.filter(l => (l.confidence || 'high') === c).length} links</span>`).join('<br>')}`);
+            return;
+        }
+        const kind = kindOf(selected);
+        const hit = chainOf(selected);
+        const list = k => [...hit].filter(ref => kindOf(ref) === k && ref !== selected);
+        const section = (title, items, render) => items.length ? `<h4>${title} (${items.length})</h4>${items.map(render).join('')}` : '';
+        const view = A.viewOf(selected);
+        let head = '';
+        if (kind === 'product' || kind === 'brick') {
+            const item = A.productItem(selected);
+            head = `<span class="badge">${A.typeName(selected)} · ${A.esc(view.title)}</span><h3>${A.esc(item.name)}</h3>` +
+                (item.status ? A.pill('status', item.status) : '') + `<p class="small muted">${A.esc(item.description || item.group || '')}</p>` +
+                `<p class="small"><a class="chip product" href="${A.esc(A.url(selected))}">Open in ${A.esc(view.title)}</a></p>`;
+            if (kind === 'brick') linksOfBrick(selected).forEach(l => head += `<div class="note">${A.pill('confidence', l.confidence || 'high')} ${A.esc(l.note || 'Authored link.')}</div>`);
+            if (kind === 'product') {
+                const pl = L.productLinks.find(l => l.product === selected);
+                if (pl) head += `<h4>Owner · managed as</h4>${pl.owner ? A.chip(pl.owner) : ''} <span class="small">${A.esc(pl.managementMode || '')}</span>`;
+            }
+        } else {
+            const e = A.P[selected];
+            head = `<span class="badge">${A.esc(A.typeName(selected))} · ${A.esc(view.title)}</span><h3>${A.esc(e.name)}</h3>` +
+                (e.props.time ? A.pill('time', e.props.time) + A.pill('lifecycle', e.props.lifecycle) : '') +
+                (e.props.ownerId ? `<p class="small muted">Owner: ${A.esc((A.P[e.props.ownerId] || {}).name || e.props.ownerId)}</p>` : '') +
+                `<p class="small"><a class="chip portfolio" href="${A.esc(A.url(selected))}">Open in ${A.esc(view.title)}</a></p>`;
+            const o = A.observed(selected);
+            if (o) head += `<h4>Observed</h4><p class="small">${A.money(o.monthlyCost)} / month · ${o.commits90d} commits (90 days) · ${o.p1Incidents90d} P1</p>`;
+        }
+        const RELATION = {'same-as': ['same as', 'same as'], uses: ['uses', 'used by'], 'migrates-to': ['migrates to', 'replaces']};
+        const between = A.viewLinksOf(selected).map(l => { const out = l.from === selected, other = out ? l.to : l.from; return `<div class="small">${RELATION[l.type][out ? 0 : 1]} ${A.chip(other)}${A.rating(other)}</div>`; });
+        A.setText('detail', head + (between.length ? `<h4>In other views (${between.length})</h4>${between.join('')}` : '') +
+            section('Products', list('product'), x => A.chip(x)) + section('Bricks', list('brick'), x => A.chip(x)) +
+            section('Capabilities', list('capability'), x => A.chip(x)) + section('Applications', list('application'), x => A.chip(x) + A.pill('time', (A.P[x] || {props: {}}).props.time)) +
+            (hit.size === 1 && !between.length ? '<p class="small muted" style="margin-top:12px">No links: this item lives in one view only.</p>' : ''));
+    }
+    document.getElementById('xw').addEventListener('click', event => {
+        const item = event.target.closest('.item');
+        if (!item) return;
+        selected = selected === item.dataset.node ? null : item.dataset.node;
+        drawEdges();
+        detail();
+    });
+    document.getElementById('showAll').addEventListener('change', () => { drawColumns(); });
+    document.getElementById('q').addEventListener('input', event => {
+        const q = event.target.value.trim().toLowerCase();
+        const match = q && [...document.querySelectorAll('#xw .item')].find(el => el.title.toLowerCase().includes(q));
+        if (match) { selected = match.dataset.node; match.scrollIntoView({block: 'center', behavior: 'smooth'}); }
+        else if (!q) selected = null;
+        drawEdges();
+        detail();
+    });
+    window.addEventListener('resize', () => requestAnimationFrame(drawEdges));
+    window.addEventListener('ua-tab', event => { if (event.detail === 'crosswalk') requestAnimationFrame(drawEdges); });
+
+    // ---------- tables ----------
+    const table = (head, rows) => `<table class="data"><thead><tr>${head.map(h => `<th>${h}</th>`).join('')}</tr></thead><tbody>${rows.join('')}</tbody></table>`;
+    const cost = ids => A.distinct(ids).reduce((t, id) => t + ((A.observed(id) || {}).monthlyCost || 0), 0);
+    A.setText('products', table(['Product', 'Owner (portfolio view)', 'Managed as', 'Runs on', 'Bricks', 'Run cost / month'], D.products.map(p => {
+        const l = L.productLinks.find(x => x.product === p.ref) || {};
+        return `<tr><td>${A.chip(p.ref)}<div class="small muted">${A.esc(p.group)}</div></td><td>${l.owner ? A.chip(l.owner) : '<span class="muted small">unlinked</span>'}</td>` +
+            `<td>${A.esc(l.managementMode || '')}</td><td>${(l.applications || []).map(a => A.chip(a) + A.pill('time', A.P[a].props.time)).join(' ')}</td>` +
+            `<td class="num">${p.bricks.length}</td><td class="num">${A.compact(cost(l.applications || []))}</td></tr>`;
+    })));
+    A.setText('data', table(['Data asset (product view)', 'Data entities (portfolio view)', 'Confidence'], D.dataAssets.map(d => {
+        const l = L.dataLinks.find(x => x.dataAsset === d.ref) || {};
+        return `<tr><td>${A.chip(d.ref)}<div class="small muted">${A.esc(d.group)}</div></td><td>${(l.dataEntities || []).map(e => A.chip(e)).join(' ') || '<span class="muted small">unlinked</span>'}</td><td>${A.pill('confidence', l.confidence || (l.dataEntities ? 'high' : ''))}</td></tr>`;
+    })));
+    A.setText('customers', table(['Customer type (product view)', 'Stakeholder group (portfolio view)'], D.customers.map(c => {
+        const l = L.customerLinks.find(x => x.customer === c.ref) || {};
+        return `<tr><td>${A.chip(c.ref)}<div class="small muted">${A.esc(c.group)}</div></td><td>${(l.stakeholders || []).map(s => A.chip(s)).join(' ') || '<span class="muted small">unlinked</span>'}</td></tr>`;
+    })));
+
+    // ---------- between views ----------
+    const RELATIONS = [['same-as', 'The same thing in two views', 'same as'], ['uses', 'Used from another view', 'uses'], ['migrates-to', 'Replaced by an item in another view', 'migrates to']];
+    /* Who uses whom, view by view; useful from three views of a type. */
+    const matrix = type => {
+        const uses = L.viewLinks.filter(l => l.type === 'uses' && A.viewOf(l.from).type === type);
+        const list = A.viewsOf(type).filter(v => uses.some(l => [l.from, l.to].some(x => A.viewOf(x) === v)));
+        if (list.length < 3) return '';
+        const cell = (a, b) => {
+            if (a === b) return '<td class="self"></td>';
+            const found = uses.filter(l => A.viewOf(l.from) === a && A.viewOf(l.to) === b);
+            const unsure = found.filter(l => (l.confidence || 'high') !== 'high').length;
+            return found.length ? `<td class="on" title="${A.esc(found.map(l => A.item(l.from).name + ' uses ' + A.item(l.to).name).join('\n'))}">${found.length}${unsure ? `<small>${unsure} to review</small>` : ''}</td>` : '<td></td>';
+        };
+        return `<div class="section-title">Which ${type} view uses which</div><table class="data matrix"><thead><tr><th>uses →</th>${list.map(v => `<th>${A.esc(v.title)}</th>`).join('')}</tr></thead><tbody>` +
+            list.map(a => `<tr><th>${A.esc(a.title)}</th>${list.map(b => cell(a, b)).join('')}</tr>`).join('') + '</tbody></table>';
+    };
+    A.setText('between', ['product', 'portfolio'].map(matrix).join('') + ['uses', 'migrates-to', 'same-as'].map(type => RELATIONS.find(r => r[0] === type)).map(([type, title, verb]) => {
+        const list = L.viewLinks.filter(l => l.type === type);
+        const cell = ref => `<td>${A.chip(ref)} ${A.rating(ref)}<div class="small muted">${A.esc(A.typeName(ref))}</div></td>`;
+        return list.length ? `<div class="section-title">${title} (${list.length})</div>` + table(['Item', '', 'Item in another view', 'Confidence', 'Note'], list.map(l =>
+            `<tr>${cell(l.from)}<td class="small muted">${verb}</td>${cell(l.to)}<td>${A.pill('confidence', l.confidence || 'high')}</td><td class="small">${A.esc(l.note || '')}</td></tr>`)) : '';
+    }).join('') || '<div class="empty-note">No links between views of the same type yet.</div>');
+    document.getElementById('tab_between').hidden = !A.several('product') && !A.several('portfolio');
+
+    // ---------- one view only ----------
+    const capOnly = allCaps.filter(c => !capsLinked.has(c.ref));
+    const appOnly = allApps.filter(a => !appsLinked.has(a.ref));
+    const brickOnly = D.bricks.filter(b => !bricksLinked.has(b.ref));
+    const entities = new Set(L.dataLinks.flatMap(l => l.dataEntities || []));
+    const entityOnly = A.ofType('data-entity').filter(e => !entities.has(e.ref));
+    const gapCard = (title, text, items, render) => `<div class="card"><h3>${title} <span class="muted">(${items.length})</span></h3><p>${text}</p>${items.map(render).join('') || '<span class="muted small">none</span>'}</div>`;
+    A.setText('gaps', [
+        gapCard('Portfolio-only capabilities', 'No product brick delivers these: back office, enterprise functions, network and sales operations.', capOnly, c => A.chip(c.ref)),
+        gapCard('Portfolio-only applications', 'Behind no product brick; managed through the portfolio (lifecycle, TIME, standards), not through product teams.', appOnly, a => A.chip(a.ref) + A.pill('time', a.props.time)),
+        gapCard('Portfolio-only data entities', 'Enterprise data that no product team names as a data asset.', entityOnly, e => A.chip(e.ref)),
+        gapCard('Product-only bricks', 'Bricks with no portfolio counterpart yet.', brickOnly, b => A.chip(b.ref)),
+    ].join(''));
+
+    if (!both) ['crosswalk', 'products', 'data', 'customers', 'gaps'].forEach(tab => { document.querySelector(`[data-tab="${tab}"]`).remove(); document.getElementById('panel_' + tab).hidden = true; });
+    A.tabs('tabs', both ? 'crosswalk' : 'between');
+    drawColumns();
+    detail();
+    A.footer();
+</script>
+</body>
+</html>
