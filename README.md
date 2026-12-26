@@ -1,19 +1,19 @@
 # Unified architecture examples
 
-Example unified architectures built with **unified-architecture-factory**. Each one, an
-organisation atlas, links a product-centric view from `productscape-examples` with a
-portfolio-centric view from `ea-examples`, and checks both against evidence. The templates,
+Example unified architectures built with **unified-architecture-factory**. Each one
+links product-centric views from `productscape-examples` with portfolio-centric views from
+`ea-examples`, and checks them against evidence. The templates,
 generator and format reference are in the toolkit's README. This repository was
 previously called `org-atlas-examples`.
 
-| Atlas | Description |
+| Unified architecture | Description |
 | --- | --- |
-| [Odido](_config/atlases/odido/atlas.json) | The illustrative Odido product view and portfolio view, linked, with synthetic evidence |
-| [BUX](_config/atlases/bux/atlas.json) | The illustrative BUX product view and portfolio view (a neobroker moving onto ABN AMRO group platforms), linked, with synthetic evidence |
+| [Odido](_config/unified-architectures/odido/architecture.json) | The illustrative Odido product view and portfolio view, linked, with synthetic evidence |
+| [BUX](_config/unified-architectures/bux/architecture.json) | The illustrative BUX product view and portfolio view (a neobroker moving onto ABN AMRO group platforms), linked, with synthetic evidence |
 
 ## Build
 
-Put the projects next to each other and build the two views first:
+Put the projects next to each other and build the views first:
 
 ```text
 workspace/
@@ -31,12 +31,12 @@ python3 -m http.server 8000 --directory ..
 ```
 
 Then open <http://localhost:8000/unified-architecture-examples/docs/>. Serve the workspace
-root, not `docs/`, because the atlas shows the two sibling sites. Over `file://` the frames
+root, not `docs/`, because the pages show the sibling sites. Over `file://` the frames
 still load, but the address bar cannot follow navigation inside them.
 
 ## The evidence is synthetic
 
-Each atlas has its own generator in `tools/synthetic-evidence/`:
+Each example has its own generator in `tools/synthetic-evidence/`:
 `generate_odido_evidence.py` and `generate_bux_evidence.py`. Each generator:
 
 - reads the portfolio view's sources from `../ea-examples` and the links from

@@ -1,0 +1,1659 @@
+{
+  "config": {
+    "generated_at": "2026-12-15T06:00:00Z",
+    "source": "synthetic: source-code analysis of the GitLab group",
+    "synthetic": true,
+    "note": "Synthetic evidence invented for the illustrative Odido architecture.",
+    "summary": {
+      "repositories": 33
+    }
+  },
+  "fragments": [
+    {
+      "id": "repo/odido-web",
+      "type": "source-code-repository",
+      "icon": "evidence-code.png",
+      "title": "odido-web",
+      "description": "Source repository of Odido.nl & Mijn Odido.",
+      "facts": [
+        {
+          "key": "language",
+          "label": "main language",
+          "value": "TypeScript"
+        },
+        {
+          "key": "kloc",
+          "label": "size",
+          "value": 129.3,
+          "summable": true,
+          "unit": "kLOC"
+        },
+        {
+          "key": "commits90d",
+          "label": "commits (90 days)",
+          "value": 184,
+          "summable": true
+        },
+        {
+          "key": "contributors90d",
+          "label": "contributors (90 days)",
+          "value": 18
+        },
+        {
+          "key": "lastCommit",
+          "label": "last commit",
+          "value": "2026-12-14"
+        },
+        {
+          "key": "team",
+          "label": "owning team",
+          "value": "odido-portfolio:org-consumer"
+        }
+      ],
+      "links": [],
+      "tags": [
+        "source-code"
+      ],
+      "subjects": [
+        "odido-portfolio:app-odido-web",
+        "odido-portfolio:tech-react",
+        "odido-portfolio:org-consumer"
+      ]
+    },
+    {
+      "id": "repo/odido-app",
+      "type": "source-code-repository",
+      "icon": "evidence-code.png",
+      "title": "odido-app",
+      "description": "Source repository of Odido App.",
+      "facts": [
+        {
+          "key": "language",
+          "label": "main language",
+          "value": "Swift / Kotlin"
+        },
+        {
+          "key": "kloc",
+          "label": "size",
+          "value": 155.5,
+          "summable": true,
+          "unit": "kLOC"
+        },
+        {
+          "key": "commits90d",
+          "label": "commits (90 days)",
+          "value": 255,
+          "summable": true
+        },
+        {
+          "key": "contributors90d",
+          "label": "contributors (90 days)",
+          "value": 25
+        },
+        {
+          "key": "lastCommit",
+          "label": "last commit",
+          "value": "2026-12-13"
+        },
+        {
+          "key": "team",
+          "label": "owning team",
+          "value": "odido-portfolio:org-consumer"
+        }
+      ],
+      "links": [],
+      "tags": [
+        "source-code"
+      ],
+      "subjects": [
+        "odido-portfolio:app-odido-app",
+        "odido-portfolio:tech-mobile-native",
+        "odido-portfolio:org-consumer"
+      ]
+    },
+    {
+      "id": "repo/value-web",
+      "type": "source-code-repository",
+      "icon": "evidence-code.png",
+      "title": "value-web",
+      "description": "Source repository of Ben & Simpel Web Shops.",
+      "facts": [
+        {
+          "key": "language",
+          "label": "main language",
+          "value": "Java"
+        },
+        {
+          "key": "kloc",
+          "label": "size",
+          "value": 37.3,
+          "summable": true,
+          "unit": "kLOC"
+        },
+        {
+          "key": "commits90d",
+          "label": "commits (90 days)",
+          "value": 16,
+          "summable": true
+        },
+        {
+          "key": "contributors90d",
+          "label": "contributors (90 days)",
+          "value": 1
+        },
+        {
+          "key": "lastCommit",
+          "label": "last commit",
+          "value": "2026-10-06"
+        },
+        {
+          "key": "team",
+          "label": "owning team",
+          "value": "odido-portfolio:org-value-brands"
+        }
+      ],
+      "links": [],
+      "tags": [
+        "source-code"
+      ],
+      "subjects": [
+        "odido-portfolio:app-value-web",
+        "odido-portfolio:tech-java8",
+        "odido-portfolio:org-value-brands"
+      ]
+    },
+    {
+      "id": "repo/value-web-api",
+      "type": "source-code-repository",
+      "icon": "evidence-code.png",
+      "title": "value-web-api",
+      "description": "Source repository of Ben & Simpel Web Shops.",
+      "facts": [
+        {
+          "key": "language",
+          "label": "main language",
+          "value": "Java"
+        },
+        {
+          "key": "kloc",
+          "label": "size",
+          "value": 22.7,
+          "summable": true,
+          "unit": "kLOC"
+        },
+        {
+          "key": "commits90d",
+          "label": "commits (90 days)",
+          "value": 10,
+          "summable": true
+        },
+        {
+          "key": "contributors90d",
+          "label": "contributors (90 days)",
+          "value": 1
+        },
+        {
+          "key": "lastCommit",
+          "label": "last commit",
+          "value": "2026-11-15"
+        },
+        {
+          "key": "team",
+          "label": "owning team",
+          "value": "odido-portfolio:org-value-brands"
+        }
+      ],
+      "links": [],
+      "tags": [
+        "source-code"
+      ],
+      "subjects": [
+        "odido-portfolio:app-value-web",
+        "odido-portfolio:tech-java8",
+        "odido-portfolio:org-value-brands"
+      ]
+    },
+    {
+      "id": "repo/storefront",
+      "type": "source-code-repository",
+      "icon": "evidence-code.png",
+      "title": "storefront",
+      "description": "Source repository of Composable Storefront Platform.",
+      "facts": [
+        {
+          "key": "language",
+          "label": "main language",
+          "value": "TypeScript"
+        },
+        {
+          "key": "kloc",
+          "label": "size",
+          "value": 27.8,
+          "summable": true,
+          "unit": "kLOC"
+        },
+        {
+          "key": "commits90d",
+          "label": "commits (90 days)",
+          "value": 46,
+          "summable": true
+        },
+        {
+          "key": "contributors90d",
+          "label": "contributors (90 days)",
+          "value": 5
+        },
+        {
+          "key": "lastCommit",
+          "label": "last commit",
+          "value": "2026-12-11"
+        },
+        {
+          "key": "team",
+          "label": "owning team",
+          "value": "odido-portfolio:org-consumer"
+        }
+      ],
+      "links": [],
+      "tags": [
+        "source-code"
+      ],
+      "subjects": [
+        "odido-portfolio:app-storefront",
+        "odido-portfolio:tech-react",
+        "odido-portfolio:org-consumer"
+      ]
+    },
+    {
+      "id": "repo/business-portal",
+      "type": "source-code-repository",
+      "icon": "evidence-code.png",
+      "title": "business-portal",
+      "description": "Source repository of Odido Business Portal.",
+      "facts": [
+        {
+          "key": "language",
+          "label": "main language",
+          "value": "TypeScript"
+        },
+        {
+          "key": "kloc",
+          "label": "size",
+          "value": 60.3,
+          "summable": true,
+          "unit": "kLOC"
+        },
+        {
+          "key": "commits90d",
+          "label": "commits (90 days)",
+          "value": 56,
+          "summable": true
+        },
+        {
+          "key": "contributors90d",
+          "label": "contributors (90 days)",
+          "value": 4
+        },
+        {
+          "key": "lastCommit",
+          "label": "last commit",
+          "value": "2026-12-15"
+        },
+        {
+          "key": "team",
+          "label": "owning team",
+          "value": "odido-portfolio:org-business-sme"
+        }
+      ],
+      "links": [],
+      "tags": [
+        "source-code"
+      ],
+      "subjects": [
+        "odido-portfolio:app-business-portal",
+        "odido-portfolio:tech-react",
+        "odido-portfolio:org-business-sme",
+        "odido-product:brick/bacc"
+      ]
+    },
+    {
+      "id": "repo/odido-sitecore-site",
+      "type": "source-code-repository",
+      "icon": "evidence-code.png",
+      "title": "odido-sitecore-site",
+      "description": "Source repository of Legacy Web CMS.",
+      "facts": [
+        {
+          "key": "language",
+          "label": "main language",
+          "value": "C#"
+        },
+        {
+          "key": "kloc",
+          "label": "size",
+          "value": 105.8,
+          "summable": true,
+          "unit": "kLOC"
+        },
+        {
+          "key": "commits90d",
+          "label": "commits (90 days)",
+          "value": 140,
+          "summable": true
+        },
+        {
+          "key": "contributors90d",
+          "label": "contributors (90 days)",
+          "value": 14
+        },
+        {
+          "key": "lastCommit",
+          "label": "last commit",
+          "value": "2026-12-13"
+        },
+        {
+          "key": "team",
+          "label": "owning team",
+          "value": "odido-portfolio:org-marketing"
+        }
+      ],
+      "links": [],
+      "tags": [
+        "source-code"
+      ],
+      "subjects": [
+        "odido-portfolio:app-sitecore",
+        "odido-portfolio:tech-dotnet",
+        "odido-portfolio:org-marketing"
+      ]
+    },
+    {
+      "id": "repo/dbss",
+      "type": "source-code-repository",
+      "icon": "evidence-code.png",
+      "title": "dbss",
+      "description": "Source repository of Digital BSS (Customer, Catalog & Order).",
+      "facts": [
+        {
+          "key": "language",
+          "label": "main language",
+          "value": "Java"
+        },
+        {
+          "key": "kloc",
+          "label": "size",
+          "value": 326.2,
+          "summable": true,
+          "unit": "kLOC"
+        },
+        {
+          "key": "commits90d",
+          "label": "commits (90 days)",
+          "value": 156,
+          "summable": true
+        },
+        {
+          "key": "contributors90d",
+          "label": "contributors (90 days)",
+          "value": 11
+        },
+        {
+          "key": "lastCommit",
+          "label": "last commit",
+          "value": "2026-12-13"
+        },
+        {
+          "key": "team",
+          "label": "owning team",
+          "value": "odido-portfolio:org-it"
+        }
+      ],
+      "links": [],
+      "tags": [
+        "source-code"
+      ],
+      "subjects": [
+        "odido-portfolio:app-dbss",
+        "odido-portfolio:tech-java",
+        "odido-portfolio:org-it",
+        "odido-product:brick/catl",
+        "odido-product:brick/ordr"
+      ]
+    },
+    {
+      "id": "repo/billing",
+      "type": "source-code-repository",
+      "icon": "evidence-code.png",
+      "title": "billing",
+      "description": "Source repository of Convergent Billing.",
+      "facts": [
+        {
+          "key": "language",
+          "label": "main language",
+          "value": "Java"
+        },
+        {
+          "key": "kloc",
+          "label": "size",
+          "value": 160.4,
+          "summable": true,
+          "unit": "kLOC"
+        },
+        {
+          "key": "commits90d",
+          "label": "commits (90 days)",
+          "value": 59,
+          "summable": true
+        },
+        {
+          "key": "contributors90d",
+          "label": "contributors (90 days)",
+          "value": 6
+        },
+        {
+          "key": "lastCommit",
+          "label": "last commit",
+          "value": "2026-12-14"
+        },
+        {
+          "key": "team",
+          "label": "owning team",
+          "value": "odido-portfolio:org-billing-ops"
+        }
+      ],
+      "links": [],
+      "tags": [
+        "source-code"
+      ],
+      "subjects": [
+        "odido-portfolio:app-billing",
+        "odido-portfolio:tech-java",
+        "odido-portfolio:org-billing-ops",
+        "odido-product:brick/bill"
+      ]
+    },
+    {
+      "id": "repo/tmo-bss-customisations",
+      "type": "source-code-repository",
+      "icon": "evidence-code.png",
+      "title": "tmo-bss-customisations",
+      "description": "Source repository of T-Mobile Legacy BSS.",
+      "facts": [
+        {
+          "key": "language",
+          "label": "main language",
+          "value": "Java"
+        },
+        {
+          "key": "kloc",
+          "label": "size",
+          "value": 13.3,
+          "summable": true,
+          "unit": "kLOC"
+        },
+        {
+          "key": "commits90d",
+          "label": "commits (90 days)",
+          "value": 85,
+          "summable": true
+        },
+        {
+          "key": "contributors90d",
+          "label": "contributors (90 days)",
+          "value": 6
+        },
+        {
+          "key": "lastCommit",
+          "label": "last commit",
+          "value": "2026-12-13"
+        },
+        {
+          "key": "team",
+          "label": "owning team",
+          "value": "odido-portfolio:org-it"
+        }
+      ],
+      "links": [],
+      "tags": [
+        "source-code"
+      ],
+      "subjects": [
+        "odido-portfolio:app-tmo-bss",
+        "odido-portfolio:tech-weblogic",
+        "odido-portfolio:org-it",
+        "odido-product:brick/ordr",
+        "odido-product:brick/subs"
+      ]
+    },
+    {
+      "id": "repo/tele2-bss-extensions",
+      "type": "source-code-repository",
+      "icon": "evidence-code.png",
+      "title": "tele2-bss-extensions",
+      "description": "Source repository of Tele2 Legacy BSS.",
+      "facts": [
+        {
+          "key": "language",
+          "label": "main language",
+          "value": "Java"
+        },
+        {
+          "key": "kloc",
+          "label": "size",
+          "value": 235.3,
+          "summable": true,
+          "unit": "kLOC"
+        },
+        {
+          "key": "commits90d",
+          "label": "commits (90 days)",
+          "value": 64,
+          "summable": true
+        },
+        {
+          "key": "contributors90d",
+          "label": "contributors (90 days)",
+          "value": 10
+        },
+        {
+          "key": "lastCommit",
+          "label": "last commit",
+          "value": "2026-12-12"
+        },
+        {
+          "key": "team",
+          "label": "owning team",
+          "value": "odido-portfolio:org-it"
+        }
+      ],
+      "links": [],
+      "tags": [
+        "source-code"
+      ],
+      "subjects": [
+        "odido-portfolio:app-tele2-bss",
+        "odido-portfolio:tech-java",
+        "odido-portfolio:org-it",
+        "odido-product:brick/bill"
+      ]
+    },
+    {
+      "id": "repo/thuis-fixed-bss",
+      "type": "source-code-repository",
+      "icon": "evidence-code.png",
+      "title": "thuis-fixed-bss",
+      "description": "Source repository of Thuis Fixed BSS.",
+      "facts": [
+        {
+          "key": "language",
+          "label": "main language",
+          "value": "Java"
+        },
+        {
+          "key": "kloc",
+          "label": "size",
+          "value": 250.3,
+          "summable": true,
+          "unit": "kLOC"
+        },
+        {
+          "key": "commits90d",
+          "label": "commits (90 days)",
+          "value": 72,
+          "summable": true
+        },
+        {
+          "key": "contributors90d",
+          "label": "contributors (90 days)",
+          "value": 6
+        },
+        {
+          "key": "lastCommit",
+          "label": "last commit",
+          "value": "2026-12-12"
+        },
+        {
+          "key": "team",
+          "label": "owning team",
+          "value": "odido-portfolio:org-it"
+        }
+      ],
+      "links": [],
+      "tags": [
+        "source-code"
+      ],
+      "subjects": [
+        "odido-portfolio:app-fixed-bss",
+        "odido-portfolio:tech-java8",
+        "odido-portfolio:org-it",
+        "odido-product:brick/ordr"
+      ]
+    },
+    {
+      "id": "repo/value-brands-bss",
+      "type": "source-code-repository",
+      "icon": "evidence-code.png",
+      "title": "value-brands-bss",
+      "description": "Source repository of Value Brands BSS.",
+      "facts": [
+        {
+          "key": "language",
+          "label": "main language",
+          "value": "Java"
+        },
+        {
+          "key": "kloc",
+          "label": "size",
+          "value": 165.2,
+          "summable": true,
+          "unit": "kLOC"
+        },
+        {
+          "key": "commits90d",
+          "label": "commits (90 days)",
+          "value": 46,
+          "summable": true
+        },
+        {
+          "key": "contributors90d",
+          "label": "contributors (90 days)",
+          "value": 5
+        },
+        {
+          "key": "lastCommit",
+          "label": "last commit",
+          "value": "2026-12-11"
+        },
+        {
+          "key": "team",
+          "label": "owning team",
+          "value": "odido-portfolio:org-value-brands"
+        }
+      ],
+      "links": [],
+      "tags": [
+        "source-code"
+      ],
+      "subjects": [
+        "odido-portfolio:app-value-bss",
+        "odido-portfolio:tech-java8",
+        "odido-portfolio:org-value-brands",
+        "odido-product:brick/subs"
+      ]
+    },
+    {
+      "id": "repo/serviceability-hub",
+      "type": "source-code-repository",
+      "icon": "evidence-code.png",
+      "title": "serviceability-hub",
+      "description": "Source repository of Address Serviceability Hub.",
+      "facts": [
+        {
+          "key": "language",
+          "label": "main language",
+          "value": "Java"
+        },
+        {
+          "key": "kloc",
+          "label": "size",
+          "value": 279.9,
+          "summable": true,
+          "unit": "kLOC"
+        },
+        {
+          "key": "commits90d",
+          "label": "commits (90 days)",
+          "value": 118,
+          "summable": true
+        },
+        {
+          "key": "contributors90d",
+          "label": "contributors (90 days)",
+          "value": 16
+        },
+        {
+          "key": "lastCommit",
+          "label": "last commit",
+          "value": "2026-12-15"
+        },
+        {
+          "key": "team",
+          "label": "owning team",
+          "value": "odido-portfolio:org-wholesale"
+        }
+      ],
+      "links": [],
+      "tags": [
+        "source-code"
+      ],
+      "subjects": [
+        "odido-portfolio:app-serviceability",
+        "odido-portfolio:tech-java",
+        "odido-portfolio:org-wholesale",
+        "odido-product:brick/elig"
+      ]
+    },
+    {
+      "id": "repo/porting",
+      "type": "source-code-repository",
+      "icon": "evidence-code.png",
+      "title": "porting",
+      "description": "Source repository of Number Porting Gateway.",
+      "facts": [
+        {
+          "key": "language",
+          "label": "main language",
+          "value": "Java"
+        },
+        {
+          "key": "kloc",
+          "label": "size",
+          "value": 172.6,
+          "summable": true,
+          "unit": "kLOC"
+        },
+        {
+          "key": "commits90d",
+          "label": "commits (90 days)",
+          "value": 11,
+          "summable": true
+        },
+        {
+          "key": "contributors90d",
+          "label": "contributors (90 days)",
+          "value": 1
+        },
+        {
+          "key": "lastCommit",
+          "label": "last commit",
+          "value": "2026-11-06"
+        },
+        {
+          "key": "team",
+          "label": "owning team",
+          "value": "odido-portfolio:org-fulfilment"
+        }
+      ],
+      "links": [],
+      "tags": [
+        "source-code"
+      ],
+      "subjects": [
+        "odido-portfolio:app-porting",
+        "odido-portfolio:tech-java",
+        "odido-portfolio:org-fulfilment",
+        "odido-product:brick/port"
+      ]
+    },
+    {
+      "id": "repo/sim-mgmt",
+      "type": "source-code-repository",
+      "icon": "evidence-code.png",
+      "title": "sim-mgmt",
+      "description": "Source repository of SIM Inventory & Logistics.",
+      "facts": [
+        {
+          "key": "language",
+          "label": "main language",
+          "value": "Java"
+        },
+        {
+          "key": "kloc",
+          "label": "size",
+          "value": 330.1,
+          "summable": true,
+          "unit": "kLOC"
+        },
+        {
+          "key": "commits90d",
+          "label": "commits (90 days)",
+          "value": 15,
+          "summable": true
+        },
+        {
+          "key": "contributors90d",
+          "label": "contributors (90 days)",
+          "value": 1
+        },
+        {
+          "key": "lastCommit",
+          "label": "last commit",
+          "value": "2026-10-13"
+        },
+        {
+          "key": "team",
+          "label": "owning team",
+          "value": "odido-portfolio:org-consumer-mobile"
+        }
+      ],
+      "links": [],
+      "tags": [
+        "source-code"
+      ],
+      "subjects": [
+        "odido-portfolio:app-sim-mgmt",
+        "odido-portfolio:tech-java8",
+        "odido-portfolio:org-consumer-mobile",
+        "odido-product:brick/simc"
+      ]
+    },
+    {
+      "id": "repo/device-catalog",
+      "type": "source-code-repository",
+      "icon": "evidence-code.png",
+      "title": "device-catalog",
+      "description": "Source repository of Device Catalog & Stock.",
+      "facts": [
+        {
+          "key": "language",
+          "label": "main language",
+          "value": "Java"
+        },
+        {
+          "key": "kloc",
+          "label": "size",
+          "value": 160.8,
+          "summable": true,
+          "unit": "kLOC"
+        },
+        {
+          "key": "commits90d",
+          "label": "commits (90 days)",
+          "value": 6,
+          "summable": true
+        },
+        {
+          "key": "contributors90d",
+          "label": "contributors (90 days)",
+          "value": 1
+        },
+        {
+          "key": "lastCommit",
+          "label": "last commit",
+          "value": "2026-11-30"
+        },
+        {
+          "key": "team",
+          "label": "owning team",
+          "value": "odido-portfolio:org-consumer-mobile"
+        }
+      ],
+      "links": [],
+      "tags": [
+        "source-code"
+      ],
+      "subjects": [
+        "odido-portfolio:app-device-catalog",
+        "odido-portfolio:tech-java",
+        "odido-portfolio:org-consumer-mobile"
+      ]
+    },
+    {
+      "id": "repo/device-catalog-api",
+      "type": "source-code-repository",
+      "icon": "evidence-code.png",
+      "title": "device-catalog-api",
+      "description": "Source repository of Device Catalog & Stock.",
+      "facts": [
+        {
+          "key": "language",
+          "label": "main language",
+          "value": "Java"
+        },
+        {
+          "key": "kloc",
+          "label": "size",
+          "value": 271.5,
+          "summable": true,
+          "unit": "kLOC"
+        },
+        {
+          "key": "commits90d",
+          "label": "commits (90 days)",
+          "value": 15,
+          "summable": true
+        },
+        {
+          "key": "contributors90d",
+          "label": "contributors (90 days)",
+          "value": 1
+        },
+        {
+          "key": "lastCommit",
+          "label": "last commit",
+          "value": "2026-11-20"
+        },
+        {
+          "key": "team",
+          "label": "owning team",
+          "value": "odido-portfolio:org-consumer-mobile"
+        }
+      ],
+      "links": [],
+      "tags": [
+        "source-code"
+      ],
+      "subjects": [
+        "odido-portfolio:app-device-catalog",
+        "odido-portfolio:tech-java",
+        "odido-portfolio:org-consumer-mobile"
+      ]
+    },
+    {
+      "id": "repo/notification-hub",
+      "type": "source-code-repository",
+      "icon": "evidence-code.png",
+      "title": "notification-hub",
+      "description": "Source repository of Customer Notification Hub.",
+      "facts": [
+        {
+          "key": "language",
+          "label": "main language",
+          "value": "TypeScript"
+        },
+        {
+          "key": "kloc",
+          "label": "size",
+          "value": 244.9,
+          "summable": true,
+          "unit": "kLOC"
+        },
+        {
+          "key": "commits90d",
+          "label": "commits (90 days)",
+          "value": 96,
+          "summable": true
+        },
+        {
+          "key": "contributors90d",
+          "label": "contributors (90 days)",
+          "value": 13
+        },
+        {
+          "key": "lastCommit",
+          "label": "last commit",
+          "value": "2026-12-15"
+        },
+        {
+          "key": "team",
+          "label": "owning team",
+          "value": "odido-portfolio:org-it"
+        }
+      ],
+      "links": [],
+      "tags": [
+        "source-code"
+      ],
+      "subjects": [
+        "odido-portfolio:app-notification-hub",
+        "odido-portfolio:tech-nodejs",
+        "odido-portfolio:org-it",
+        "odido-product:brick/comm"
+      ]
+    },
+    {
+      "id": "repo/oss-inventory",
+      "type": "source-code-repository",
+      "icon": "evidence-code.png",
+      "title": "oss-inventory",
+      "description": "Source repository of Service & Resource Inventory.",
+      "facts": [
+        {
+          "key": "language",
+          "label": "main language",
+          "value": "Java"
+        },
+        {
+          "key": "kloc",
+          "label": "size",
+          "value": 302.5,
+          "summable": true,
+          "unit": "kLOC"
+        },
+        {
+          "key": "commits90d",
+          "label": "commits (90 days)",
+          "value": 240,
+          "summable": true
+        },
+        {
+          "key": "contributors90d",
+          "label": "contributors (90 days)",
+          "value": 17
+        },
+        {
+          "key": "lastCommit",
+          "label": "last commit",
+          "value": "2026-12-11"
+        },
+        {
+          "key": "team",
+          "label": "owning team",
+          "value": "odido-portfolio:org-network"
+        }
+      ],
+      "links": [],
+      "tags": [
+        "source-code"
+      ],
+      "subjects": [
+        "odido-portfolio:app-oss-inventory",
+        "odido-portfolio:tech-java",
+        "odido-portfolio:org-network"
+      ]
+    },
+    {
+      "id": "repo/wholesale-gateway",
+      "type": "source-code-repository",
+      "icon": "evidence-code.png",
+      "title": "wholesale-gateway",
+      "description": "Source repository of Wholesale Access Gateway.",
+      "facts": [
+        {
+          "key": "language",
+          "label": "main language",
+          "value": "Java"
+        },
+        {
+          "key": "kloc",
+          "label": "size",
+          "value": 105.6,
+          "summable": true,
+          "unit": "kLOC"
+        },
+        {
+          "key": "commits90d",
+          "label": "commits (90 days)",
+          "value": 55,
+          "summable": true
+        },
+        {
+          "key": "contributors90d",
+          "label": "contributors (90 days)",
+          "value": 7
+        },
+        {
+          "key": "lastCommit",
+          "label": "last commit",
+          "value": "2026-12-14"
+        },
+        {
+          "key": "team",
+          "label": "owning team",
+          "value": "odido-portfolio:org-wholesale"
+        }
+      ],
+      "links": [],
+      "tags": [
+        "source-code"
+      ],
+      "subjects": [
+        "odido-portfolio:app-wholesale-gateway",
+        "odido-portfolio:tech-java",
+        "odido-portfolio:org-wholesale",
+        "odido-product:brick/elig",
+        "odido-product:brick/fibr"
+      ]
+    },
+    {
+      "id": "repo/wholesale-gateway-api",
+      "type": "source-code-repository",
+      "icon": "evidence-code.png",
+      "title": "wholesale-gateway-api",
+      "description": "Source repository of Wholesale Access Gateway.",
+      "facts": [
+        {
+          "key": "language",
+          "label": "main language",
+          "value": "Java"
+        },
+        {
+          "key": "kloc",
+          "label": "size",
+          "value": 353.4,
+          "summable": true,
+          "unit": "kLOC"
+        },
+        {
+          "key": "commits90d",
+          "label": "commits (90 days)",
+          "value": 233,
+          "summable": true
+        },
+        {
+          "key": "contributors90d",
+          "label": "contributors (90 days)",
+          "value": 17
+        },
+        {
+          "key": "lastCommit",
+          "label": "last commit",
+          "value": "2026-12-12"
+        },
+        {
+          "key": "team",
+          "label": "owning team",
+          "value": "odido-portfolio:org-wholesale"
+        }
+      ],
+      "links": [],
+      "tags": [
+        "source-code"
+      ],
+      "subjects": [
+        "odido-portfolio:app-wholesale-gateway",
+        "odido-portfolio:tech-java",
+        "odido-portfolio:org-wholesale",
+        "odido-product:brick/elig",
+        "odido-product:brick/fibr"
+      ]
+    },
+    {
+      "id": "repo/sla-reporting",
+      "type": "source-code-repository",
+      "icon": "evidence-code.png",
+      "title": "sla-reporting",
+      "description": "Source repository of Enterprise SLA Reporting.",
+      "facts": [
+        {
+          "key": "language",
+          "label": "main language",
+          "value": "Java"
+        },
+        {
+          "key": "kloc",
+          "label": "size",
+          "value": 68.9,
+          "summable": true,
+          "unit": "kLOC"
+        },
+        {
+          "key": "commits90d",
+          "label": "commits (90 days)",
+          "value": 4,
+          "summable": true
+        },
+        {
+          "key": "contributors90d",
+          "label": "contributors (90 days)",
+          "value": 1
+        },
+        {
+          "key": "lastCommit",
+          "label": "last commit",
+          "value": "2026-11-05"
+        },
+        {
+          "key": "team",
+          "label": "owning team",
+          "value": "odido-portfolio:org-business-enterprise"
+        }
+      ],
+      "links": [],
+      "tags": [
+        "source-code"
+      ],
+      "subjects": [
+        "odido-portfolio:app-sla-reporting",
+        "odido-portfolio:tech-java",
+        "odido-portfolio:org-business-enterprise"
+      ]
+    },
+    {
+      "id": "repo/data-platform",
+      "type": "source-code-repository",
+      "icon": "evidence-code.png",
+      "title": "data-platform",
+      "description": "Source repository of Enterprise Data Platform.",
+      "facts": [
+        {
+          "key": "language",
+          "label": "main language",
+          "value": "Java"
+        },
+        {
+          "key": "kloc",
+          "label": "size",
+          "value": 282.6,
+          "summable": true,
+          "unit": "kLOC"
+        },
+        {
+          "key": "commits90d",
+          "label": "commits (90 days)",
+          "value": 101,
+          "summable": true
+        },
+        {
+          "key": "contributors90d",
+          "label": "contributors (90 days)",
+          "value": 7
+        },
+        {
+          "key": "lastCommit",
+          "label": "last commit",
+          "value": "2026-12-11"
+        },
+        {
+          "key": "team",
+          "label": "owning team",
+          "value": "odido-portfolio:org-data-office"
+        }
+      ],
+      "links": [],
+      "tags": [
+        "source-code"
+      ],
+      "subjects": [
+        "odido-portfolio:app-data-platform",
+        "odido-portfolio:tech-java",
+        "odido-portfolio:org-data-office",
+        "odido-product:brick/insg"
+      ]
+    },
+    {
+      "id": "repo/ml-platform",
+      "type": "source-code-repository",
+      "icon": "evidence-code.png",
+      "title": "ml-platform",
+      "description": "Source repository of ML & GenAI Platform.",
+      "facts": [
+        {
+          "key": "language",
+          "label": "main language",
+          "value": "Java"
+        },
+        {
+          "key": "kloc",
+          "label": "size",
+          "value": 137.0,
+          "summable": true,
+          "unit": "kLOC"
+        },
+        {
+          "key": "commits90d",
+          "label": "commits (90 days)",
+          "value": 85,
+          "summable": true
+        },
+        {
+          "key": "contributors90d",
+          "label": "contributors (90 days)",
+          "value": 9
+        },
+        {
+          "key": "lastCommit",
+          "label": "last commit",
+          "value": "2026-12-15"
+        },
+        {
+          "key": "team",
+          "label": "owning team",
+          "value": "odido-portfolio:org-data-office"
+        }
+      ],
+      "links": [],
+      "tags": [
+        "source-code"
+      ],
+      "subjects": [
+        "odido-portfolio:app-ml-platform",
+        "odido-portfolio:tech-java",
+        "odido-portfolio:org-data-office",
+        "odido-product:brick/iotr"
+      ]
+    },
+    {
+      "id": "repo/ea-repository",
+      "type": "source-code-repository",
+      "icon": "evidence-code.png",
+      "title": "ea-repository",
+      "description": "Source repository of Architecture Repository.",
+      "facts": [
+        {
+          "key": "language",
+          "label": "main language",
+          "value": "Java"
+        },
+        {
+          "key": "kloc",
+          "label": "size",
+          "value": 87.7,
+          "summable": true,
+          "unit": "kLOC"
+        },
+        {
+          "key": "commits90d",
+          "label": "commits (90 days)",
+          "value": 79,
+          "summable": true
+        },
+        {
+          "key": "contributors90d",
+          "label": "contributors (90 days)",
+          "value": 6
+        },
+        {
+          "key": "lastCommit",
+          "label": "last commit",
+          "value": "2026-12-14"
+        },
+        {
+          "key": "team",
+          "label": "owning team",
+          "value": "odido-portfolio:org-ea"
+        }
+      ],
+      "links": [],
+      "tags": [
+        "source-code"
+      ],
+      "subjects": [
+        "odido-portfolio:app-ea-repository",
+        "odido-portfolio:tech-java",
+        "odido-portfolio:org-ea"
+      ]
+    },
+    {
+      "id": "repo/odido-scripts",
+      "type": "source-code-repository",
+      "icon": "evidence-code.png",
+      "title": "odido-scripts",
+      "description": "No CODEOWNERS entry; not linked to any modelled application or brick.",
+      "facts": [
+        {
+          "key": "language",
+          "label": "main language",
+          "value": "TypeScript"
+        },
+        {
+          "key": "kloc",
+          "label": "size",
+          "value": 56.6,
+          "summable": true,
+          "unit": "kLOC"
+        },
+        {
+          "key": "commits90d",
+          "label": "commits (90 days)",
+          "value": 31,
+          "summable": true
+        },
+        {
+          "key": "contributors90d",
+          "label": "contributors (90 days)",
+          "value": 3
+        },
+        {
+          "key": "lastCommit",
+          "label": "last commit",
+          "value": "2026-07-29"
+        }
+      ],
+      "links": [],
+      "tags": [
+        "source-code",
+        "unowned"
+      ],
+      "subjects": []
+    },
+    {
+      "id": "repo/hackathon-2025-ai-bill-explainer",
+      "type": "source-code-repository",
+      "icon": "evidence-code.png",
+      "title": "hackathon-2025-ai-bill-explainer",
+      "description": "No CODEOWNERS entry; not linked to any modelled application or brick.",
+      "facts": [
+        {
+          "key": "language",
+          "label": "main language",
+          "value": "Go"
+        },
+        {
+          "key": "kloc",
+          "label": "size",
+          "value": 49.2,
+          "summable": true,
+          "unit": "kLOC"
+        },
+        {
+          "key": "commits90d",
+          "label": "commits (90 days)",
+          "value": 0,
+          "summable": true
+        },
+        {
+          "key": "contributors90d",
+          "label": "contributors (90 days)",
+          "value": 0
+        },
+        {
+          "key": "lastCommit",
+          "label": "last commit",
+          "value": "2026-11-22"
+        }
+      ],
+      "links": [],
+      "tags": [
+        "source-code",
+        "unowned"
+      ],
+      "subjects": []
+    },
+    {
+      "id": "repo/t2-migration-tools",
+      "type": "source-code-repository",
+      "icon": "evidence-code.png",
+      "title": "t2-migration-tools",
+      "description": "No CODEOWNERS entry; not linked to any modelled application or brick.",
+      "facts": [
+        {
+          "key": "language",
+          "label": "main language",
+          "value": "TypeScript"
+        },
+        {
+          "key": "kloc",
+          "label": "size",
+          "value": 49.6,
+          "summable": true,
+          "unit": "kLOC"
+        },
+        {
+          "key": "commits90d",
+          "label": "commits (90 days)",
+          "value": 58,
+          "summable": true
+        },
+        {
+          "key": "contributors90d",
+          "label": "contributors (90 days)",
+          "value": 7
+        },
+        {
+          "key": "lastCommit",
+          "label": "last commit",
+          "value": "2026-10-05"
+        }
+      ],
+      "links": [],
+      "tags": [
+        "source-code",
+        "unowned"
+      ],
+      "subjects": []
+    },
+    {
+      "id": "repo/marketing-microsite-kit",
+      "type": "source-code-repository",
+      "icon": "evidence-code.png",
+      "title": "marketing-microsite-kit",
+      "description": "No CODEOWNERS entry; not linked to any modelled application or brick.",
+      "facts": [
+        {
+          "key": "language",
+          "label": "main language",
+          "value": "Python"
+        },
+        {
+          "key": "kloc",
+          "label": "size",
+          "value": 14.2,
+          "summable": true,
+          "unit": "kLOC"
+        },
+        {
+          "key": "commits90d",
+          "label": "commits (90 days)",
+          "value": 12,
+          "summable": true
+        },
+        {
+          "key": "contributors90d",
+          "label": "contributors (90 days)",
+          "value": 1
+        },
+        {
+          "key": "lastCommit",
+          "label": "last commit",
+          "value": "2026-06-02"
+        }
+      ],
+      "links": [],
+      "tags": [
+        "source-code",
+        "unowned"
+      ],
+      "subjects": []
+    },
+    {
+      "id": "repo/genai-poc-care-summaries",
+      "type": "source-code-repository",
+      "icon": "evidence-code.png",
+      "title": "genai-poc-care-summaries",
+      "description": "No CODEOWNERS entry; not linked to any modelled application or brick.",
+      "facts": [
+        {
+          "key": "language",
+          "label": "main language",
+          "value": "Java"
+        },
+        {
+          "key": "kloc",
+          "label": "size",
+          "value": 27.4,
+          "summable": true,
+          "unit": "kLOC"
+        },
+        {
+          "key": "commits90d",
+          "label": "commits (90 days)",
+          "value": 44,
+          "summable": true
+        },
+        {
+          "key": "contributors90d",
+          "label": "contributors (90 days)",
+          "value": 5
+        },
+        {
+          "key": "lastCommit",
+          "label": "last commit",
+          "value": "2026-10-03"
+        }
+      ],
+      "links": [],
+      "tags": [
+        "source-code",
+        "unowned"
+      ],
+      "subjects": []
+    },
+    {
+      "id": "repo/legacy-billing-export",
+      "type": "source-code-repository",
+      "icon": "evidence-code.png",
+      "title": "legacy-billing-export",
+      "description": "No CODEOWNERS entry; not linked to any modelled application or brick.",
+      "facts": [
+        {
+          "key": "language",
+          "label": "main language",
+          "value": "Java"
+        },
+        {
+          "key": "kloc",
+          "label": "size",
+          "value": 36.7,
+          "summable": true,
+          "unit": "kLOC"
+        },
+        {
+          "key": "commits90d",
+          "label": "commits (90 days)",
+          "value": 3,
+          "summable": true
+        },
+        {
+          "key": "contributors90d",
+          "label": "contributors (90 days)",
+          "value": 1
+        },
+        {
+          "key": "lastCommit",
+          "label": "last commit",
+          "value": "2026-12-06"
+        }
+      ],
+      "links": [],
+      "tags": [
+        "source-code",
+        "unowned"
+      ],
+      "subjects": []
+    },
+    {
+      "id": "repo/network-lab-automation",
+      "type": "source-code-repository",
+      "icon": "evidence-code.png",
+      "title": "network-lab-automation",
+      "description": "No CODEOWNERS entry; not linked to any modelled application or brick.",
+      "facts": [
+        {
+          "key": "language",
+          "label": "main language",
+          "value": "Java"
+        },
+        {
+          "key": "kloc",
+          "label": "size",
+          "value": 46.0,
+          "summable": true,
+          "unit": "kLOC"
+        },
+        {
+          "key": "commits90d",
+          "label": "commits (90 days)",
+          "value": 19,
+          "summable": true
+        },
+        {
+          "key": "contributors90d",
+          "label": "contributors (90 days)",
+          "value": 2
+        },
+        {
+          "key": "lastCommit",
+          "label": "last commit",
+          "value": "2026-11-30"
+        }
+      ],
+      "links": [],
+      "tags": [
+        "source-code",
+        "unowned"
+      ],
+      "subjects": []
+    }
+  ]
+}

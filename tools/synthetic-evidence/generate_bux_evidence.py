@@ -2,7 +2,7 @@
 """Generate SYNTHETIC evidence for the illustrative BUX architecture.
 
 Writes evidence files in the Productscape fragment format (plus `subjects` and fact
-`key`s) to _config/atlases/bux/evidence/, reading the portfolio view's sources from
+`key`s) to _config/unified-architectures/bux/evidence/, reading the portfolio view's sources from
 ../ea-examples and the links from links.json. Everything here is invented: account
 names, costs, repositories, commit counts, incidents, licence counts and head counts are
 plausible numbers derived from the EA model with a fixed seed, plus a few deliberately
@@ -28,8 +28,8 @@ import random
 
 ROOT = Path(__file__).resolve().parents[2]
 ARCH = ROOT.parent / 'ea-examples/_config/architectures/financial-services/bux'  # the portfolio view's sources
-ATLAS = ROOT / '_config/atlases/bux'
-OUT = ATLAS / 'evidence'
+ARCHITECTURE = ROOT / '_config/unified-architectures/bux'
+OUT = ARCHITECTURE / 'evidence'
 GENERATED_AT = '2026-12-15T06:00:00Z'
 TODAY = datetime.date(2026, 12, 15)
 GROUP = 'org-abn-group'
@@ -42,11 +42,11 @@ def load(relative):
 
 apps = [a for d in load('applications/applications.json')['domains'] for a in d['applications']]
 tech = {t['id']: t for c in load('technology/technology.json')['categories'] for t in c['components']}
-links = json.loads((ATLAS / 'links.json').read_text(encoding='utf-8'))
+links = json.loads((ARCHITECTURE / 'links.json').read_text(encoding='utf-8'))
 bricks_by_app = {}
 for mapping in links['brickLinks']:
-    for app_id in mapping.get('applicationIds', []):
-        bricks_by_app.setdefault(app_id, []).append(mapping['brickId'])
+    for app_id in mapping.get('applications', []):
+        bricks_by_app.setdefault(app_id.split(':', 1)[1], []).append(mapping['brick'])
 
 BAND = {'S': (1_500, 5_000), 'M': (6_000, 18_000), 'L': (20_000, 55_000), 'XL': (60_000, 120_000)}
 RUNTIMES = {'tech-kotlin', 'tech-java8', 'tech-nodejs', 'tech-python', 'tech-mobile-native', 'tech-react',
@@ -105,12 +105,12 @@ for app in apps:
     low, high = BAND[app['costBand']]
     account = 'bux-' + app['id'].removeprefix('app-')
     cloud.append(aws(account, f'AWS account for {app["name"]} (prod and non-prod).', money(low * 0.5, high * 0.6),
-                     PLANTED_TREND.get(app['id'], round(rng.uniform(-6, 8), 1)), [f'portfolio:{app["id"]}', 'portfolio:tech-aws']))
+                     PLANTED_TREND.get(app['id'], round(rng.uniform(-6, 8), 1)), [f'bux-portfolio:{app["id"]}', 'bux-portfolio:tech-aws']))
 cloud += [
     aws('bux-people-analytics', 'Head-count dashboards fed from HR Suite exports.', 2_860, 5.1,
-        ['portfolio:app-hr-suite', 'portfolio:tech-aws']),
+        ['bux-portfolio:app-hr-suite', 'bux-portfolio:tech-aws']),
     aws('bux-clearing-sftp-bridge', 'File bridge between BUX services and the group clearing platform.', 4_420, 9.3,
-        ['portfolio:app-clearing-platform', 'portfolio:tech-aws']),
+        ['bux-portfolio:app-clearing-platform', 'bux-portfolio:tech-aws']),
 ]
 for account, monthly in (('bux-sandbox-quant', 3_940), ('bux-hackathon-2026', 760), ('bux-zero-legacy-exports', 1_520),
                          ('marketing-landing-pages', 1_180), ('bux-genai-poc', 2_730), ('crypto-ops-tools', 640)):
@@ -129,12 +129,12 @@ for app in apps:
                       'title': app['name'], 'description': 'Monthly intra-group service recharge from ABN AMRO.',
                       'facts': [fact('monthlyCost', 'monthly recharge', money(low * 0.8, high * 1.1), True, 'EUR'),
                                 fact('basis', 'charging basis', 'per settled trade and per account')],
-                      'links': [], 'tags': ['group', 'recharge'], 'subjects': [f'portfolio:{app["id"]}']})
+                      'links': [], 'tags': ['group', 'recharge'], 'subjects': [f'bux-portfolio:{app["id"]}']})
 recharges += [
     {'id': 'group/landing-zone-onboarding', 'type': 'group-recharge', 'icon': 'evidence-dc.png',
      'title': 'Group cloud landing zone onboarding', 'description': 'Onboarding fee for the group Azure landing zone ahead of Transition 1.',
      'facts': [fact('monthlyCost', 'monthly recharge', 6_200, True, 'EUR'), fact('basis', 'charging basis', 'fixed fee')],
-     'links': [], 'tags': ['group', 'recharge'], 'subjects': ['portfolio:tech-abn-landing-zone']},
+     'links': [], 'tags': ['group', 'recharge'], 'subjects': ['bux-portfolio:tech-abn-landing-zone']},
     {'id': 'group/shared-compliance-services', 'type': 'group-recharge', 'icon': 'evidence-dc.png',
      'title': 'Group compliance shared services', 'description': 'Recharge for group compliance advisory; no cost centre mapping.',
      'facts': [fact('monthlyCost', 'monthly recharge', 8_900, True, 'EUR'), fact('basis', 'charging basis', 'allocation key')],
@@ -158,7 +158,7 @@ for app in apps:
         facts.append(fact('pricing', 'pricing model', 'consumption'))
     saas.append({'id': f'saas/{app["id"].removeprefix("app-")}', 'type': 'saas-subscription', 'icon': 'evidence-saas.png',
                  'title': app['name'], 'description': f'{app.get("vendor", "")} subscription.', 'facts': facts,
-                 'links': [], 'tags': ['saas', 'licence'], 'subjects': [f'portfolio:{app["id"]}']})
+                 'links': [], 'tags': ['saas', 'licence'], 'subjects': [f'bux-portfolio:{app["id"]}']})
 write('saas-subscriptions.json', 'synthetic: procurement contract register and SSO usage logs', saas, {'subscriptions': len(saas)})
 
 # ---------------------------------------------------------------- source code
@@ -189,8 +189,8 @@ for app in apps:
             base = {'invest': (40, 240), 'tolerate': (2, 18), 'migrate': (4, 22), 'eliminate': (0, 6)}[app.get('time', 'tolerate')]
             commits, team = rng.randint(*base), app['ownerId']
         last = TODAY - datetime.timedelta(days=rng.randint(0, 4) if commits > 20 else rng.randint(6, 80))
-        subjects = ([f'portfolio:{app["id"]}', f'portfolio:{runtimes[0]}', f'portfolio:{team}'] +
-                    [f'product:brick/{b}' for b in bricks_by_app.get(app['id'], [])[:2]])
+        subjects = ([f'bux-portfolio:{app["id"]}', f'bux-portfolio:{runtimes[0]}', f'bux-portfolio:{team}'] +
+                    [b for b in bricks_by_app.get(app['id'], [])[:2]])
         repos.append({'id': f'repo/{name}', 'type': 'source-code-repository', 'icon': 'evidence-code.png', 'title': name,
                       'description': f'Source repository of {app["name"]}.',
                       'facts': [fact('language', 'main language', LANGUAGE.get(runtimes[0], 'Kotlin')),
@@ -198,7 +198,7 @@ for app in apps:
                                 fact('commits90d', 'commits (90 days)', commits, True),
                                 fact('contributors90d', 'contributors (90 days)', max(1, commits // rng.randint(6, 14)) if commits else 0),
                                 fact('lastCommit', 'last commit', last.isoformat()),
-                                fact('team', 'owning team', team)],
+                                fact('team', 'owning team', f'bux-portfolio:{team}')],
                       'links': [], 'tags': ['source-code'], 'subjects': subjects})
 for name, commits in (('bux-scripts', 26), ('hackathon-2026-portfolio-coach', 0), ('zero-legacy-exports', 4),
                       ('marketing-landing-pages', 15), ('genai-poc-support-replies', 39), ('crypto-ops-tools', 2)):
@@ -226,7 +226,7 @@ for app in apps:
                       'facts': [fact('p1Incidents90d', 'P1 incidents (90 days)', p1, True),
                                 fact('p2Incidents90d', 'P2 incidents (90 days)', p1 * 2 + rng.randint(0, 5), True),
                                 fact('mttrHours', 'mean time to restore', round(rng.uniform(0.8, 5) + p1, 1), unit='h')],
-                      'links': [], 'tags': ['incidents'], 'subjects': [f'portfolio:{app["id"]}']})
+                      'links': [], 'tags': ['incidents'], 'subjects': [f'bux-portfolio:{app["id"]}']})
 write('incidents.json', 'synthetic: incident.io major-incident report', incidents, {'applications': len(incidents)})
 
 # ---------------------------------------------------------------- organization (aggregated, no individuals)
@@ -252,5 +252,5 @@ for unit in units:
                   'title': unit['name'], 'description': 'Aggregated head count; no individual records.',
                   'facts': [fact('headcount', 'head count', headcount, True), fact('engineers', 'engineers', engineers, True),
                             fact('contractorShare', 'contractor share', round(rng.uniform(0.0, 0.35), 2))],
-                  'links': [], 'tags': ['people', 'aggregated'], 'subjects': [f'portfolio:{unit["id"]}']})
+                  'links': [], 'tags': ['people', 'aggregated'], 'subjects': [f'bux-portfolio:{unit["id"]}']})
 write('organization.json', 'synthetic: HR Suite head count, aggregated per organization unit', teams, {'units': len(teams)})

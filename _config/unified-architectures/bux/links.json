@@ -1,0 +1,619 @@
+{
+  "description": "Authored links between the BUX product view (Productscape) and the BUX portfolio view (EA). Each link is a judgment from names and descriptions on both sides, with a confidence level.",
+  "brickLinks": [
+    {
+      "brick": "bux-product:brick/onbd",
+      "capabilities": [
+        "bux-portfolio:cap-onboarding",
+        "bux-portfolio:cap-kyc"
+      ],
+      "applications": [
+        "bux-portfolio:app-onboarding",
+        "bux-portfolio:app-idv",
+        "bux-portfolio:app-screening",
+        "bux-portfolio:app-client-master"
+      ],
+      "confidence": "high"
+    },
+    {
+      "brick": "bux-product:brick/iden",
+      "capabilities": [
+        "bux-portfolio:cap-client-auth"
+      ],
+      "applications": [
+        "bux-portfolio:app-client-identity",
+        "bux-portfolio:app-group-ciam"
+      ],
+      "confidence": "medium",
+      "note": "Moves from the self-hosted Keycloak service to group CIAM in Transition 2; the product view does not show the move yet."
+    },
+    {
+      "brick": "bux-product:brick/appr",
+      "capabilities": [
+        "bux-portfolio:cap-appropriateness"
+      ],
+      "applications": [
+        "bux-portfolio:app-appropriateness"
+      ],
+      "confidence": "high"
+    },
+    {
+      "brick": "bux-product:brick/tier",
+      "capabilities": [
+        "bux-portfolio:cap-tiers"
+      ],
+      "applications": [
+        "bux-portfolio:app-billing",
+        "bux-portfolio:app-subscription-legacy"
+      ],
+      "confidence": "medium",
+      "note": "Tier entitlements still partly live in the legacy subscription manager until Transition 1."
+    },
+    {
+      "brick": "bux-product:brick/inst",
+      "capabilities": [
+        "bux-portfolio:cap-instrument-data"
+      ],
+      "applications": [
+        "bux-portfolio:app-instrument-master",
+        "bux-portfolio:app-market-data"
+      ],
+      "confidence": "high"
+    },
+    {
+      "brick": "bux-product:brick/disc",
+      "capabilities": [
+        "bux-portfolio:cap-discovery"
+      ],
+      "applications": [
+        "bux-portfolio:app-instrument-master",
+        "bux-portfolio:app-website"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "brick": "bux-product:brick/plan",
+      "capabilities": [
+        "bux-portfolio:cap-investment-plans"
+      ],
+      "applications": [
+        "bux-portfolio:app-plan-engine"
+      ],
+      "confidence": "high"
+    },
+    {
+      "brick": "bux-product:brick/mpor",
+      "capabilities": [
+        "bux-portfolio:cap-model-portfolios"
+      ],
+      "applications": [
+        "bux-portfolio:app-model-portfolio"
+      ],
+      "confidence": "high"
+    },
+    {
+      "brick": "bux-product:brick/ordr",
+      "capabilities": [
+        "bux-portfolio:cap-order-mgmt"
+      ],
+      "applications": [
+        "bux-portfolio:app-oms",
+        "bux-portfolio:app-zero-order-batch"
+      ],
+      "confidence": "high"
+    },
+    {
+      "brick": "bux-product:brick/exec",
+      "capabilities": [
+        "bux-portfolio:cap-execution"
+      ],
+      "applications": [
+        "bux-portfolio:app-execution-gateway",
+        "bux-portfolio:app-clearing-platform"
+      ],
+      "confidence": "high"
+    },
+    {
+      "brick": "bux-product:brick/frac",
+      "capabilities": [
+        "bux-portfolio:cap-fractional"
+      ],
+      "applications": [
+        "bux-portfolio:app-fractional-engine"
+      ],
+      "confidence": "high"
+    },
+    {
+      "brick": "bux-product:brick/cost",
+      "capabilities": [
+        "bux-portfolio:cap-cost-disclosure"
+      ],
+      "applications": [
+        "bux-portfolio:app-cost-engine"
+      ],
+      "confidence": "high"
+    },
+    {
+      "brick": "bux-product:brick/port",
+      "capabilities": [
+        "bux-portfolio:cap-portfolio-reporting"
+      ],
+      "applications": [
+        "bux-portfolio:app-portfolio-service",
+        "bux-portfolio:app-position-keeping"
+      ],
+      "confidence": "high"
+    },
+    {
+      "brick": "bux-product:brick/mony",
+      "capabilities": [
+        "bux-portfolio:cap-payments",
+        "bux-portfolio:cap-safeguarding"
+      ],
+      "applications": [
+        "bux-portfolio:app-payments-hub",
+        "bux-portfolio:app-psp",
+        "bux-portfolio:app-client-money-ledger"
+      ],
+      "confidence": "high"
+    },
+    {
+      "brick": "bux-product:brick/cint",
+      "capabilities": [
+        "bux-portfolio:cap-cash-interest"
+      ],
+      "applications": [
+        "bux-portfolio:app-interest-engine"
+      ],
+      "confidence": "high"
+    },
+    {
+      "brick": "bux-product:brick/savn",
+      "capabilities": [
+        "bux-portfolio:cap-savings"
+      ],
+      "applications": [
+        "bux-portfolio:app-savings-gateway",
+        "bux-portfolio:app-abn-savings-ledger"
+      ],
+      "confidence": "medium",
+      "note": "Both applications are planned; today savings access is a product promise without a running system in the portfolio."
+    },
+    {
+      "brick": "bux-product:brick/feeb",
+      "capabilities": [
+        "bux-portfolio:cap-pricing"
+      ],
+      "applications": [
+        "bux-portfolio:app-billing"
+      ],
+      "confidence": "high"
+    },
+    {
+      "brick": "bux-product:brick/cust",
+      "capabilities": [
+        "bux-portfolio:cap-custody"
+      ],
+      "applications": [
+        "bux-portfolio:app-clearing-platform",
+        "bux-portfolio:app-position-keeping",
+        "bux-portfolio:app-recon-legacy"
+      ],
+      "confidence": "high"
+    },
+    {
+      "brick": "bux-product:brick/corp",
+      "capabilities": [
+        "bux-portfolio:cap-corporate-actions"
+      ],
+      "applications": [
+        "bux-portfolio:app-corporate-actions"
+      ],
+      "confidence": "high"
+    },
+    {
+      "brick": "bux-product:brick/lend",
+      "capabilities": [
+        "bux-portfolio:cap-securities-lending"
+      ],
+      "applications": [
+        "bux-portfolio:app-sec-lending"
+      ],
+      "confidence": "high"
+    },
+    {
+      "brick": "bux-product:brick/xfer",
+      "capabilities": [
+        "bux-portfolio:cap-portfolio-transfer"
+      ],
+      "applications": [
+        "bux-portfolio:app-transfer-desk"
+      ],
+      "confidence": "low",
+      "note": "The product view treats transfers as an invest brick; the portfolio has only a tolerated desk tool and manual steps."
+    },
+    {
+      "brick": "bux-product:brick/taxr",
+      "capabilities": [
+        "bux-portfolio:cap-client-tax"
+      ],
+      "applications": [
+        "bux-portfolio:app-tax-engine"
+      ],
+      "confidence": "high"
+    },
+    {
+      "brick": "bux-product:brick/supp",
+      "capabilities": [
+        "bux-portfolio:cap-support"
+      ],
+      "applications": [
+        "bux-portfolio:app-support-desk",
+        "bux-portfolio:app-ops-workbench",
+        "bux-portfolio:app-service-cloud"
+      ],
+      "confidence": "medium",
+      "note": "Support moves from Freshdesk to Service Cloud (ADR-008 still proposed)."
+    },
+    {
+      "brick": "bux-product:brick/comm",
+      "capabilities": [
+        "bux-portfolio:cap-notifications"
+      ],
+      "applications": [
+        "bux-portfolio:app-notification-service",
+        "bux-portfolio:app-engagement"
+      ],
+      "confidence": "high"
+    },
+    {
+      "brick": "bux-product:brick/crsk",
+      "capabilities": [
+        "bux-portfolio:cap-transaction-monitoring"
+      ],
+      "applications": [
+        "bux-portfolio:app-transaction-monitoring",
+        "bux-portfolio:app-screening"
+      ],
+      "confidence": "high"
+    },
+    {
+      "brick": "bux-product:brick/regr",
+      "capabilities": [
+        "bux-portfolio:cap-execution-quality",
+        "bux-portfolio:cap-regulatory-reporting"
+      ],
+      "applications": [
+        "bux-portfolio:app-records-archive",
+        "bux-portfolio:app-mifir-reporting"
+      ],
+      "confidence": "low",
+      "note": "One brick covers what the portfolio splits over best execution, record keeping and transaction reporting."
+    }
+  ],
+  "productLinks": [
+    {
+      "product": "bux-product:product/basic",
+      "owner": "bux-portfolio:org-investing-team",
+      "applications": [
+        "bux-portfolio:app-bux-app",
+        "bux-portfolio:app-oms",
+        "bux-portfolio:app-portfolio-service"
+      ],
+      "managementMode": "product"
+    },
+    {
+      "product": "bux-product:product/plus",
+      "owner": "bux-portfolio:org-investing-team",
+      "applications": [
+        "bux-portfolio:app-bux-app",
+        "bux-portfolio:app-billing",
+        "bux-portfolio:app-interest-engine"
+      ],
+      "managementMode": "product"
+    },
+    {
+      "product": "bux-product:product/prime",
+      "owner": "bux-portfolio:org-investing-team",
+      "applications": [
+        "bux-portfolio:app-bux-app",
+        "bux-portfolio:app-billing",
+        "bux-portfolio:app-model-portfolio"
+      ],
+      "managementMode": "product"
+    },
+    {
+      "product": "bux-product:product/iplan",
+      "owner": "bux-portfolio:org-investing-team",
+      "applications": [
+        "bux-portfolio:app-bux-app",
+        "bux-portfolio:app-plan-engine"
+      ],
+      "managementMode": "product"
+    },
+    {
+      "product": "bux-product:product/pplan",
+      "owner": "bux-portfolio:org-investing-team",
+      "applications": [
+        "bux-portfolio:app-bux-app",
+        "bux-portfolio:app-plan-engine",
+        "bux-portfolio:app-model-portfolio"
+      ],
+      "managementMode": "product"
+    },
+    {
+      "product": "bux-product:product/intr",
+      "owner": "bux-portfolio:org-money-team",
+      "applications": [
+        "bux-portfolio:app-bux-app",
+        "bux-portfolio:app-interest-engine",
+        "bux-portfolio:app-client-money-ledger"
+      ],
+      "managementMode": "product"
+    },
+    {
+      "product": "bux-product:product/save",
+      "owner": "bux-portfolio:org-money-team",
+      "applications": [
+        "bux-portfolio:app-savings-gateway",
+        "bux-portfolio:app-abn-savings-ledger"
+      ],
+      "managementMode": "product",
+      "note": "Planned with ABN AMRO; the ledger is a group platform."
+    },
+    {
+      "product": "bux-product:product/loan",
+      "owner": "bux-portfolio:org-asset-team",
+      "applications": [
+        "bux-portfolio:app-sec-lending"
+      ],
+      "managementMode": "product"
+    },
+    {
+      "product": "bux-product:product/move",
+      "owner": "bux-portfolio:org-investment-ops",
+      "applications": [
+        "bux-portfolio:app-transfer-desk"
+      ],
+      "managementMode": "product"
+    },
+    {
+      "product": "bux-product:product/oper",
+      "owner": "bux-portfolio:org-operations",
+      "applications": [
+        "bux-portfolio:app-ops-workbench",
+        "bux-portfolio:app-support-desk"
+      ],
+      "managementMode": "product",
+      "note": "An internal enabling product: the operations workbench run as a product."
+    }
+  ],
+  "dataLinks": [
+    {
+      "dataAsset": "bux-product:data/client-profile",
+      "dataEntities": [
+        "bux-portfolio:de-client",
+        "bux-portfolio:de-investment-account"
+      ],
+      "confidence": "high"
+    },
+    {
+      "dataAsset": "bux-product:data/access-and-device-record",
+      "dataEntities": [
+        "bux-portfolio:de-credential"
+      ],
+      "confidence": "high"
+    },
+    {
+      "dataAsset": "bux-product:data/appropriateness-result",
+      "dataEntities": [
+        "bux-portfolio:de-appropriateness-result"
+      ],
+      "confidence": "high"
+    },
+    {
+      "dataAsset": "bux-product:data/tier-entitlement",
+      "dataEntities": [
+        "bux-portfolio:de-tier-subscription"
+      ],
+      "confidence": "high"
+    },
+    {
+      "dataAsset": "bux-product:data/instrument-reference",
+      "dataEntities": [
+        "bux-portfolio:de-instrument"
+      ],
+      "confidence": "high"
+    },
+    {
+      "dataAsset": "bux-product:data/investment-plan",
+      "dataEntities": [
+        "bux-portfolio:de-investment-plan"
+      ],
+      "confidence": "high"
+    },
+    {
+      "dataAsset": "bux-product:data/model-portfolio",
+      "dataEntities": [
+        "bux-portfolio:de-model-portfolio"
+      ],
+      "confidence": "high"
+    },
+    {
+      "dataAsset": "bux-product:data/order-record",
+      "dataEntities": [
+        "bux-portfolio:de-order"
+      ],
+      "confidence": "high"
+    },
+    {
+      "dataAsset": "bux-product:data/trade-execution",
+      "dataEntities": [
+        "bux-portfolio:de-trade"
+      ],
+      "confidence": "high"
+    },
+    {
+      "dataAsset": "bux-product:data/fractional-allocation",
+      "dataEntities": [
+        "bux-portfolio:de-fractional-allocation"
+      ],
+      "confidence": "high"
+    },
+    {
+      "dataAsset": "bux-product:data/cost-disclosure",
+      "dataEntities": [
+        "bux-portfolio:de-cost-disclosure"
+      ],
+      "confidence": "high"
+    },
+    {
+      "dataAsset": "bux-product:data/portfolio-snapshot",
+      "dataEntities": [
+        "bux-portfolio:de-position"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "dataAsset": "bux-product:data/client-money-ledger",
+      "dataEntities": [
+        "bux-portfolio:de-cash-ledger",
+        "bux-portfolio:de-payment"
+      ],
+      "confidence": "high"
+    },
+    {
+      "dataAsset": "bux-product:data/interest-accrual",
+      "dataEntities": [
+        "bux-portfolio:de-interest-accrual"
+      ],
+      "confidence": "high"
+    },
+    {
+      "dataAsset": "bux-product:data/savings-relationship",
+      "dataEntities": [
+        "bux-portfolio:de-savings-account"
+      ],
+      "confidence": "high"
+    },
+    {
+      "dataAsset": "bux-product:data/tariff-and-fee-record",
+      "dataEntities": [
+        "bux-portfolio:de-tariff",
+        "bux-portfolio:de-fee-charge"
+      ],
+      "confidence": "high"
+    },
+    {
+      "dataAsset": "bux-product:data/custody-position",
+      "dataEntities": [
+        "bux-portfolio:de-position",
+        "bux-portfolio:de-recon-break"
+      ],
+      "confidence": "high"
+    },
+    {
+      "dataAsset": "bux-product:data/corporate-action",
+      "dataEntities": [
+        "bux-portfolio:de-corporate-action"
+      ],
+      "confidence": "high"
+    },
+    {
+      "dataAsset": "bux-product:data/lending-agreement",
+      "dataEntities": [
+        "bux-portfolio:de-lending-agreement"
+      ],
+      "confidence": "high"
+    },
+    {
+      "dataAsset": "bux-product:data/transfer-case",
+      "dataEntities": [
+        "bux-portfolio:de-transfer-case"
+      ],
+      "confidence": "high"
+    },
+    {
+      "dataAsset": "bux-product:data/tax-record",
+      "dataEntities": [
+        "bux-portfolio:de-tax-record"
+      ],
+      "confidence": "high"
+    },
+    {
+      "dataAsset": "bux-product:data/support-case",
+      "dataEntities": [
+        "bux-portfolio:de-support-case"
+      ],
+      "confidence": "high"
+    },
+    {
+      "dataAsset": "bux-product:data/notification-record",
+      "dataEntities": [
+        "bux-portfolio:de-notification",
+        "bux-portfolio:de-consent"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "dataAsset": "bux-product:data/risk-decision",
+      "dataEntities": [
+        "bux-portfolio:de-risk-alert",
+        "bux-portfolio:de-kyc-record"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "dataAsset": "bux-product:data/regulatory-evidence",
+      "dataEntities": [
+        "bux-portfolio:de-regulatory-record",
+        "bux-portfolio:de-transaction-report"
+      ],
+      "confidence": "high"
+    }
+  ],
+  "customerLinks": [
+    {
+      "customer": "bux-product:customer/begn",
+      "stakeholders": [
+        "bux-portfolio:sh-investors"
+      ]
+    },
+    {
+      "customer": "bux-product:customer/plan",
+      "stakeholders": [
+        "bux-portfolio:sh-investors"
+      ]
+    },
+    {
+      "customer": "bux-product:customer/actv",
+      "stakeholders": [
+        "bux-portfolio:sh-investors"
+      ]
+    },
+    {
+      "customer": "bux-product:customer/swch",
+      "stakeholders": [
+        "bux-portfolio:sh-investors"
+      ]
+    },
+    {
+      "customer": "bux-product:customer/cash",
+      "stakeholders": [
+        "bux-portfolio:sh-savers"
+      ]
+    },
+    {
+      "customer": "bux-product:customer/opsu",
+      "stakeholders": [
+        "bux-portfolio:sh-client-ops"
+      ]
+    }
+  ],
+  "rules": {
+    "activeCommits90d": 25,
+    "lowLicenceUtilisation": 0.7,
+    "highP1Incidents90d": 3,
+    "costRisingPercent": 10
+  }
+}

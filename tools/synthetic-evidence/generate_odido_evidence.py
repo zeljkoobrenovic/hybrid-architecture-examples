@@ -2,7 +2,7 @@
 """Generate SYNTHETIC evidence for the illustrative Odido architecture.
 
 Writes evidence files in the Productscape fragment format (plus `subjects` and fact
-`key`s) to _config/atlases/odido/evidence/, reading the portfolio view's sources from
+`key`s) to _config/unified-architectures/odido/evidence/, reading the portfolio view's sources from
 ../ea-examples and the links from links.json. Everything here is
 invented: account names, costs, repositories, commit counts, incidents, licence counts
 and head counts are plausible numbers derived from the EA model with a fixed seed, plus
@@ -28,8 +28,8 @@ import random
 
 ROOT = Path(__file__).resolve().parents[2]
 ARCH = ROOT.parent / 'ea-examples/_config/architectures/telecom/odido'  # the portfolio view's sources
-ATLAS = ROOT / '_config/atlases/odido'
-OUT = ATLAS / 'evidence'
+ARCHITECTURE = ROOT / '_config/unified-architectures/odido'
+OUT = ARCHITECTURE / 'evidence'
 GENERATED_AT = '2026-12-15T06:00:00Z'
 TODAY = datetime.date(2026, 12, 15)
 rng = random.Random(20261215)
@@ -41,11 +41,11 @@ def load(relative):
 
 apps = [a for d in load('applications/applications.json')['domains'] for a in d['applications']]
 tech = {t['id']: t for c in load('technology/technology.json')['categories'] for t in c['components']}
-shared = json.loads((ATLAS / 'links.json').read_text(encoding='utf-8'))
+shared = json.loads((ARCHITECTURE / 'links.json').read_text(encoding='utf-8'))
 bricks_by_app = {}
 for mapping in shared['brickLinks']:
-    for app_id in mapping.get('applicationIds', []):
-        bricks_by_app.setdefault(app_id, []).append(mapping['brickId'])
+    for app_id in mapping.get('applications', []):
+        bricks_by_app.setdefault(app_id.split(':', 1)[1], []).append(mapping['brick'])
 
 BAND = {'S': (2_000, 6_000), 'M': (8_000, 25_000), 'L': (30_000, 70_000), 'XL': (90_000, 180_000)}
 RUNTIMES = {'tech-java', 'tech-java8', 'tech-nodejs', 'tech-react', 'tech-dotnet', 'tech-mobile-native', 'tech-weblogic'}
@@ -98,18 +98,18 @@ for app in apps:
                             fact('costTrend3m', 'cost trend 3 months', trend, unit='%'),
                             fact('latestMonth', 'latest month', '2026-11')],
                   'links': [], 'tags': ['aws', 'account-cost'],
-                  'subjects': [f'portfolio:{app["id"]}', 'portfolio:tech-aws']})
+                  'subjects': [f'odido-portfolio:{app["id"]}', 'odido-portfolio:tech-aws']})
 cloud += [
     {'id': 'aws/odido-campaign-legacy-export', 'type': 'aws-account-cost', 'icon': 'evidence-aws.png',
      'title': 'odido-campaign-legacy-export', 'description': 'Nightly campaign exports from the legacy campaign manager.',
      'facts': [fact('monthlyCost', 'monthly cost', 9_840, True, 'EUR'), fact('costTrend3m', 'cost trend 3 months', 18.4, unit='%'),
                fact('latestMonth', 'latest month', '2026-11')],
-     'links': [], 'tags': ['aws', 'account-cost'], 'subjects': ['portfolio:app-campaign-legacy', 'portfolio:tech-aws']},
+     'links': [], 'tags': ['aws', 'account-cost'], 'subjects': ['odido-portfolio:app-campaign-legacy', 'odido-portfolio:tech-aws']},
     {'id': 'aws/odido-ben-simpel-analytics', 'type': 'aws-account-cost', 'icon': 'evidence-aws.png',
      'title': 'odido-ben-simpel-analytics', 'description': 'Analytics side-car of the value-brand BSS.',
      'facts': [fact('monthlyCost', 'monthly cost', 6_420, True, 'EUR'), fact('costTrend3m', 'cost trend 3 months', 4.0, unit='%'),
                fact('latestMonth', 'latest month', '2026-11')],
-     'links': [], 'tags': ['aws', 'account-cost'], 'subjects': ['portfolio:app-value-bss', 'portfolio:tech-aws']},
+     'links': [], 'tags': ['aws', 'account-cost'], 'subjects': ['odido-portfolio:app-value-bss', 'odido-portfolio:tech-aws']},
 ]
 for account, monthly in (('odido-sandbox-data-science', 7_310), ('odido-hackathon-2025', 1_980), ('t2-migration-staging', 12_650),
                          ('marketing-microsites', 3_240), ('odido-poc-genai', 5_870), ('legacy-billing-export', 2_410)):
@@ -138,7 +138,7 @@ for app in apps:
                          fact('vcpu', 'vCPU', rng.choice([16, 32, 48, 64, 96, 128, 256])),
                          fact('storageTb', 'storage', round(rng.uniform(0.5, 40), 1), unit='TB')],
                'links': [], 'tags': ['datacentre', 'chargeback'],
-               'subjects': [f'portfolio:{app["id"]}'] + [f'portfolio:{t}' for t in techs[:2]]})
+               'subjects': [f'odido-portfolio:{app["id"]}'] + [f'odido-portfolio:{t}' for t in techs[:2]]})
 write('datacentre-chargeback.json', 'synthetic: IT finance chargeback ledger', dc, {'applications': len(dc)})
 
 # ---------------------------------------------------------------- SaaS subscriptions
@@ -158,7 +158,7 @@ for app in apps:
         facts.append(fact('pricing', 'pricing model', 'consumption'))
     saas.append({'id': f'saas/{app["id"].removeprefix("app-")}', 'type': 'saas-subscription', 'icon': 'evidence-saas.png',
                  'title': app['name'], 'description': f'{app.get("vendor", "")} subscription.', 'facts': facts,
-                 'links': [], 'tags': ['saas', 'licence'], 'subjects': [f'portfolio:{app["id"]}']})
+                 'links': [], 'tags': ['saas', 'licence'], 'subjects': [f'odido-portfolio:{app["id"]}']})
 write('saas-subscriptions.json', 'synthetic: procurement contract register and SSO usage logs', saas, {'subscriptions': len(saas)})
 
 # ---------------------------------------------------------------- source code
@@ -187,7 +187,7 @@ for app in apps:
             base = {'invest': (40, 260), 'tolerate': (2, 18), 'migrate': (4, 22), 'eliminate': (0, 6)}[app.get('time', 'tolerate')]
             commits, team = rng.randint(*base), app['ownerId']
         last = TODAY - datetime.timedelta(days=rng.randint(0, 4) if commits > 20 else rng.randint(6, 80))
-        subjects = [f'portfolio:{app["id"]}', f'portfolio:{runtimes[0]}', f'portfolio:{team}'] + [f'product:brick/{b}' for b in bricks_by_app.get(app['id'], [])[:2]]
+        subjects = [f'odido-portfolio:{app["id"]}', f'odido-portfolio:{runtimes[0]}', f'odido-portfolio:{team}'] + [b for b in bricks_by_app.get(app['id'], [])[:2]]
         repos.append({'id': f'repo/{name}', 'type': 'source-code-repository', 'icon': 'evidence-code.png', 'title': name,
                       'description': f'Source repository of {app["name"]}.',
                       'facts': [fact('language', 'main language', LANGUAGE.get(runtimes[0], 'Java')),
@@ -195,7 +195,7 @@ for app in apps:
                                 fact('commits90d', 'commits (90 days)', commits, True),
                                 fact('contributors90d', 'contributors (90 days)', max(1, commits // rng.randint(6, 14)) if commits else 0),
                                 fact('lastCommit', 'last commit', last.isoformat()),
-                                fact('team', 'owning team', team)],
+                                fact('team', 'owning team', f'odido-portfolio:{team}')],
                       'links': [], 'tags': ['source-code'], 'subjects': subjects})
 for name, commits in (('odido-scripts', 31), ('hackathon-2025-ai-bill-explainer', 0), ('t2-migration-tools', 58),
                       ('marketing-microsite-kit', 12), ('genai-poc-care-summaries', 44), ('legacy-billing-export', 3),
@@ -224,7 +224,7 @@ for app in apps:
                       'facts': [fact('p1Incidents90d', 'P1 incidents (90 days)', p1, True),
                                 fact('p2Incidents90d', 'P2 incidents (90 days)', p1 * 2 + rng.randint(0, 6), True),
                                 fact('mttrHours', 'mean time to restore', round(rng.uniform(1.5, 9) + p1, 1), unit='h')],
-                      'links': [], 'tags': ['itsm', 'incidents'], 'subjects': [f'portfolio:{app["id"]}']})
+                      'links': [], 'tags': ['itsm', 'incidents'], 'subjects': [f'odido-portfolio:{app["id"]}']})
 write('incidents.json', 'synthetic: ServiceNow ITSM major-incident report', incidents, {'applications': len(incidents)})
 
 # ---------------------------------------------------------------- organization (aggregated, no individuals)
@@ -249,5 +249,5 @@ for unit in units:
                   'title': unit['name'], 'description': 'Aggregated head count; no individual records.',
                   'facts': [fact('headcount', 'head count', headcount, True), fact('engineers', 'engineers', engineers, True),
                             fact('contractorShare', 'contractor share', round(rng.uniform(0.05, 0.45), 2))],
-                  'links': [], 'tags': ['people', 'aggregated'], 'subjects': [f'portfolio:{unit["id"]}']})
+                  'links': [], 'tags': ['people', 'aggregated'], 'subjects': [f'odido-portfolio:{unit["id"]}']})
 write('organization.json', 'synthetic: Workday head count, aggregated per organization unit', teams, {'units': len(teams)})

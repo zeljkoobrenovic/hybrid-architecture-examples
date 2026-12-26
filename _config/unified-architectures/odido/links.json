@@ -1,0 +1,605 @@
+{
+  "description": "Authored links between the Odido product view (Productscape) and the Odido portfolio view (EA). Each link is a judgment from names and descriptions on both sides, with a confidence level.",
+  "brickLinks": [
+    {
+      "brick": "odido-product:brick/elig",
+      "capabilities": [
+        "odido-portfolio:cap-serviceability"
+      ],
+      "applications": [
+        "odido-portfolio:app-serviceability",
+        "odido-portfolio:app-wholesale-gateway"
+      ],
+      "confidence": "high"
+    },
+    {
+      "brick": "odido-product:brick/catl",
+      "capabilities": [
+        "odido-portfolio:cap-product-catalog",
+        "odido-portfolio:cap-pricing"
+      ],
+      "applications": [
+        "odido-portfolio:app-dbss"
+      ],
+      "confidence": "high"
+    },
+    {
+      "brick": "odido-product:brick/ordr",
+      "capabilities": [
+        "odido-portfolio:cap-order-orchestration"
+      ],
+      "applications": [
+        "odido-portfolio:app-dbss",
+        "odido-portfolio:app-orchestrator",
+        "odido-portfolio:app-tmo-bss",
+        "odido-portfolio:app-fixed-bss"
+      ],
+      "confidence": "medium",
+      "note": "Legacy BSS stacks still take orders for their bases until Transition 2."
+    },
+    {
+      "brick": "odido-product:brick/iden",
+      "capabilities": [
+        "odido-portfolio:cap-identity"
+      ],
+      "applications": [
+        "odido-portfolio:app-ciam"
+      ],
+      "confidence": "high"
+    },
+    {
+      "brick": "odido-product:brick/subs",
+      "capabilities": [
+        "odido-portfolio:cap-party-mgmt"
+      ],
+      "applications": [
+        "odido-portfolio:app-dbss",
+        "odido-portfolio:app-tmo-bss",
+        "odido-portfolio:app-value-bss"
+      ],
+      "confidence": "medium",
+      "note": "Household entitlements are spread over three BSS stacks."
+    },
+    {
+      "brick": "odido-product:brick/bill",
+      "capabilities": [
+        "odido-portfolio:cap-invoicing",
+        "odido-portfolio:cap-payments"
+      ],
+      "applications": [
+        "odido-portfolio:app-billing",
+        "odido-portfolio:app-payments",
+        "odido-portfolio:app-collections",
+        "odido-portfolio:app-tele2-bss"
+      ],
+      "confidence": "medium",
+      "note": "The Tele2 base is billed from Tele2 BSS until Transition 1."
+    },
+    {
+      "brick": "odido-product:brick/usag",
+      "capabilities": [
+        "odido-portfolio:cap-charging"
+      ],
+      "applications": [
+        "odido-portfolio:app-ocs",
+        "odido-portfolio:app-mediation"
+      ],
+      "confidence": "high"
+    },
+    {
+      "brick": "odido-product:brick/care",
+      "capabilities": [
+        "odido-portfolio:cap-case-mgmt",
+        "odido-portfolio:cap-knowledge"
+      ],
+      "applications": [
+        "odido-portfolio:app-servicenow-csm",
+        "odido-portfolio:app-genesys",
+        "odido-portfolio:app-avaya",
+        "odido-portfolio:app-virtual-agent"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "brick": "odido-product:brick/comm",
+      "capabilities": [
+        "odido-portfolio:cap-notifications"
+      ],
+      "applications": [
+        "odido-portfolio:app-notification-hub"
+      ],
+      "confidence": "high"
+    },
+    {
+      "brick": "odido-product:brick/trst",
+      "capabilities": [
+        "odido-portfolio:cap-consent"
+      ],
+      "applications": [
+        "odido-portfolio:app-consent",
+        "odido-portfolio:app-ciam"
+      ],
+      "confidence": "high"
+    },
+    {
+      "brick": "odido-product:brick/insg",
+      "capabilities": [
+        "odido-portfolio:cap-data-analytics"
+      ],
+      "applications": [
+        "odido-portfolio:app-data-platform",
+        "odido-portfolio:app-bi",
+        "odido-portfolio:app-edw"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "brick": "odido-product:brick/simc",
+      "capabilities": [
+        "odido-portfolio:cap-sim-lifecycle"
+      ],
+      "applications": [
+        "odido-portfolio:app-sim-mgmt",
+        "odido-portfolio:app-esim"
+      ],
+      "confidence": "high"
+    },
+    {
+      "brick": "odido-product:brick/port",
+      "capabilities": [
+        "odido-portfolio:cap-number-porting"
+      ],
+      "applications": [
+        "odido-portfolio:app-porting"
+      ],
+      "confidence": "high"
+    },
+    {
+      "brick": "odido-product:brick/fibr",
+      "capabilities": [
+        "odido-portfolio:cap-fixed-provisioning",
+        "odido-portfolio:cap-wholesale-access"
+      ],
+      "applications": [
+        "odido-portfolio:app-wholesale-gateway",
+        "odido-portfolio:app-orchestrator",
+        "odido-portfolio:app-legacy-inventory"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "brick": "odido-product:brick/cpe",
+      "capabilities": [
+        "odido-portfolio:cap-installation"
+      ],
+      "applications": [
+        "odido-portfolio:app-acs"
+      ],
+      "confidence": "high"
+    },
+    {
+      "brick": "odido-product:brick/fwaa",
+      "capabilities": [
+        "odido-portfolio:cap-fixed-provisioning",
+        "odido-portfolio:cap-installation"
+      ],
+      "applications": [
+        "odido-portfolio:app-acs",
+        "odido-portfolio:app-orchestrator"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "brick": "odido-product:brick/tvex",
+      "capabilities": [
+        "odido-portfolio:cap-content-partners"
+      ],
+      "applications": [
+        "odido-portfolio:app-tv-platform"
+      ],
+      "confidence": "high"
+    },
+    {
+      "brick": "odido-product:brick/bacc",
+      "capabilities": [
+        "odido-portfolio:cap-business-admin"
+      ],
+      "applications": [
+        "odido-portfolio:app-business-portal",
+        "odido-portfolio:app-salesforce"
+      ],
+      "confidence": "high"
+    },
+    {
+      "brick": "odido-product:brick/wanm",
+      "capabilities": [
+        "odido-portfolio:cap-managed-network"
+      ],
+      "applications": [
+        "odido-portfolio:app-sdwan"
+      ],
+      "confidence": "high"
+    },
+    {
+      "brick": "odido-product:brick/coll",
+      "capabilities": [
+        "odido-portfolio:cap-unified-comms"
+      ],
+      "applications": [
+        "odido-portfolio:app-uc"
+      ],
+      "confidence": "high"
+    },
+    {
+      "brick": "odido-product:brick/iotc",
+      "capabilities": [
+        "odido-portfolio:cap-iot-connectivity"
+      ],
+      "applications": [
+        "odido-portfolio:app-iot-platform"
+      ],
+      "confidence": "high"
+    },
+    {
+      "brick": "odido-product:brick/iotr",
+      "capabilities": [
+        "odido-portfolio:cap-iot-connectivity"
+      ],
+      "applications": [
+        "odido-portfolio:app-iot-platform",
+        "odido-portfolio:app-ml-platform"
+      ],
+      "confidence": "low",
+      "note": "Anomaly handling is a product idea; the ML platform is the likely home."
+    },
+    {
+      "brick": "odido-product:brick/nass",
+      "capabilities": [
+        "odido-portfolio:cap-network-assurance"
+      ],
+      "applications": [
+        "odido-portfolio:app-assurance",
+        "odido-portfolio:app-netmgmt"
+      ],
+      "confidence": "high"
+    },
+    {
+      "brick": "odido-product:brick/part",
+      "capabilities": [
+        "odido-portfolio:cap-wholesale-access",
+        "odido-portfolio:cap-field-service"
+      ],
+      "applications": [
+        "odido-portfolio:app-wholesale-gateway",
+        "odido-portfolio:app-field-service",
+        "odido-portfolio:app-logistics"
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "productLinks": [
+    {
+      "product": "odido-product:product/mobile",
+      "owner": "odido-portfolio:org-consumer-mobile",
+      "applications": [
+        "odido-portfolio:app-odido-web",
+        "odido-portfolio:app-odido-app",
+        "odido-portfolio:app-dbss"
+      ],
+      "managementMode": "product"
+    },
+    {
+      "product": "odido-product:product/fibre",
+      "owner": "odido-portfolio:org-consumer-home",
+      "applications": [
+        "odido-portfolio:app-dbss",
+        "odido-portfolio:app-fixed-bss",
+        "odido-portfolio:app-serviceability"
+      ],
+      "managementMode": "product"
+    },
+    {
+      "product": "odido-product:product/klik",
+      "owner": "odido-portfolio:org-consumer-home",
+      "applications": [
+        "odido-portfolio:app-dbss",
+        "odido-portfolio:app-acs"
+      ],
+      "managementMode": "product"
+    },
+    {
+      "product": "odido-product:product/tv",
+      "owner": "odido-portfolio:org-consumer-home",
+      "applications": [
+        "odido-portfolio:app-tv-platform"
+      ],
+      "managementMode": "product"
+    },
+    {
+      "product": "odido-product:product/self",
+      "owner": "odido-portfolio:org-it",
+      "applications": [
+        "odido-portfolio:app-odido-app",
+        "odido-portfolio:app-odido-web"
+      ],
+      "managementMode": "product"
+    },
+    {
+      "product": "odido-product:product/bizmobile",
+      "owner": "odido-portfolio:org-business-sme",
+      "applications": [
+        "odido-portfolio:app-business-portal",
+        "odido-portfolio:app-dbss",
+        "odido-portfolio:app-tmo-bss"
+      ],
+      "managementMode": "product"
+    },
+    {
+      "product": "odido-product:product/biznet",
+      "owner": "odido-portfolio:org-business-sme",
+      "applications": [
+        "odido-portfolio:app-dbss",
+        "odido-portfolio:app-acs"
+      ],
+      "managementMode": "product"
+    },
+    {
+      "product": "odido-product:product/wan",
+      "owner": "odido-portfolio:org-business-enterprise",
+      "applications": [
+        "odido-portfolio:app-sdwan",
+        "odido-portfolio:app-sla-reporting"
+      ],
+      "managementMode": "product"
+    },
+    {
+      "product": "odido-product:product/calling",
+      "owner": "odido-portfolio:org-business-enterprise",
+      "applications": [
+        "odido-portfolio:app-uc"
+      ],
+      "managementMode": "product"
+    },
+    {
+      "product": "odido-product:product/iot",
+      "owner": "odido-portfolio:org-iot",
+      "applications": [
+        "odido-portfolio:app-iot-platform"
+      ],
+      "managementMode": "product"
+    },
+    {
+      "product": "odido-product:product/operations",
+      "owner": "odido-portfolio:org-customer-ops",
+      "applications": [
+        "odido-portfolio:app-servicenow-csm",
+        "odido-portfolio:app-assurance"
+      ],
+      "managementMode": "product",
+      "note": "An internal enabling product: platform run as a product."
+    }
+  ],
+  "dataLinks": [
+    {
+      "dataAsset": "odido-product:data/address-eligibility",
+      "dataEntities": [
+        "odido-portfolio:de-address"
+      ],
+      "confidence": "high"
+    },
+    {
+      "dataAsset": "odido-product:data/offer-catalog",
+      "dataEntities": [
+        "odido-portfolio:de-product-offering",
+        "odido-portfolio:de-product-spec",
+        "odido-portfolio:de-price-plan"
+      ],
+      "confidence": "high"
+    },
+    {
+      "dataAsset": "odido-product:data/service-orders",
+      "dataEntities": [
+        "odido-portfolio:de-customer-order",
+        "odido-portfolio:de-wholesale-order"
+      ],
+      "confidence": "high"
+    },
+    {
+      "dataAsset": "odido-product:data/customer-accounts",
+      "dataEntities": [
+        "odido-portfolio:de-customer",
+        "odido-portfolio:de-account",
+        "odido-portfolio:de-household"
+      ],
+      "confidence": "high"
+    },
+    {
+      "dataAsset": "odido-product:data/subscription-entitlements",
+      "dataEntities": [
+        "odido-portfolio:de-subscription"
+      ],
+      "confidence": "high"
+    },
+    {
+      "dataAsset": "odido-product:data/invoices-payments",
+      "dataEntities": [
+        "odido-portfolio:de-invoice",
+        "odido-portfolio:de-payment"
+      ],
+      "confidence": "high"
+    },
+    {
+      "dataAsset": "odido-product:data/usage-allowances",
+      "dataEntities": [
+        "odido-portfolio:de-usage-record",
+        "odido-portfolio:de-balance"
+      ],
+      "confidence": "high"
+    },
+    {
+      "dataAsset": "odido-product:data/support-cases",
+      "dataEntities": [
+        "odido-portfolio:de-case",
+        "odido-portfolio:de-interaction"
+      ],
+      "confidence": "high"
+    },
+    {
+      "dataAsset": "odido-product:data/customer-messages",
+      "dataEntities": [
+        "odido-portfolio:de-notification"
+      ],
+      "confidence": "high"
+    },
+    {
+      "dataAsset": "odido-product:data/consent-access-records",
+      "dataEntities": [
+        "odido-portfolio:de-consent",
+        "odido-portfolio:de-digital-identity"
+      ],
+      "confidence": "high"
+    },
+    {
+      "dataAsset": "odido-product:data/service-outcomes",
+      "dataEntities": [
+        "odido-portfolio:de-network-kpi"
+      ],
+      "confidence": "low"
+    },
+    {
+      "dataAsset": "odido-product:data/sim-registry",
+      "dataEntities": [
+        "odido-portfolio:de-sim",
+        "odido-portfolio:de-msisdn"
+      ],
+      "confidence": "high"
+    },
+    {
+      "dataAsset": "odido-product:data/number-port-requests",
+      "dataEntities": [
+        "odido-portfolio:de-port-request"
+      ],
+      "confidence": "high"
+    },
+    {
+      "dataAsset": "odido-product:data/fixed-access-inventory",
+      "dataEntities": [
+        "odido-portfolio:de-network-resource",
+        "odido-portfolio:de-service-instance"
+      ],
+      "confidence": "high"
+    },
+    {
+      "dataAsset": "odido-product:data/customer-device-inventory",
+      "dataEntities": [
+        "odido-portfolio:de-cpe",
+        "odido-portfolio:de-device"
+      ],
+      "confidence": "high"
+    },
+    {
+      "dataAsset": "odido-product:data/tv-entitlements",
+      "dataEntities": [
+        "odido-portfolio:de-subscription"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "dataAsset": "odido-product:data/business-organizations",
+      "dataEntities": [
+        "odido-portfolio:de-business-org",
+        "odido-portfolio:de-contact"
+      ],
+      "confidence": "high"
+    },
+    {
+      "dataAsset": "odido-product:data/enterprise-network-services",
+      "dataEntities": [
+        "odido-portfolio:de-service-instance"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "dataAsset": "odido-product:data/business-voice-config",
+      "dataEntities": [
+        "odido-portfolio:de-service-instance"
+      ],
+      "confidence": "low"
+    },
+    {
+      "dataAsset": "odido-product:data/iot-fleet",
+      "dataEntities": [
+        "odido-portfolio:de-iot-device",
+        "odido-portfolio:de-sim"
+      ],
+      "confidence": "high"
+    },
+    {
+      "dataAsset": "odido-product:data/iot-connectivity-policies",
+      "dataEntities": [
+        "odido-portfolio:de-subscription"
+      ],
+      "confidence": "low"
+    },
+    {
+      "dataAsset": "odido-product:data/service-incidents",
+      "dataEntities": [
+        "odido-portfolio:de-alarm",
+        "odido-portfolio:de-case"
+      ],
+      "confidence": "high"
+    },
+    {
+      "dataAsset": "odido-product:data/partner-work-orders",
+      "dataEntities": [
+        "odido-portfolio:de-work-order",
+        "odido-portfolio:de-appointment"
+      ],
+      "confidence": "high"
+    }
+  ],
+  "customerLinks": [
+    {
+      "customer": "odido-product:customer/mobi",
+      "stakeholders": [
+        "odido-portfolio:sh-consumers"
+      ]
+    },
+    {
+      "customer": "odido-product:customer/home",
+      "stakeholders": [
+        "odido-portfolio:sh-consumers"
+      ]
+    },
+    {
+      "customer": "odido-product:customer/sole",
+      "stakeholders": [
+        "odido-portfolio:sh-business-customers"
+      ]
+    },
+    {
+      "customer": "odido-product:customer/entp",
+      "stakeholders": [
+        "odido-portfolio:sh-business-customers"
+      ]
+    },
+    {
+      "customer": "odido-product:customer/iotm",
+      "stakeholders": [
+        "odido-portfolio:sh-business-customers"
+      ]
+    },
+    {
+      "customer": "odido-product:customer/serv",
+      "stakeholders": [
+        "odido-portfolio:sh-frontline"
+      ]
+    }
+  ],
+  "rules": {
+    "activeCommits90d": 25,
+    "lowLicenceUtilisation": 0.7,
+    "highP1Incidents90d": 3,
+    "costRisingPercent": 10
+  }
+}
