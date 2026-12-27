@@ -253,62 +253,46 @@
   "productLinks": [
     {
       "product": "bux-product:product/basic",
-      "owner": "bux-portfolio:org-investing-team",
       "applications": [
         "bux-portfolio:app-bux-app"
       ]
     },
     {
       "product": "bux-product:product/plus",
-      "owner": "bux-portfolio:org-investing-team",
       "applications": [
         "bux-portfolio:app-bux-app"
       ]
     },
     {
       "product": "bux-product:product/prime",
-      "owner": "bux-portfolio:org-investing-team",
       "applications": [
         "bux-portfolio:app-bux-app"
       ]
     },
     {
       "product": "bux-product:product/iplan",
-      "owner": "bux-portfolio:org-investing-team",
       "applications": [
         "bux-portfolio:app-bux-app"
       ]
     },
     {
       "product": "bux-product:product/pplan",
-      "owner": "bux-portfolio:org-investing-team",
       "applications": [
         "bux-portfolio:app-bux-app"
       ]
     },
     {
       "product": "bux-product:product/intr",
-      "owner": "bux-portfolio:org-money-team",
       "applications": [
         "bux-portfolio:app-bux-app"
       ]
     },
     {
       "product": "bux-product:product/save",
-      "owner": "bux-portfolio:org-money-team",
       "note": "Planned with ABN AMRO; the ledger is a group platform."
     },
     {
-      "product": "bux-product:product/loan",
-      "owner": "bux-portfolio:org-asset-team"
-    },
-    {
-      "product": "bux-product:product/move",
-      "owner": "bux-portfolio:org-investment-ops"
-    },
-    {
       "product": "bux-product:product/oper",
-      "owner": "bux-portfolio:org-operations",
       "note": "An internal enabling product: the operations workbench run as a product."
     }
   ],
@@ -532,6 +516,65 @@
       "stakeholders": [
         "bux-portfolio:sh-client-ops"
       ]
+    }
+  ],
+  "teamLinks": [
+    {
+      "team": "bux-product:team/investing",
+      "units": [
+        "bux-portfolio:org-investing-team"
+      ],
+      "confidence": "high"
+    },
+    {
+      "team": "bux-product:team/trading",
+      "units": [
+        "bux-portfolio:org-trading-team"
+      ],
+      "confidence": "high"
+    },
+    {
+      "team": "bux-product:team/money",
+      "units": [
+        "bux-portfolio:org-money-team"
+      ],
+      "confidence": "high"
+    },
+    {
+      "team": "bux-product:team/asset-servicing",
+      "units": [
+        "bux-portfolio:org-asset-team"
+      ],
+      "confidence": "high"
+    },
+    {
+      "team": "bux-product:team/investment-operations",
+      "units": [
+        "bux-portfolio:org-investment-ops"
+      ],
+      "confidence": "high"
+    },
+    {
+      "team": "bux-product:team/client-operations",
+      "units": [
+        "bux-portfolio:org-operations"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "team": "bux-product:team/platform",
+      "units": [
+        "bux-portfolio:org-platform"
+      ],
+      "confidence": "high"
+    },
+    {
+      "team": "bux-product:team/risk-compliance",
+      "units": [
+        "bux-portfolio:org-risk-compliance",
+        "bux-portfolio:org-fincrime"
+      ],
+      "confidence": "high"
     }
   ],
   "outcomeLinks": [
