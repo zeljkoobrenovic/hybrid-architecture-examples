@@ -1143,436 +1143,231 @@
   "productLinks": [
     {
       "product": "enterprise:product/he-creative-cloud",
-      "owner": "portfolio:org-creative",
-      "applications": [
-        "portfolio:app-cc-apps",
-        "portfolio:app-cc-libraries"
-      ]
+      "owner": "portfolio:org-creative"
     },
     {
       "product": "enterprise:product/he-genstudio",
-      "owner": "portfolio:org-creative",
-      "applications": [
-        "portfolio:app-genstudio",
-        "portfolio:app-workfront"
-      ]
+      "owner": "portfolio:org-creative"
     },
     {
       "product": "enterprise:product/he-acrobat-studio",
-      "owner": "portfolio:org-document",
-      "applications": [
-        "portfolio:app-acrobat",
-        "portfolio:app-doc-ai",
-        "portfolio:app-doc-knowledge"
-      ]
+      "owner": "portfolio:org-document"
     },
     {
       "product": "enterprise:product/he-experience-platform",
-      "owner": "portfolio:org-experience",
-      "applications": [
-        "portfolio:app-aep"
-      ]
+      "owner": "portfolio:org-experience"
     },
     {
       "product": "enterprise:product/he-coworker",
-      "owner": "portfolio:org-agentic",
-      "applications": [
-        "portfolio:app-coworker",
-        "portfolio:app-agent-orchestrator"
-      ]
+      "owner": "portfolio:org-agentic"
     },
     {
       "product": "enterprise:product/he-firefly",
-      "owner": "portfolio:org-ai",
-      "applications": [
-        "portfolio:app-firefly",
-        "portfolio:app-firefly-custom"
-      ]
+      "owner": "portfolio:org-ai"
     },
     {
       "product": "enterprise:product/he-frameio",
-      "owner": "portfolio:org-creative",
-      "applications": [
-        "portfolio:app-frameio"
-      ]
+      "owner": "portfolio:org-creative"
     },
     {
       "product": "enterprise:product/he-express",
-      "owner": "portfolio:org-creative",
-      "applications": [
-        "portfolio:app-express"
-      ]
+      "owner": "portfolio:org-creative"
     },
     {
       "product": "enterprise:product/he-acrobat-sign",
-      "owner": "portfolio:org-document",
-      "applications": [
-        "portfolio:app-sign"
-      ]
+      "owner": "portfolio:org-document"
     },
     {
       "product": "enterprise:product/he-analytics",
-      "owner": "portfolio:org-experience",
-      "applications": [
-        "portfolio:app-analytics",
-        "portfolio:app-cja",
-        "portfolio:app-campaign-analytics"
-      ]
+      "owner": "portfolio:org-experience"
     },
     {
       "product": "enterprise:product/he-experience-manager",
-      "owner": "portfolio:org-experience",
-      "applications": [
-        "portfolio:app-aem-sites",
-        "portfolio:app-aem-assets"
-      ]
+      "owner": "portfolio:org-experience"
     },
     {
       "product": "enterprise:product/he-journeys-campaign",
-      "owner": "portfolio:org-experience",
-      "applications": [
-        "portfolio:app-journey-optimizer",
-        "portfolio:app-campaign",
-        "portfolio:app-target"
-      ]
+      "owner": "portfolio:org-experience"
     },
     {
       "product": "enterprise:product/he-advertising",
-      "owner": "portfolio:org-experience",
-      "applications": [
-        "portfolio:app-advertising"
-      ]
+      "owner": "portfolio:org-experience"
     },
     {
       "product": "enterprise:product/he-commerce",
-      "owner": "portfolio:org-experience",
-      "applications": [
-        "portfolio:app-commerce",
-        "portfolio:app-commerce-optimizer"
-      ]
+      "owner": "portfolio:org-experience"
     },
     {
       "product": "enterprise:product/he-brand-intelligence",
-      "owner": "portfolio:org-agentic",
-      "applications": [
-        "portfolio:app-brand-intelligence"
-      ]
+      "owner": "portfolio:org-agentic"
     },
     {
       "product": "enterprise:product/he-brand-visibility",
-      "owner": "portfolio:org-agentic",
-      "applications": [
-        "portfolio:app-brand-visibility"
-      ]
+      "owner": "portfolio:org-agentic"
     },
     {
       "product": "creative:product/creative-cloud-enterprise",
-      "owner": "portfolio:org-creative",
-      "applications": [
-        "portfolio:app-cc-apps",
-        "portfolio:app-cc-libraries",
-        "portfolio:app-cloud-storage"
-      ]
+      "owner": "portfolio:org-creative"
     },
     {
       "product": "creative:product/adobe-stock-enterprise",
-      "owner": "portfolio:org-creative",
-      "applications": [
-        "portfolio:app-stock"
-      ]
+      "owner": "portfolio:org-creative"
     },
     {
       "product": "creative:product/adobe-firefly-enterprise",
-      "owner": "portfolio:org-ai",
-      "applications": [
-        "portfolio:app-firefly",
-        "portfolio:app-firefly-custom",
-        "portfolio:app-firefly-credits"
-      ]
+      "owner": "portfolio:org-ai"
     },
     {
       "product": "creative:product/firefly-services-and-production",
-      "owner": "portfolio:org-ai",
-      "applications": [
-        "portfolio:app-firefly-services",
-        "portfolio:app-firefly-credits"
-      ]
+      "owner": "portfolio:org-ai"
     },
     {
       "product": "creative:product/frameio-enterprise",
-      "owner": "portfolio:org-creative",
-      "applications": [
-        "portfolio:app-frameio",
-        "portfolio:app-cloud-storage"
-      ]
+      "owner": "portfolio:org-creative"
     },
     {
       "product": "creative:product/express-enterprise",
-      "owner": "portfolio:org-creative",
-      "applications": [
-        "portfolio:app-express",
-        "portfolio:app-cc-libraries"
-      ]
+      "owner": "portfolio:org-creative"
     },
     {
       "product": "creative:product/adobe-genstudio",
-      "owner": "portfolio:org-creative",
-      "applications": [
-        "portfolio:app-genstudio",
-        "portfolio:app-workfront"
-      ]
+      "owner": "portfolio:org-creative"
     },
     {
       "product": "creative:product/genstudio-performance-marketing",
-      "owner": "portfolio:org-creative",
-      "applications": [
-        "portfolio:app-genstudio"
-      ]
+      "owner": "portfolio:org-creative"
     },
     {
       "product": "creative:product/workfront",
-      "owner": "portfolio:org-creative",
-      "applications": [
-        "portfolio:app-workfront"
-      ]
+      "owner": "portfolio:org-creative"
     },
     {
       "product": "document:product/acrobat-studio",
-      "owner": "portfolio:org-document",
-      "applications": [
-        "portfolio:app-acrobat",
-        "portfolio:app-doc-ai",
-        "portfolio:app-doc-knowledge",
-        "portfolio:app-express"
-      ]
+      "owner": "portfolio:org-document"
     },
     {
       "product": "document:product/acrobat-pro",
-      "owner": "portfolio:org-document",
-      "applications": [
-        "portfolio:app-acrobat",
-        "portfolio:app-sign"
-      ]
+      "owner": "portfolio:org-document"
     },
     {
       "product": "document:product/acrobat-ai-assistant",
-      "owner": "portfolio:org-document",
-      "applications": [
-        "portfolio:app-doc-ai"
-      ]
+      "owner": "portfolio:org-document"
     },
     {
       "product": "document:product/pdf-spaces",
-      "owner": "portfolio:org-document",
-      "applications": [
-        "portfolio:app-doc-knowledge",
-        "portfolio:app-doc-ai"
-      ]
+      "owner": "portfolio:org-document"
     },
     {
       "product": "document:product/express-premium-in-acrobat",
-      "owner": "portfolio:org-document",
-      "applications": [
-        "portfolio:app-express",
-        "portfolio:app-doc-ai"
-      ]
+      "owner": "portfolio:org-document"
     },
     {
       "product": "document:product/knowledge-base-in-acrobat",
-      "owner": "portfolio:org-document",
-      "applications": [
-        "portfolio:app-doc-knowledge"
-      ]
+      "owner": "portfolio:org-document"
     },
     {
       "product": "document:product/analyzer-in-acrobat",
-      "owner": "portfolio:org-document",
-      "applications": [
-        "portfolio:app-doc-knowledge"
-      ]
+      "owner": "portfolio:org-document"
     },
     {
       "product": "document:product/acrobat-sign",
-      "owner": "portfolio:org-document",
-      "applications": [
-        "portfolio:app-sign",
-        "portfolio:app-sign-credentials",
-        "portfolio:app-document-usage"
-      ]
+      "owner": "portfolio:org-document"
     },
     {
       "product": "document:product/acrobat-services-apis",
-      "owner": "portfolio:org-document",
-      "applications": [
-        "portfolio:app-acrobat-services",
-        "portfolio:app-document-usage"
-      ]
+      "owner": "portfolio:org-document"
     },
     {
       "product": "experience:product/experience-platform-and-sensei",
-      "owner": "portfolio:org-experience",
-      "applications": [
-        "portfolio:app-aep"
-      ]
+      "owner": "portfolio:org-experience"
     },
     {
       "product": "experience:product/real-time-cdp",
-      "owner": "portfolio:org-experience",
-      "applications": [
-        "portfolio:app-rtcdp",
-        "portfolio:app-aep"
-      ]
+      "owner": "portfolio:org-experience"
     },
     {
       "product": "experience:product/adobe-analytics",
-      "owner": "portfolio:org-experience",
-      "applications": [
-        "portfolio:app-analytics"
-      ]
+      "owner": "portfolio:org-experience"
     },
     {
       "product": "experience:product/customer-journey-analytics",
-      "owner": "portfolio:org-experience",
-      "applications": [
-        "portfolio:app-cja",
-        "portfolio:app-aep"
-      ]
+      "owner": "portfolio:org-experience"
     },
     {
       "product": "experience:product/content-analytics",
-      "owner": "portfolio:org-experience",
-      "applications": [
-        "portfolio:app-cja"
-      ]
+      "owner": "portfolio:org-experience"
     },
     {
       "product": "experience:product/marketing-campaign-analytics",
-      "owner": "portfolio:org-experience",
-      "applications": [
-        "portfolio:app-campaign-analytics"
-      ]
+      "owner": "portfolio:org-experience"
     },
     {
       "product": "experience:product/experience-manager-sites",
-      "owner": "portfolio:org-experience",
-      "applications": [
-        "portfolio:app-aem-sites"
-      ]
+      "owner": "portfolio:org-experience"
     },
     {
       "product": "experience:product/experience-manager-assets",
-      "owner": "portfolio:org-experience",
-      "applications": [
-        "portfolio:app-aem-assets"
-      ]
+      "owner": "portfolio:org-experience"
     },
     {
       "product": "experience:product/journey-optimizer",
-      "owner": "portfolio:org-experience",
-      "applications": [
-        "portfolio:app-journey-optimizer",
-        "portfolio:app-aep"
-      ]
+      "owner": "portfolio:org-experience"
     },
     {
       "product": "experience:product/adobe-campaign",
-      "owner": "portfolio:org-experience",
-      "applications": [
-        "portfolio:app-campaign"
-      ]
+      "owner": "portfolio:org-experience"
     },
     {
       "product": "experience:product/adobe-target",
-      "owner": "portfolio:org-experience",
-      "applications": [
-        "portfolio:app-target"
-      ]
+      "owner": "portfolio:org-experience"
     },
     {
       "product": "experience:product/adobe-advertising",
-      "owner": "portfolio:org-experience",
-      "applications": [
-        "portfolio:app-advertising"
-      ]
+      "owner": "portfolio:org-experience"
     },
     {
       "product": "experience:product/adobe-commerce",
-      "owner": "portfolio:org-experience",
-      "applications": [
-        "portfolio:app-commerce"
-      ]
+      "owner": "portfolio:org-experience"
     },
     {
       "product": "experience:product/commerce-optimizer",
-      "owner": "portfolio:org-experience",
-      "applications": [
-        "portfolio:app-commerce-optimizer"
-      ]
+      "owner": "portfolio:org-experience"
     },
     {
       "product": "agentic:product/ag-cx-enterprise-coworker",
-      "owner": "portfolio:org-agentic",
-      "applications": [
-        "portfolio:app-coworker",
-        "portfolio:app-agent-credits"
-      ]
+      "owner": "portfolio:org-agentic"
     },
     {
       "product": "agentic:product/ag-coworker-projects",
-      "owner": "portfolio:org-agentic",
-      "applications": [
-        "portfolio:app-coworker"
-      ]
+      "owner": "portfolio:org-agentic"
     },
     {
       "product": "agentic:product/ag-coworker-for-teams",
-      "owner": "portfolio:org-agentic",
-      "applications": [
-        "portfolio:app-coworker"
-      ]
+      "owner": "portfolio:org-agentic"
     },
     {
       "product": "agentic:product/ag-agent-orchestrator",
-      "owner": "portfolio:org-agentic",
-      "applications": [
-        "portfolio:app-agent-orchestrator"
-      ]
+      "owner": "portfolio:org-agentic"
     },
     {
       "product": "agentic:product/ag-brand-intelligence",
-      "owner": "portfolio:org-agentic",
-      "applications": [
-        "portfolio:app-brand-intelligence"
-      ]
+      "owner": "portfolio:org-agentic"
     },
     {
       "product": "agentic:product/ag-brand-visibility",
-      "owner": "portfolio:org-agentic",
-      "applications": [
-        "portfolio:app-brand-visibility",
-        "portfolio:app-semrush"
-      ]
+      "owner": "portfolio:org-agentic"
     },
     {
       "product": "agentic:product/ag-llm-optimizer",
-      "owner": "portfolio:org-agentic",
-      "applications": [
-        "portfolio:app-brand-visibility"
-      ]
+      "owner": "portfolio:org-agentic"
     },
     {
       "product": "agentic:product/ag-brand-concierge",
-      "owner": "portfolio:org-agentic",
-      "applications": [
-        "portfolio:app-brand-concierge"
-      ]
+      "owner": "portfolio:org-agentic"
     },
     {
       "product": "agentic:product/ag-semrush",
-      "owner": "portfolio:org-agentic",
-      "applications": [
-        "portfolio:app-semrush"
-      ]
+      "owner": "portfolio:org-agentic"
     }
   ],
   "dataLinks": [

@@ -253,33 +253,20 @@
       "owner": "odido-portfolio:org-consumer-mobile",
       "applications": [
         "odido-portfolio:app-odido-web",
-        "odido-portfolio:app-odido-app",
-        "odido-portfolio:app-dbss"
+        "odido-portfolio:app-odido-app"
       ]
     },
     {
       "product": "odido-product:product/fibre",
-      "owner": "odido-portfolio:org-consumer-home",
-      "applications": [
-        "odido-portfolio:app-dbss",
-        "odido-portfolio:app-fixed-bss",
-        "odido-portfolio:app-serviceability"
-      ]
+      "owner": "odido-portfolio:org-consumer-home"
     },
     {
       "product": "odido-product:product/klik",
-      "owner": "odido-portfolio:org-consumer-home",
-      "applications": [
-        "odido-portfolio:app-dbss",
-        "odido-portfolio:app-acs"
-      ]
+      "owner": "odido-portfolio:org-consumer-home"
     },
     {
       "product": "odido-product:product/tv",
-      "owner": "odido-portfolio:org-consumer-home",
-      "applications": [
-        "odido-portfolio:app-tv-platform"
-      ]
+      "owner": "odido-portfolio:org-consumer-home"
     },
     {
       "product": "odido-product:product/self",
@@ -291,50 +278,30 @@
     },
     {
       "product": "odido-product:product/bizmobile",
-      "owner": "odido-portfolio:org-business-sme",
-      "applications": [
-        "odido-portfolio:app-business-portal",
-        "odido-portfolio:app-dbss",
-        "odido-portfolio:app-tmo-bss"
-      ]
+      "owner": "odido-portfolio:org-business-sme"
     },
     {
       "product": "odido-product:product/biznet",
-      "owner": "odido-portfolio:org-business-sme",
-      "applications": [
-        "odido-portfolio:app-dbss",
-        "odido-portfolio:app-acs"
-      ]
+      "owner": "odido-portfolio:org-business-sme"
     },
     {
       "product": "odido-product:product/wan",
       "owner": "odido-portfolio:org-business-enterprise",
       "applications": [
-        "odido-portfolio:app-sdwan",
         "odido-portfolio:app-sla-reporting"
       ]
     },
     {
       "product": "odido-product:product/calling",
-      "owner": "odido-portfolio:org-business-enterprise",
-      "applications": [
-        "odido-portfolio:app-uc"
-      ]
+      "owner": "odido-portfolio:org-business-enterprise"
     },
     {
       "product": "odido-product:product/iot",
-      "owner": "odido-portfolio:org-iot",
-      "applications": [
-        "odido-portfolio:app-iot-platform"
-      ]
+      "owner": "odido-portfolio:org-iot"
     },
     {
       "product": "odido-product:product/operations",
       "owner": "odido-portfolio:org-customer-ops",
-      "applications": [
-        "odido-portfolio:app-servicenow-csm",
-        "odido-portfolio:app-assurance"
-      ],
       "note": "An internal enabling product: platform run as a product."
     }
   ],

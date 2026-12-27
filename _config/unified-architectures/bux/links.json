@@ -255,85 +255,60 @@
       "product": "bux-product:product/basic",
       "owner": "bux-portfolio:org-investing-team",
       "applications": [
-        "bux-portfolio:app-bux-app",
-        "bux-portfolio:app-oms",
-        "bux-portfolio:app-portfolio-service"
+        "bux-portfolio:app-bux-app"
       ]
     },
     {
       "product": "bux-product:product/plus",
       "owner": "bux-portfolio:org-investing-team",
       "applications": [
-        "bux-portfolio:app-bux-app",
-        "bux-portfolio:app-billing",
-        "bux-portfolio:app-interest-engine"
+        "bux-portfolio:app-bux-app"
       ]
     },
     {
       "product": "bux-product:product/prime",
       "owner": "bux-portfolio:org-investing-team",
       "applications": [
-        "bux-portfolio:app-bux-app",
-        "bux-portfolio:app-billing",
-        "bux-portfolio:app-model-portfolio"
+        "bux-portfolio:app-bux-app"
       ]
     },
     {
       "product": "bux-product:product/iplan",
       "owner": "bux-portfolio:org-investing-team",
       "applications": [
-        "bux-portfolio:app-bux-app",
-        "bux-portfolio:app-plan-engine"
+        "bux-portfolio:app-bux-app"
       ]
     },
     {
       "product": "bux-product:product/pplan",
       "owner": "bux-portfolio:org-investing-team",
       "applications": [
-        "bux-portfolio:app-bux-app",
-        "bux-portfolio:app-plan-engine",
-        "bux-portfolio:app-model-portfolio"
+        "bux-portfolio:app-bux-app"
       ]
     },
     {
       "product": "bux-product:product/intr",
       "owner": "bux-portfolio:org-money-team",
       "applications": [
-        "bux-portfolio:app-bux-app",
-        "bux-portfolio:app-interest-engine",
-        "bux-portfolio:app-client-money-ledger"
+        "bux-portfolio:app-bux-app"
       ]
     },
     {
       "product": "bux-product:product/save",
       "owner": "bux-portfolio:org-money-team",
-      "applications": [
-        "bux-portfolio:app-savings-gateway",
-        "bux-portfolio:app-abn-savings-ledger"
-      ],
       "note": "Planned with ABN AMRO; the ledger is a group platform."
     },
     {
       "product": "bux-product:product/loan",
-      "owner": "bux-portfolio:org-asset-team",
-      "applications": [
-        "bux-portfolio:app-sec-lending"
-      ]
+      "owner": "bux-portfolio:org-asset-team"
     },
     {
       "product": "bux-product:product/move",
-      "owner": "bux-portfolio:org-investment-ops",
-      "applications": [
-        "bux-portfolio:app-transfer-desk"
-      ]
+      "owner": "bux-portfolio:org-investment-ops"
     },
     {
       "product": "bux-product:product/oper",
       "owner": "bux-portfolio:org-operations",
-      "applications": [
-        "bux-portfolio:app-ops-workbench",
-        "bux-portfolio:app-support-desk"
-      ],
       "note": "An internal enabling product: the operations workbench run as a product."
     }
   ],
