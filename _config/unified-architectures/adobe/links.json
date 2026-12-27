@@ -3,9 +3,6 @@
   "brickLinks": [
     {
       "brick": "creative:brick/crap",
-      "capabilities": [
-        "portfolio:cap-pro-creation"
-      ],
       "applications": [
         "portfolio:app-cc-apps"
       ],
@@ -45,9 +42,6 @@
     },
     {
       "brick": "creative:brick/crff",
-      "capabilities": [
-        "portfolio:cap-generative"
-      ],
       "applications": [
         "portfolio:app-firefly"
       ],
@@ -55,9 +49,6 @@
     },
     {
       "brick": "creative:brick/crcm",
-      "capabilities": [
-        "portfolio:cap-generative"
-      ],
       "applications": [
         "portfolio:app-firefly-custom"
       ],
@@ -65,9 +56,6 @@
     },
     {
       "brick": "creative:brick/crcr",
-      "capabilities": [
-        "portfolio:cap-metering"
-      ],
       "applications": [
         "portfolio:app-firefly-credits"
       ],
@@ -87,10 +75,6 @@
     },
     {
       "brick": "creative:brick/crbk",
-      "capabilities": [
-        "portfolio:cap-activation",
-        "portfolio:cap-generative"
-      ],
       "applications": [
         "portfolio:app-firefly-services"
       ],
@@ -98,9 +82,6 @@
     },
     {
       "brick": "creative:brick/crcc",
-      "capabilities": [
-        "portfolio:cap-provenance"
-      ],
       "applications": [
         "portfolio:app-content-credentials"
       ],
@@ -108,9 +89,6 @@
     },
     {
       "brick": "creative:brick/crcg",
-      "capabilities": [
-        "portfolio:cap-review-approval"
-      ],
       "applications": [
         "portfolio:app-frameio"
       ],
@@ -118,9 +96,6 @@
     },
     {
       "brick": "creative:brick/crms",
-      "capabilities": [
-        "portfolio:cap-review-approval"
-      ],
       "applications": [
         "portfolio:app-frameio"
       ],
@@ -128,9 +103,6 @@
     },
     {
       "brick": "creative:brick/crrv",
-      "capabilities": [
-        "portfolio:cap-review-approval"
-      ],
       "applications": [
         "portfolio:app-frameio",
         "portfolio:app-proof-legacy"
@@ -140,9 +112,6 @@
     },
     {
       "brick": "creative:brick/crsh",
-      "capabilities": [
-        "portfolio:cap-review-approval"
-      ],
       "applications": [
         "portfolio:app-frameio"
       ],
@@ -162,9 +131,6 @@
     },
     {
       "brick": "creative:brick/crxe",
-      "capabilities": [
-        "portfolio:cap-self-service-design"
-      ],
       "applications": [
         "portfolio:app-express"
       ],
@@ -244,10 +210,6 @@
     },
     {
       "brick": "creative:brick/crad",
-      "capabilities": [
-        "portfolio:cap-identity",
-        "portfolio:cap-entitlement"
-      ],
       "applications": [
         "portfolio:app-ims",
         "portfolio:app-admin-console"
@@ -256,9 +218,6 @@
     },
     {
       "brick": "creative:brick/crst",
-      "capabilities": [
-        "portfolio:cap-storage"
-      ],
       "applications": [
         "portfolio:app-cloud-storage"
       ],
@@ -266,10 +225,6 @@
     },
     {
       "brick": "creative:brick/crpo",
-      "capabilities": [
-        "portfolio:cap-entitlement",
-        "portfolio:cap-audit"
-      ],
       "applications": [
         "portfolio:app-admin-console",
         "portfolio:app-product-logs"
@@ -279,9 +234,6 @@
     },
     {
       "brick": "document:brick/dced",
-      "capabilities": [
-        "portfolio:cap-pdf"
-      ],
       "applications": [
         "portfolio:app-acrobat"
       ],
@@ -289,9 +241,6 @@
     },
     {
       "brick": "document:brick/dccv",
-      "capabilities": [
-        "portfolio:cap-pdf"
-      ],
       "applications": [
         "portfolio:app-acrobat"
       ],
@@ -299,9 +248,6 @@
     },
     {
       "brick": "document:brick/dcrv",
-      "capabilities": [
-        "portfolio:cap-pdf"
-      ],
       "applications": [
         "portfolio:app-acrobat"
       ],
@@ -309,9 +255,6 @@
     },
     {
       "brick": "document:brick/dcrd",
-      "capabilities": [
-        "portfolio:cap-pdf"
-      ],
       "applications": [
         "portfolio:app-acrobat"
       ],
@@ -319,9 +262,6 @@
     },
     {
       "brick": "document:brick/dcac",
-      "capabilities": [
-        "portfolio:cap-pdf"
-      ],
       "applications": [
         "portfolio:app-acrobat"
       ],
@@ -329,9 +269,6 @@
     },
     {
       "brick": "document:brick/dcai",
-      "capabilities": [
-        "portfolio:cap-doc-intelligence"
-      ],
       "applications": [
         "portfolio:app-doc-ai"
       ],
@@ -339,9 +276,6 @@
     },
     {
       "brick": "document:brick/dcsp",
-      "capabilities": [
-        "portfolio:cap-doc-intelligence"
-      ],
       "applications": [
         "portfolio:app-doc-knowledge"
       ],
@@ -349,9 +283,6 @@
     },
     {
       "brick": "document:brick/dckb",
-      "capabilities": [
-        "portfolio:cap-doc-intelligence"
-      ],
       "applications": [
         "portfolio:app-doc-knowledge"
       ],
@@ -359,9 +290,6 @@
     },
     {
       "brick": "document:brick/dcan",
-      "capabilities": [
-        "portfolio:cap-doc-intelligence"
-      ],
       "applications": [
         "portfolio:app-doc-knowledge"
       ],
@@ -380,10 +308,6 @@
     },
     {
       "brick": "document:brick/dcex",
-      "capabilities": [
-        "portfolio:cap-self-service-design",
-        "portfolio:cap-doc-intelligence"
-      ],
       "applications": [
         "portfolio:app-doc-ai",
         "portfolio:app-express"
@@ -528,10 +452,6 @@
     },
     {
       "brick": "document:brick/dcad",
-      "capabilities": [
-        "portfolio:cap-entitlement",
-        "portfolio:cap-metering"
-      ],
       "applications": [
         "portfolio:app-admin-console",
         "portfolio:app-document-usage"
@@ -553,10 +473,6 @@
     },
     {
       "brick": "document:brick/dccp",
-      "capabilities": [
-        "portfolio:cap-entitlement",
-        "portfolio:cap-trust"
-      ],
       "applications": [
         "portfolio:app-admin-console",
         "portfolio:app-trust-register"
@@ -615,9 +531,6 @@
     },
     {
       "brick": "experience:brick/exau",
-      "capabilities": [
-        "portfolio:cap-audience"
-      ],
       "applications": [
         "portfolio:app-rtcdp"
       ],
@@ -625,9 +538,6 @@
     },
     {
       "brick": "experience:brick/exds",
-      "capabilities": [
-        "portfolio:cap-audience"
-      ],
       "applications": [
         "portfolio:app-rtcdp"
       ],
@@ -667,9 +577,6 @@
     },
     {
       "brick": "experience:brick/exaa",
-      "capabilities": [
-        "portfolio:cap-analytics"
-      ],
       "applications": [
         "portfolio:app-analytics"
       ],
@@ -677,9 +584,6 @@
     },
     {
       "brick": "experience:brick/excj",
-      "capabilities": [
-        "portfolio:cap-analytics"
-      ],
       "applications": [
         "portfolio:app-cja"
       ],
@@ -687,9 +591,6 @@
     },
     {
       "brick": "experience:brick/exws",
-      "capabilities": [
-        "portfolio:cap-analytics"
-      ],
       "applications": [
         "portfolio:app-analytics",
         "portfolio:app-cja"
@@ -698,9 +599,6 @@
     },
     {
       "brick": "experience:brick/exca",
-      "capabilities": [
-        "portfolio:cap-analytics"
-      ],
       "applications": [
         "portfolio:app-cja"
       ],
@@ -708,9 +606,6 @@
     },
     {
       "brick": "experience:brick/exmm",
-      "capabilities": [
-        "portfolio:cap-measurement"
-      ],
       "applications": [
         "portfolio:app-campaign-analytics"
       ],
@@ -718,9 +613,6 @@
     },
     {
       "brick": "experience:brick/exst",
-      "capabilities": [
-        "portfolio:cap-web-content"
-      ],
       "applications": [
         "portfolio:app-aem-sites"
       ],
@@ -728,9 +620,6 @@
     },
     {
       "brick": "experience:brick/exed",
-      "capabilities": [
-        "portfolio:cap-web-content"
-      ],
       "applications": [
         "portfolio:app-aem-sites"
       ],
@@ -738,9 +627,6 @@
     },
     {
       "brick": "experience:brick/exas",
-      "capabilities": [
-        "portfolio:cap-asset-mgmt"
-      ],
       "applications": [
         "portfolio:app-aem-assets"
       ],
@@ -748,9 +634,6 @@
     },
     {
       "brick": "experience:brick/exjo",
-      "capabilities": [
-        "portfolio:cap-journeys"
-      ],
       "applications": [
         "portfolio:app-journey-optimizer"
       ],
@@ -758,9 +641,6 @@
     },
     {
       "brick": "experience:brick/exco",
-      "capabilities": [
-        "portfolio:cap-journeys"
-      ],
       "applications": [
         "portfolio:app-campaign",
         "portfolio:app-journey-optimizer"
@@ -769,9 +649,6 @@
     },
     {
       "brick": "experience:brick/exch",
-      "capabilities": [
-        "portfolio:cap-journeys"
-      ],
       "applications": [
         "portfolio:app-journey-optimizer",
         "portfolio:app-campaign"
@@ -780,9 +657,6 @@
     },
     {
       "brick": "experience:brick/exod",
-      "capabilities": [
-        "portfolio:cap-journeys"
-      ],
       "applications": [
         "portfolio:app-journey-optimizer"
       ],
@@ -801,9 +675,6 @@
     },
     {
       "brick": "experience:brick/exss",
-      "capabilities": [
-        "portfolio:cap-media"
-      ],
       "applications": [
         "portfolio:app-advertising"
       ],
@@ -811,9 +682,6 @@
     },
     {
       "brick": "experience:brick/exdp",
-      "capabilities": [
-        "portfolio:cap-media"
-      ],
       "applications": [
         "portfolio:app-advertising"
       ],
@@ -821,9 +689,6 @@
     },
     {
       "brick": "experience:brick/excf",
-      "capabilities": [
-        "portfolio:cap-commerce"
-      ],
       "applications": [
         "portfolio:app-commerce"
       ],
@@ -831,9 +696,6 @@
     },
     {
       "brick": "experience:brick/excx",
-      "capabilities": [
-        "portfolio:cap-commerce"
-      ],
       "applications": [
         "portfolio:app-commerce"
       ],
@@ -841,9 +703,6 @@
     },
     {
       "brick": "experience:brick/exbb",
-      "capabilities": [
-        "portfolio:cap-commerce"
-      ],
       "applications": [
         "portfolio:app-commerce"
       ],
@@ -851,9 +710,6 @@
     },
     {
       "brick": "experience:brick/exmd",
-      "capabilities": [
-        "portfolio:cap-commerce"
-      ],
       "applications": [
         "portfolio:app-commerce-optimizer"
       ],
@@ -861,10 +717,6 @@
     },
     {
       "brick": "experience:brick/exci",
-      "capabilities": [
-        "portfolio:cap-commerce",
-        "portfolio:cap-developer"
-      ],
       "applications": [
         "portfolio:app-commerce",
         "portfolio:app-dev-platform"
@@ -970,9 +822,6 @@
     },
     {
       "brick": "agentic:brick/agsp",
-      "capabilities": [
-        "portfolio:cap-agent-orch"
-      ],
       "applications": [
         "portfolio:app-agent-orchestrator"
       ],
@@ -1029,9 +878,6 @@
     },
     {
       "brick": "agentic:brick/agbo",
-      "capabilities": [
-        "portfolio:cap-brand-knowledge"
-      ],
       "applications": [
         "portfolio:app-brand-intelligence"
       ],
@@ -1039,9 +885,6 @@
     },
     {
       "brick": "agentic:brick/agbl",
-      "capabilities": [
-        "portfolio:cap-brand-knowledge"
-      ],
       "applications": [
         "portfolio:app-brand-intelligence"
       ],
@@ -1049,9 +892,6 @@
     },
     {
       "brick": "agentic:brick/agbv",
-      "capabilities": [
-        "portfolio:cap-brand-knowledge"
-      ],
       "applications": [
         "portfolio:app-brand-intelligence"
       ],
@@ -1070,9 +910,6 @@
     },
     {
       "brick": "agentic:brick/agpr",
-      "capabilities": [
-        "portfolio:cap-ai-visibility"
-      ],
       "applications": [
         "portfolio:app-brand-visibility"
       ],
@@ -1080,9 +917,6 @@
     },
     {
       "brick": "agentic:brick/agan",
-      "capabilities": [
-        "portfolio:cap-ai-visibility"
-      ],
       "applications": [
         "portfolio:app-brand-visibility"
       ],
@@ -1090,9 +924,6 @@
     },
     {
       "brick": "agentic:brick/agsv",
-      "capabilities": [
-        "portfolio:cap-ai-visibility"
-      ],
       "applications": [
         "portfolio:app-brand-visibility"
       ],
@@ -1111,9 +942,6 @@
     },
     {
       "brick": "agentic:brick/agmk",
-      "capabilities": [
-        "portfolio:cap-market-intel"
-      ],
       "applications": [
         "portfolio:app-semrush"
       ],
@@ -1121,9 +949,6 @@
     },
     {
       "brick": "agentic:brick/agop",
-      "capabilities": [
-        "portfolio:cap-ai-visibility"
-      ],
       "applications": [
         "portfolio:app-brand-visibility"
       ],
@@ -1142,9 +967,6 @@
     },
     {
       "brick": "agentic:brick/agim",
-      "capabilities": [
-        "portfolio:cap-ai-visibility"
-      ],
       "applications": [
         "portfolio:app-brand-visibility"
       ],
@@ -1152,9 +974,6 @@
     },
     {
       "brick": "agentic:brick/agcn",
-      "capabilities": [
-        "portfolio:cap-brand-conversation"
-      ],
       "applications": [
         "portfolio:app-brand-concierge"
       ],
@@ -1186,9 +1005,6 @@
     },
     {
       "brick": "enterprise:brick/hefi",
-      "capabilities": [
-        "portfolio:cap-review-approval"
-      ],
       "applications": [
         "portfolio:app-frameio"
       ],
@@ -1196,9 +1012,6 @@
     },
     {
       "brick": "enterprise:brick/heex",
-      "capabilities": [
-        "portfolio:cap-self-service-design"
-      ],
       "applications": [
         "portfolio:app-express"
       ],
@@ -1219,10 +1032,6 @@
     },
     {
       "brick": "enterprise:brick/heac",
-      "capabilities": [
-        "portfolio:cap-pdf",
-        "portfolio:cap-doc-intelligence"
-      ],
       "applications": [
         "portfolio:app-acrobat",
         "portfolio:app-doc-ai",
@@ -1232,10 +1041,6 @@
     },
     {
       "brick": "enterprise:brick/hesg",
-      "capabilities": [
-        "portfolio:cap-esign",
-        "portfolio:cap-signer-identity"
-      ],
       "applications": [
         "portfolio:app-sign"
       ],
@@ -1243,12 +1048,6 @@
     },
     {
       "brick": "enterprise:brick/heep",
-      "capabilities": [
-        "portfolio:cap-data-collection",
-        "portfolio:cap-profile",
-        "portfolio:cap-audience",
-        "portfolio:cap-consent"
-      ],
       "applications": [
         "portfolio:app-aep",
         "portfolio:app-rtcdp"
@@ -1257,10 +1056,6 @@
     },
     {
       "brick": "enterprise:brick/hean",
-      "capabilities": [
-        "portfolio:cap-analytics",
-        "portfolio:cap-measurement"
-      ],
       "applications": [
         "portfolio:app-analytics",
         "portfolio:app-cja",
@@ -1270,10 +1065,6 @@
     },
     {
       "brick": "enterprise:brick/heem",
-      "capabilities": [
-        "portfolio:cap-web-content",
-        "portfolio:cap-asset-mgmt"
-      ],
       "applications": [
         "portfolio:app-aem-sites",
         "portfolio:app-aem-assets"
@@ -1282,10 +1073,6 @@
     },
     {
       "brick": "enterprise:brick/heje",
-      "capabilities": [
-        "portfolio:cap-journeys",
-        "portfolio:cap-experiment"
-      ],
       "applications": [
         "portfolio:app-journey-optimizer",
         "portfolio:app-campaign",
@@ -1295,9 +1082,6 @@
     },
     {
       "brick": "enterprise:brick/head",
-      "capabilities": [
-        "portfolio:cap-media"
-      ],
       "applications": [
         "portfolio:app-advertising"
       ],
@@ -1305,9 +1089,6 @@
     },
     {
       "brick": "enterprise:brick/hecm",
-      "capabilities": [
-        "portfolio:cap-commerce"
-      ],
       "applications": [
         "portfolio:app-commerce",
         "portfolio:app-commerce-optimizer"
@@ -1316,10 +1097,6 @@
     },
     {
       "brick": "enterprise:brick/hecw",
-      "capabilities": [
-        "portfolio:cap-agent-orch",
-        "portfolio:cap-agent-control"
-      ],
       "applications": [
         "portfolio:app-coworker",
         "portfolio:app-agent-orchestrator"
@@ -1328,9 +1105,6 @@
     },
     {
       "brick": "enterprise:brick/hebi",
-      "capabilities": [
-        "portfolio:cap-brand-knowledge"
-      ],
       "applications": [
         "portfolio:app-brand-intelligence"
       ],
@@ -1338,11 +1112,6 @@
     },
     {
       "brick": "enterprise:brick/hebv",
-      "capabilities": [
-        "portfolio:cap-ai-visibility",
-        "portfolio:cap-market-intel",
-        "portfolio:cap-brand-conversation"
-      ],
       "applications": [
         "portfolio:app-brand-visibility",
         "portfolio:app-semrush",
@@ -1365,9 +1134,6 @@
     },
     {
       "brick": "enterprise:brick/hedv",
-      "capabilities": [
-        "portfolio:cap-developer"
-      ],
       "applications": [
         "portfolio:app-dev-platform"
       ],
@@ -1381,8 +1147,7 @@
       "applications": [
         "portfolio:app-cc-apps",
         "portfolio:app-cc-libraries"
-      ],
-      "managementMode": "product"
+      ]
     },
     {
       "product": "enterprise:product/he-genstudio",
@@ -1390,8 +1155,7 @@
       "applications": [
         "portfolio:app-genstudio",
         "portfolio:app-workfront"
-      ],
-      "managementMode": "product"
+      ]
     },
     {
       "product": "enterprise:product/he-acrobat-studio",
@@ -1400,16 +1164,14 @@
         "portfolio:app-acrobat",
         "portfolio:app-doc-ai",
         "portfolio:app-doc-knowledge"
-      ],
-      "managementMode": "product"
+      ]
     },
     {
       "product": "enterprise:product/he-experience-platform",
       "owner": "portfolio:org-experience",
       "applications": [
         "portfolio:app-aep"
-      ],
-      "managementMode": "product"
+      ]
     },
     {
       "product": "enterprise:product/he-coworker",
@@ -1417,8 +1179,7 @@
       "applications": [
         "portfolio:app-coworker",
         "portfolio:app-agent-orchestrator"
-      ],
-      "managementMode": "product"
+      ]
     },
     {
       "product": "enterprise:product/he-firefly",
@@ -1426,32 +1187,28 @@
       "applications": [
         "portfolio:app-firefly",
         "portfolio:app-firefly-custom"
-      ],
-      "managementMode": "product"
+      ]
     },
     {
       "product": "enterprise:product/he-frameio",
       "owner": "portfolio:org-creative",
       "applications": [
         "portfolio:app-frameio"
-      ],
-      "managementMode": "product"
+      ]
     },
     {
       "product": "enterprise:product/he-express",
       "owner": "portfolio:org-creative",
       "applications": [
         "portfolio:app-express"
-      ],
-      "managementMode": "product"
+      ]
     },
     {
       "product": "enterprise:product/he-acrobat-sign",
       "owner": "portfolio:org-document",
       "applications": [
         "portfolio:app-sign"
-      ],
-      "managementMode": "product"
+      ]
     },
     {
       "product": "enterprise:product/he-analytics",
@@ -1460,8 +1217,7 @@
         "portfolio:app-analytics",
         "portfolio:app-cja",
         "portfolio:app-campaign-analytics"
-      ],
-      "managementMode": "product"
+      ]
     },
     {
       "product": "enterprise:product/he-experience-manager",
@@ -1469,8 +1225,7 @@
       "applications": [
         "portfolio:app-aem-sites",
         "portfolio:app-aem-assets"
-      ],
-      "managementMode": "product"
+      ]
     },
     {
       "product": "enterprise:product/he-journeys-campaign",
@@ -1479,16 +1234,14 @@
         "portfolio:app-journey-optimizer",
         "portfolio:app-campaign",
         "portfolio:app-target"
-      ],
-      "managementMode": "product"
+      ]
     },
     {
       "product": "enterprise:product/he-advertising",
       "owner": "portfolio:org-experience",
       "applications": [
         "portfolio:app-advertising"
-      ],
-      "managementMode": "product"
+      ]
     },
     {
       "product": "enterprise:product/he-commerce",
@@ -1496,24 +1249,21 @@
       "applications": [
         "portfolio:app-commerce",
         "portfolio:app-commerce-optimizer"
-      ],
-      "managementMode": "product"
+      ]
     },
     {
       "product": "enterprise:product/he-brand-intelligence",
       "owner": "portfolio:org-agentic",
       "applications": [
         "portfolio:app-brand-intelligence"
-      ],
-      "managementMode": "product"
+      ]
     },
     {
       "product": "enterprise:product/he-brand-visibility",
       "owner": "portfolio:org-agentic",
       "applications": [
         "portfolio:app-brand-visibility"
-      ],
-      "managementMode": "product"
+      ]
     },
     {
       "product": "creative:product/creative-cloud-enterprise",
@@ -1522,16 +1272,14 @@
         "portfolio:app-cc-apps",
         "portfolio:app-cc-libraries",
         "portfolio:app-cloud-storage"
-      ],
-      "managementMode": "product"
+      ]
     },
     {
       "product": "creative:product/adobe-stock-enterprise",
       "owner": "portfolio:org-creative",
       "applications": [
         "portfolio:app-stock"
-      ],
-      "managementMode": "product"
+      ]
     },
     {
       "product": "creative:product/adobe-firefly-enterprise",
@@ -1540,8 +1288,7 @@
         "portfolio:app-firefly",
         "portfolio:app-firefly-custom",
         "portfolio:app-firefly-credits"
-      ],
-      "managementMode": "product"
+      ]
     },
     {
       "product": "creative:product/firefly-services-and-production",
@@ -1549,8 +1296,7 @@
       "applications": [
         "portfolio:app-firefly-services",
         "portfolio:app-firefly-credits"
-      ],
-      "managementMode": "product"
+      ]
     },
     {
       "product": "creative:product/frameio-enterprise",
@@ -1558,8 +1304,7 @@
       "applications": [
         "portfolio:app-frameio",
         "portfolio:app-cloud-storage"
-      ],
-      "managementMode": "product"
+      ]
     },
     {
       "product": "creative:product/express-enterprise",
@@ -1567,8 +1312,7 @@
       "applications": [
         "portfolio:app-express",
         "portfolio:app-cc-libraries"
-      ],
-      "managementMode": "product"
+      ]
     },
     {
       "product": "creative:product/adobe-genstudio",
@@ -1576,24 +1320,21 @@
       "applications": [
         "portfolio:app-genstudio",
         "portfolio:app-workfront"
-      ],
-      "managementMode": "product"
+      ]
     },
     {
       "product": "creative:product/genstudio-performance-marketing",
       "owner": "portfolio:org-creative",
       "applications": [
         "portfolio:app-genstudio"
-      ],
-      "managementMode": "product"
+      ]
     },
     {
       "product": "creative:product/workfront",
       "owner": "portfolio:org-creative",
       "applications": [
         "portfolio:app-workfront"
-      ],
-      "managementMode": "product"
+      ]
     },
     {
       "product": "document:product/acrobat-studio",
@@ -1603,8 +1344,7 @@
         "portfolio:app-doc-ai",
         "portfolio:app-doc-knowledge",
         "portfolio:app-express"
-      ],
-      "managementMode": "product"
+      ]
     },
     {
       "product": "document:product/acrobat-pro",
@@ -1612,16 +1352,14 @@
       "applications": [
         "portfolio:app-acrobat",
         "portfolio:app-sign"
-      ],
-      "managementMode": "product"
+      ]
     },
     {
       "product": "document:product/acrobat-ai-assistant",
       "owner": "portfolio:org-document",
       "applications": [
         "portfolio:app-doc-ai"
-      ],
-      "managementMode": "product"
+      ]
     },
     {
       "product": "document:product/pdf-spaces",
@@ -1629,8 +1367,7 @@
       "applications": [
         "portfolio:app-doc-knowledge",
         "portfolio:app-doc-ai"
-      ],
-      "managementMode": "product"
+      ]
     },
     {
       "product": "document:product/express-premium-in-acrobat",
@@ -1638,24 +1375,21 @@
       "applications": [
         "portfolio:app-express",
         "portfolio:app-doc-ai"
-      ],
-      "managementMode": "product"
+      ]
     },
     {
       "product": "document:product/knowledge-base-in-acrobat",
       "owner": "portfolio:org-document",
       "applications": [
         "portfolio:app-doc-knowledge"
-      ],
-      "managementMode": "product"
+      ]
     },
     {
       "product": "document:product/analyzer-in-acrobat",
       "owner": "portfolio:org-document",
       "applications": [
         "portfolio:app-doc-knowledge"
-      ],
-      "managementMode": "product"
+      ]
     },
     {
       "product": "document:product/acrobat-sign",
@@ -1664,8 +1398,7 @@
         "portfolio:app-sign",
         "portfolio:app-sign-credentials",
         "portfolio:app-document-usage"
-      ],
-      "managementMode": "product"
+      ]
     },
     {
       "product": "document:product/acrobat-services-apis",
@@ -1673,16 +1406,14 @@
       "applications": [
         "portfolio:app-acrobat-services",
         "portfolio:app-document-usage"
-      ],
-      "managementMode": "product"
+      ]
     },
     {
       "product": "experience:product/experience-platform-and-sensei",
       "owner": "portfolio:org-experience",
       "applications": [
         "portfolio:app-aep"
-      ],
-      "managementMode": "product"
+      ]
     },
     {
       "product": "experience:product/real-time-cdp",
@@ -1690,16 +1421,14 @@
       "applications": [
         "portfolio:app-rtcdp",
         "portfolio:app-aep"
-      ],
-      "managementMode": "product"
+      ]
     },
     {
       "product": "experience:product/adobe-analytics",
       "owner": "portfolio:org-experience",
       "applications": [
         "portfolio:app-analytics"
-      ],
-      "managementMode": "product"
+      ]
     },
     {
       "product": "experience:product/customer-journey-analytics",
@@ -1707,40 +1436,35 @@
       "applications": [
         "portfolio:app-cja",
         "portfolio:app-aep"
-      ],
-      "managementMode": "product"
+      ]
     },
     {
       "product": "experience:product/content-analytics",
       "owner": "portfolio:org-experience",
       "applications": [
         "portfolio:app-cja"
-      ],
-      "managementMode": "product"
+      ]
     },
     {
       "product": "experience:product/marketing-campaign-analytics",
       "owner": "portfolio:org-experience",
       "applications": [
         "portfolio:app-campaign-analytics"
-      ],
-      "managementMode": "product"
+      ]
     },
     {
       "product": "experience:product/experience-manager-sites",
       "owner": "portfolio:org-experience",
       "applications": [
         "portfolio:app-aem-sites"
-      ],
-      "managementMode": "product"
+      ]
     },
     {
       "product": "experience:product/experience-manager-assets",
       "owner": "portfolio:org-experience",
       "applications": [
         "portfolio:app-aem-assets"
-      ],
-      "managementMode": "product"
+      ]
     },
     {
       "product": "experience:product/journey-optimizer",
@@ -1748,48 +1472,42 @@
       "applications": [
         "portfolio:app-journey-optimizer",
         "portfolio:app-aep"
-      ],
-      "managementMode": "product"
+      ]
     },
     {
       "product": "experience:product/adobe-campaign",
       "owner": "portfolio:org-experience",
       "applications": [
         "portfolio:app-campaign"
-      ],
-      "managementMode": "product"
+      ]
     },
     {
       "product": "experience:product/adobe-target",
       "owner": "portfolio:org-experience",
       "applications": [
         "portfolio:app-target"
-      ],
-      "managementMode": "product"
+      ]
     },
     {
       "product": "experience:product/adobe-advertising",
       "owner": "portfolio:org-experience",
       "applications": [
         "portfolio:app-advertising"
-      ],
-      "managementMode": "product"
+      ]
     },
     {
       "product": "experience:product/adobe-commerce",
       "owner": "portfolio:org-experience",
       "applications": [
         "portfolio:app-commerce"
-      ],
-      "managementMode": "product"
+      ]
     },
     {
       "product": "experience:product/commerce-optimizer",
       "owner": "portfolio:org-experience",
       "applications": [
         "portfolio:app-commerce-optimizer"
-      ],
-      "managementMode": "product"
+      ]
     },
     {
       "product": "agentic:product/ag-cx-enterprise-coworker",
@@ -1797,40 +1515,35 @@
       "applications": [
         "portfolio:app-coworker",
         "portfolio:app-agent-credits"
-      ],
-      "managementMode": "product"
+      ]
     },
     {
       "product": "agentic:product/ag-coworker-projects",
       "owner": "portfolio:org-agentic",
       "applications": [
         "portfolio:app-coworker"
-      ],
-      "managementMode": "product"
+      ]
     },
     {
       "product": "agentic:product/ag-coworker-for-teams",
       "owner": "portfolio:org-agentic",
       "applications": [
         "portfolio:app-coworker"
-      ],
-      "managementMode": "product"
+      ]
     },
     {
       "product": "agentic:product/ag-agent-orchestrator",
       "owner": "portfolio:org-agentic",
       "applications": [
         "portfolio:app-agent-orchestrator"
-      ],
-      "managementMode": "product"
+      ]
     },
     {
       "product": "agentic:product/ag-brand-intelligence",
       "owner": "portfolio:org-agentic",
       "applications": [
         "portfolio:app-brand-intelligence"
-      ],
-      "managementMode": "product"
+      ]
     },
     {
       "product": "agentic:product/ag-brand-visibility",
@@ -1838,32 +1551,28 @@
       "applications": [
         "portfolio:app-brand-visibility",
         "portfolio:app-semrush"
-      ],
-      "managementMode": "product"
+      ]
     },
     {
       "product": "agentic:product/ag-llm-optimizer",
       "owner": "portfolio:org-agentic",
       "applications": [
         "portfolio:app-brand-visibility"
-      ],
-      "managementMode": "product"
+      ]
     },
     {
       "product": "agentic:product/ag-brand-concierge",
       "owner": "portfolio:org-agentic",
       "applications": [
         "portfolio:app-brand-concierge"
-      ],
-      "managementMode": "product"
+      ]
     },
     {
       "product": "agentic:product/ag-semrush",
       "owner": "portfolio:org-agentic",
       "applications": [
         "portfolio:app-semrush"
-      ],
-      "managementMode": "product"
+      ]
     }
   ],
   "dataLinks": [

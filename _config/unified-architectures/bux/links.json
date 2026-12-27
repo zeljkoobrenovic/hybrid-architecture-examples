@@ -17,9 +17,6 @@
     },
     {
       "brick": "bux-product:brick/iden",
-      "capabilities": [
-        "bux-portfolio:cap-client-auth"
-      ],
       "applications": [
         "bux-portfolio:app-client-identity",
         "bux-portfolio:app-group-ciam"
@@ -29,9 +26,6 @@
     },
     {
       "brick": "bux-product:brick/appr",
-      "capabilities": [
-        "bux-portfolio:cap-appropriateness"
-      ],
       "applications": [
         "bux-portfolio:app-appropriateness"
       ],
@@ -73,9 +67,6 @@
     },
     {
       "brick": "bux-product:brick/plan",
-      "capabilities": [
-        "bux-portfolio:cap-investment-plans"
-      ],
       "applications": [
         "bux-portfolio:app-plan-engine"
       ],
@@ -83,9 +74,6 @@
     },
     {
       "brick": "bux-product:brick/mpor",
-      "capabilities": [
-        "bux-portfolio:cap-model-portfolios"
-      ],
       "applications": [
         "bux-portfolio:app-model-portfolio"
       ],
@@ -115,9 +103,6 @@
     },
     {
       "brick": "bux-product:brick/frac",
-      "capabilities": [
-        "bux-portfolio:cap-fractional"
-      ],
       "applications": [
         "bux-portfolio:app-fractional-engine"
       ],
@@ -125,9 +110,6 @@
     },
     {
       "brick": "bux-product:brick/cost",
-      "capabilities": [
-        "bux-portfolio:cap-cost-disclosure"
-      ],
       "applications": [
         "bux-portfolio:app-cost-engine"
       ],
@@ -146,10 +128,6 @@
     },
     {
       "brick": "bux-product:brick/mony",
-      "capabilities": [
-        "bux-portfolio:cap-payments",
-        "bux-portfolio:cap-safeguarding"
-      ],
       "applications": [
         "bux-portfolio:app-payments-hub",
         "bux-portfolio:app-psp",
@@ -159,9 +137,6 @@
     },
     {
       "brick": "bux-product:brick/cint",
-      "capabilities": [
-        "bux-portfolio:cap-cash-interest"
-      ],
       "applications": [
         "bux-portfolio:app-interest-engine"
       ],
@@ -169,9 +144,6 @@
     },
     {
       "brick": "bux-product:brick/savn",
-      "capabilities": [
-        "bux-portfolio:cap-savings"
-      ],
       "applications": [
         "bux-portfolio:app-savings-gateway",
         "bux-portfolio:app-abn-savings-ledger"
@@ -203,9 +175,6 @@
     },
     {
       "brick": "bux-product:brick/corp",
-      "capabilities": [
-        "bux-portfolio:cap-corporate-actions"
-      ],
       "applications": [
         "bux-portfolio:app-corporate-actions"
       ],
@@ -213,9 +182,6 @@
     },
     {
       "brick": "bux-product:brick/lend",
-      "capabilities": [
-        "bux-portfolio:cap-securities-lending"
-      ],
       "applications": [
         "bux-portfolio:app-sec-lending"
       ],
@@ -223,9 +189,6 @@
     },
     {
       "brick": "bux-product:brick/xfer",
-      "capabilities": [
-        "bux-portfolio:cap-portfolio-transfer"
-      ],
       "applications": [
         "bux-portfolio:app-transfer-desk"
       ],
@@ -279,10 +242,6 @@
     },
     {
       "brick": "bux-product:brick/regr",
-      "capabilities": [
-        "bux-portfolio:cap-execution-quality",
-        "bux-portfolio:cap-regulatory-reporting"
-      ],
       "applications": [
         "bux-portfolio:app-records-archive",
         "bux-portfolio:app-mifir-reporting"
@@ -299,8 +258,7 @@
         "bux-portfolio:app-bux-app",
         "bux-portfolio:app-oms",
         "bux-portfolio:app-portfolio-service"
-      ],
-      "managementMode": "product"
+      ]
     },
     {
       "product": "bux-product:product/plus",
@@ -309,8 +267,7 @@
         "bux-portfolio:app-bux-app",
         "bux-portfolio:app-billing",
         "bux-portfolio:app-interest-engine"
-      ],
-      "managementMode": "product"
+      ]
     },
     {
       "product": "bux-product:product/prime",
@@ -319,8 +276,7 @@
         "bux-portfolio:app-bux-app",
         "bux-portfolio:app-billing",
         "bux-portfolio:app-model-portfolio"
-      ],
-      "managementMode": "product"
+      ]
     },
     {
       "product": "bux-product:product/iplan",
@@ -328,8 +284,7 @@
       "applications": [
         "bux-portfolio:app-bux-app",
         "bux-portfolio:app-plan-engine"
-      ],
-      "managementMode": "product"
+      ]
     },
     {
       "product": "bux-product:product/pplan",
@@ -338,8 +293,7 @@
         "bux-portfolio:app-bux-app",
         "bux-portfolio:app-plan-engine",
         "bux-portfolio:app-model-portfolio"
-      ],
-      "managementMode": "product"
+      ]
     },
     {
       "product": "bux-product:product/intr",
@@ -348,8 +302,7 @@
         "bux-portfolio:app-bux-app",
         "bux-portfolio:app-interest-engine",
         "bux-portfolio:app-client-money-ledger"
-      ],
-      "managementMode": "product"
+      ]
     },
     {
       "product": "bux-product:product/save",
@@ -358,7 +311,6 @@
         "bux-portfolio:app-savings-gateway",
         "bux-portfolio:app-abn-savings-ledger"
       ],
-      "managementMode": "product",
       "note": "Planned with ABN AMRO; the ledger is a group platform."
     },
     {
@@ -366,16 +318,14 @@
       "owner": "bux-portfolio:org-asset-team",
       "applications": [
         "bux-portfolio:app-sec-lending"
-      ],
-      "managementMode": "product"
+      ]
     },
     {
       "product": "bux-product:product/move",
       "owner": "bux-portfolio:org-investment-ops",
       "applications": [
         "bux-portfolio:app-transfer-desk"
-      ],
-      "managementMode": "product"
+      ]
     },
     {
       "product": "bux-product:product/oper",
@@ -384,7 +334,6 @@
         "bux-portfolio:app-ops-workbench",
         "bux-portfolio:app-support-desk"
       ],
-      "managementMode": "product",
       "note": "An internal enabling product: the operations workbench run as a product."
     }
   ],

@@ -39,9 +39,6 @@
     },
     {
       "brick": "odido-product:brick/iden",
-      "capabilities": [
-        "odido-portfolio:cap-identity"
-      ],
       "applications": [
         "odido-portfolio:app-ciam"
       ],
@@ -77,9 +74,6 @@
     },
     {
       "brick": "odido-product:brick/usag",
-      "capabilities": [
-        "odido-portfolio:cap-charging"
-      ],
       "applications": [
         "odido-portfolio:app-ocs",
         "odido-portfolio:app-mediation"
@@ -102,9 +96,6 @@
     },
     {
       "brick": "odido-product:brick/comm",
-      "capabilities": [
-        "odido-portfolio:cap-notifications"
-      ],
       "applications": [
         "odido-portfolio:app-notification-hub"
       ],
@@ -135,9 +126,6 @@
     },
     {
       "brick": "odido-product:brick/simc",
-      "capabilities": [
-        "odido-portfolio:cap-sim-lifecycle"
-      ],
       "applications": [
         "odido-portfolio:app-sim-mgmt",
         "odido-portfolio:app-esim"
@@ -146,9 +134,6 @@
     },
     {
       "brick": "odido-product:brick/port",
-      "capabilities": [
-        "odido-portfolio:cap-number-porting"
-      ],
       "applications": [
         "odido-portfolio:app-porting"
       ],
@@ -191,9 +176,6 @@
     },
     {
       "brick": "odido-product:brick/tvex",
-      "capabilities": [
-        "odido-portfolio:cap-content-partners"
-      ],
       "applications": [
         "odido-portfolio:app-tv-platform"
       ],
@@ -212,9 +194,6 @@
     },
     {
       "brick": "odido-product:brick/wanm",
-      "capabilities": [
-        "odido-portfolio:cap-managed-network"
-      ],
       "applications": [
         "odido-portfolio:app-sdwan"
       ],
@@ -222,9 +201,6 @@
     },
     {
       "brick": "odido-product:brick/coll",
-      "capabilities": [
-        "odido-portfolio:cap-unified-comms"
-      ],
       "applications": [
         "odido-portfolio:app-uc"
       ],
@@ -232,9 +208,6 @@
     },
     {
       "brick": "odido-product:brick/iotc",
-      "capabilities": [
-        "odido-portfolio:cap-iot-connectivity"
-      ],
       "applications": [
         "odido-portfolio:app-iot-platform"
       ],
@@ -254,9 +227,6 @@
     },
     {
       "brick": "odido-product:brick/nass",
-      "capabilities": [
-        "odido-portfolio:cap-network-assurance"
-      ],
       "applications": [
         "odido-portfolio:app-assurance",
         "odido-portfolio:app-netmgmt"
@@ -285,8 +255,7 @@
         "odido-portfolio:app-odido-web",
         "odido-portfolio:app-odido-app",
         "odido-portfolio:app-dbss"
-      ],
-      "managementMode": "product"
+      ]
     },
     {
       "product": "odido-product:product/fibre",
@@ -295,8 +264,7 @@
         "odido-portfolio:app-dbss",
         "odido-portfolio:app-fixed-bss",
         "odido-portfolio:app-serviceability"
-      ],
-      "managementMode": "product"
+      ]
     },
     {
       "product": "odido-product:product/klik",
@@ -304,16 +272,14 @@
       "applications": [
         "odido-portfolio:app-dbss",
         "odido-portfolio:app-acs"
-      ],
-      "managementMode": "product"
+      ]
     },
     {
       "product": "odido-product:product/tv",
       "owner": "odido-portfolio:org-consumer-home",
       "applications": [
         "odido-portfolio:app-tv-platform"
-      ],
-      "managementMode": "product"
+      ]
     },
     {
       "product": "odido-product:product/self",
@@ -321,8 +287,7 @@
       "applications": [
         "odido-portfolio:app-odido-app",
         "odido-portfolio:app-odido-web"
-      ],
-      "managementMode": "product"
+      ]
     },
     {
       "product": "odido-product:product/bizmobile",
@@ -331,8 +296,7 @@
         "odido-portfolio:app-business-portal",
         "odido-portfolio:app-dbss",
         "odido-portfolio:app-tmo-bss"
-      ],
-      "managementMode": "product"
+      ]
     },
     {
       "product": "odido-product:product/biznet",
@@ -340,8 +304,7 @@
       "applications": [
         "odido-portfolio:app-dbss",
         "odido-portfolio:app-acs"
-      ],
-      "managementMode": "product"
+      ]
     },
     {
       "product": "odido-product:product/wan",
@@ -349,24 +312,21 @@
       "applications": [
         "odido-portfolio:app-sdwan",
         "odido-portfolio:app-sla-reporting"
-      ],
-      "managementMode": "product"
+      ]
     },
     {
       "product": "odido-product:product/calling",
       "owner": "odido-portfolio:org-business-enterprise",
       "applications": [
         "odido-portfolio:app-uc"
-      ],
-      "managementMode": "product"
+      ]
     },
     {
       "product": "odido-product:product/iot",
       "owner": "odido-portfolio:org-iot",
       "applications": [
         "odido-portfolio:app-iot-platform"
-      ],
-      "managementMode": "product"
+      ]
     },
     {
       "product": "odido-product:product/operations",
@@ -375,7 +335,6 @@
         "odido-portfolio:app-servicenow-csm",
         "odido-portfolio:app-assurance"
       ],
-      "managementMode": "product",
       "note": "An internal enabling product: platform run as a product."
     }
   ],
