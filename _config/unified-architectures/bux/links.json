@@ -534,6 +534,88 @@
       ]
     }
   ],
+  "outcomeLinks": [
+    {
+      "kpi": "bux-product:kpi/begn/begn-b-05",
+      "objectives": [
+        "bux-portfolio:obj-contact-rate"
+      ],
+      "confidence": "high"
+    },
+    {
+      "kpi": "bux-product:kpi/plan/plan-c-14",
+      "objectives": [
+        "bux-portfolio:obj-contact-rate"
+      ],
+      "confidence": "medium",
+      "note": "Fee questions are one of several contact reasons."
+    },
+    {
+      "kpi": "bux-product:kpi/swch/swch-c-07",
+      "objectives": [
+        "bux-portfolio:obj-transfer-time"
+      ],
+      "confidence": "high"
+    },
+    {
+      "kpi": "bux-product:kpi/swch/swch-c-14",
+      "objectives": [
+        "bux-portfolio:obj-contact-rate"
+      ],
+      "confidence": "medium",
+      "note": "Country tax packs should remove the tax-season contacts."
+    },
+    {
+      "kpi": "bux-product:kpi/cash/cash-c-09",
+      "objectives": [
+        "bux-portfolio:obj-withdrawal"
+      ],
+      "confidence": "high"
+    },
+    {
+      "kpi": "bux-product:kpi/cash/cash-c-14",
+      "objectives": [
+        "bux-portfolio:obj-break-age"
+      ],
+      "confidence": "medium",
+      "note": "A client sees an aged break as a wrong balance."
+    },
+    {
+      "kpi": "bux-product:kpi/cash/cash-b-01",
+      "objectives": [
+        "bux-portfolio:obj-savings-clients"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "kpi": "bux-product:kpi/opsu/opsu-c-08",
+      "objectives": [
+        "bux-portfolio:obj-evidence"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "kpi": "bux-product:kpi/opsu/opsu-c-09",
+      "objectives": [
+        "bux-portfolio:obj-auto-recon"
+      ],
+      "confidence": "high"
+    },
+    {
+      "kpi": "bux-product:kpi/opsu/opsu-c-10",
+      "objectives": [
+        "bux-portfolio:obj-break-age"
+      ],
+      "confidence": "high"
+    },
+    {
+      "kpi": "bux-product:kpi/opsu/opsu-c-11",
+      "objectives": [
+        "bux-portfolio:obj-break-age"
+      ],
+      "confidence": "high"
+    }
+  ],
   "rules": {
     "activeCommits90d": 25,
     "lowLicenceUtilisation": 0.7,

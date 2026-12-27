@@ -2455,6 +2455,86 @@
       ]
     }
   ],
+  "outcomeLinks": [
+    {
+      "kpi": "enterprise:kpi/itad/bo-itad-b1-c2",
+      "objectives": [
+        "portfolio:obj-one-meter"
+      ],
+      "confidence": "high"
+    },
+    {
+      "kpi": "enterprise:kpi/scgv/co-scgv-b2-c1",
+      "objectives": [
+        "portfolio:obj-one-audit"
+      ],
+      "confidence": "high"
+    },
+    {
+      "kpi": "enterprise:kpi/brnd/co-brnd-b2-c1",
+      "objectives": [
+        "portfolio:obj-brand-source"
+      ],
+      "confidence": "medium",
+      "note": "Reviewers can agree more easily when they check against the same rules."
+    },
+    {
+      "kpi": "enterprise:kpi/devl/co-devl-b2-c2",
+      "objectives": [
+        "portfolio:obj-one-credential"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "kpi": "creative:kpi/itad/bo-itad-b2-c2",
+      "objectives": [
+        "portfolio:obj-one-meter"
+      ],
+      "confidence": "high"
+    },
+    {
+      "kpi": "creative:kpi/scgv/co-scgv-b2-c1",
+      "objectives": [
+        "portfolio:obj-model-gateway"
+      ],
+      "confidence": "high"
+    },
+    {
+      "kpi": "creative:kpi/scgv/bo-scgv-b1-c1",
+      "objectives": [
+        "portfolio:obj-one-audit"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "kpi": "creative:kpi/brnd/co-brnd-b2-c1",
+      "objectives": [
+        "portfolio:obj-brand-source"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "kpi": "agentic:kpi/itad/co-itad-b1-c1",
+      "objectives": [
+        "portfolio:obj-agent-access"
+      ],
+      "confidence": "high"
+    },
+    {
+      "kpi": "agentic:kpi/scgv/co-scgv-b2-c2",
+      "objectives": [
+        "portfolio:obj-one-audit"
+      ],
+      "confidence": "high"
+    },
+    {
+      "kpi": "agentic:kpi/brnd/co-brnd-b1-c1",
+      "objectives": [
+        "portfolio:obj-brand-source"
+      ],
+      "confidence": "high"
+    }
+  ],
   "viewLinks": [
     {
       "type": "uses",

@@ -522,6 +522,105 @@
       ]
     }
   ],
+  "outcomeLinks": [
+    {
+      "kpi": "odido-product:kpi/mobi/mobi-c-07",
+      "objectives": [
+        "odido-portfolio:obj-mttr"
+      ],
+      "confidence": "medium",
+      "note": "Restoring faster shortens interruptions; preventing them is a separate matter."
+    },
+    {
+      "kpi": "odido-product:kpi/mobi/mobi-c-14",
+      "objectives": [
+        "odido-portfolio:obj-fcr"
+      ],
+      "confidence": "medium",
+      "note": "Billing is one of several contact reasons behind the resolution rate."
+    },
+    {
+      "kpi": "odido-product:kpi/mobi/mobi-b-08",
+      "objectives": [
+        "odido-portfolio:obj-run-cost"
+      ],
+      "confidence": "medium",
+      "note": "IT run cost is one part of the service cost per line."
+    },
+    {
+      "kpi": "odido-product:kpi/home/home-c-02",
+      "objectives": [
+        "odido-portfolio:obj-fixed-activation"
+      ],
+      "confidence": "high"
+    },
+    {
+      "kpi": "odido-product:kpi/home/home-c-08",
+      "objectives": [
+        "odido-portfolio:obj-tnps"
+      ],
+      "confidence": "medium",
+      "note": "The score measures how service feels; the KPI measures whether it worked."
+    },
+    {
+      "kpi": "odido-product:kpi/home/home-c-12",
+      "objectives": [
+        "odido-portfolio:obj-fcr"
+      ],
+      "confidence": "high"
+    },
+    {
+      "kpi": "odido-product:kpi/home/home-b-02",
+      "objectives": [
+        "odido-portfolio:obj-converged"
+      ],
+      "confidence": "medium",
+      "note": "Assumes that converged households stay longer."
+    },
+    {
+      "kpi": "odido-product:kpi/sole/sole-c-07",
+      "objectives": [
+        "odido-portfolio:obj-mttr"
+      ],
+      "confidence": "high"
+    },
+    {
+      "kpi": "odido-product:kpi/sole/sole-c-14",
+      "objectives": [
+        "odido-portfolio:obj-digital-share"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "kpi": "odido-product:kpi/entp/entp-c-03",
+      "objectives": [
+        "odido-portfolio:obj-b2b-onboarding"
+      ],
+      "confidence": "medium",
+      "note": "A shorter lead time is not the same as keeping the agreed date."
+    },
+    {
+      "kpi": "odido-product:kpi/entp/entp-c-06",
+      "objectives": [
+        "odido-portfolio:obj-mttr"
+      ],
+      "confidence": "high"
+    },
+    {
+      "kpi": "odido-product:kpi/serv/serv-c-11",
+      "objectives": [
+        "odido-portfolio:obj-fcr"
+      ],
+      "confidence": "high"
+    },
+    {
+      "kpi": "odido-product:kpi/serv/serv-b-12",
+      "objectives": [
+        "odido-portfolio:obj-digital-share"
+      ],
+      "confidence": "high"
+    }
+  ],
   "rules": {
     "activeCommits90d": 25,
     "lowLicenceUtilisation": 0.7,
