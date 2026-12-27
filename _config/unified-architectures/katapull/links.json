@@ -1,5 +1,5 @@
 {
-  "description": "Links between the nine Katapull product views, from the integration evidence and the persona mapping in the hub's DOMAIN.md. Confidence of uses links: high = documented; medium = partner listing, or stated by one side while the other side shows none; low = inferred. same-as links follow the hub's merged personas, except where one persona merges several of one platform (Vendit ownr, chnr and rsoh in rtlr) or one platform persona is in two of them (DeliveryMatch whsl is linked to opsl, not to supb). The hub's inferred bricks (hubc, hubv) have no links.",
+  "description": "Links between the nine Katapull productscapes, from the integration evidence and the persona mapping in the hub's DOMAIN.md. Confidence of uses links: high = documented; medium = partner listing, or stated by one side while the other side shows none; low = inferred. same-as links follow the hub's merged personas, except where one persona merges several of one platform (Vendit ownr, chnr and rsoh in rtlr) or one platform persona is in two of them (DeliveryMatch whsl is linked to opsl, not to supb). The hub's inferred bricks (hubc, hubv) have no links.",
   "brickLinks": [],
   "productLinks": [],
   "dataLinks": [],

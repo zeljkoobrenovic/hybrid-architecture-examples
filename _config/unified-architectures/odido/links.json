@@ -1,5 +1,5 @@
 {
-  "description": "Authored links between the Odido product view (Productscape) and the Odido portfolio view (EA). Each link is a judgment from names and descriptions on both sides, with a confidence level.",
+  "description": "Authored links between the Odido productscape and the Odido portfolio view (EA). Each link is a judgment from names and descriptions on both sides, with a confidence level.",
   "brickLinks": [
     {
       "brick": "odido-product:brick/elig",

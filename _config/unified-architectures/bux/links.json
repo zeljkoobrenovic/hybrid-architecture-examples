@@ -1,5 +1,5 @@
 {
-  "description": "Authored links between the BUX product view (Productscape), the BUX portfolio view (EA) and the ABN AMRO group portfolio view (EA). Each link is a judgment from names, descriptions, interfaces and work packages on both sides, with a confidence level.",
+  "description": "Authored links between the BUX productscape, the BUX portfolio view (EA) and the ABN AMRO group portfolio view (EA). Each link is a judgment from names, descriptions, interfaces and work packages on both sides, with a confidence level.",
   "brickLinks": [
     {
       "brick": "bux-product:brick/onbd",
@@ -22,7 +22,7 @@
         "bux-portfolio:app-group-ciam"
       ],
       "confidence": "medium",
-      "note": "Moves from the self-hosted Keycloak service to group CIAM in Transition 2; the product view does not show the move yet."
+      "note": "Moves from the self-hosted Keycloak service to group CIAM in Transition 2; the productscape does not show the move yet."
     },
     {
       "brick": "bux-product:brick/appr",
@@ -193,7 +193,7 @@
         "bux-portfolio:app-transfer-desk"
       ],
       "confidence": "low",
-      "note": "The product view treats transfers as an invest brick; the portfolio has only a tolerated desk tool and manual steps."
+      "note": "The productscape treats transfers as an invest brick; the portfolio has only a tolerated desk tool and manual steps."
     },
     {
       "brick": "bux-product:brick/taxr",
