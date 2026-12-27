@@ -577,6 +577,38 @@
       "confidence": "high"
     }
   ],
+  "stressorLinks": [
+    {
+      "stressor": "bux-product:stressor/clearing-outage",
+      "risks": [
+        "bux-portfolio:risk-execution-outage"
+      ],
+      "confidence": "medium",
+      "note": "Orders cannot be routed in both; the risk names the gateway, the scenario the clearing connection behind it."
+    },
+    {
+      "stressor": "bux-product:stressor/account-takeover",
+      "risks": [
+        "bux-portfolio:risk-ato-fraud"
+      ],
+      "confidence": "high"
+    },
+    {
+      "stressor": "bux-product:stressor/tax-rule-change",
+      "risks": [
+        "bux-portfolio:risk-tax-errors"
+      ],
+      "confidence": "medium",
+      "note": "A late rule change is one cause of wrong withholding."
+    },
+    {
+      "stressor": "bux-product:stressor/savings-launch-delay",
+      "risks": [
+        "bux-portfolio:risk-savings-launch"
+      ],
+      "confidence": "high"
+    }
+  ],
   "outcomeLinks": [
     {
       "kpi": "bux-product:kpi/begn/begn-b-05",

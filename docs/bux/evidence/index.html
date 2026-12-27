@@ -16,6 +16,7 @@
         --portfolio: #1d4ed8; --portfolio-soft: #eff6ff; --portfolio-line: #bfdbfe;
         --links: #0f766e; --links-soft: #f0fdfa; --links-line: #99f6e4;
         --evidence: #b45309; --evidence-soft: #fffbeb; --evidence-line: #fde68a;
+        --stress: #be123c; --stress-soft: #fff1f2; --stress-line: #fecdd3;
     }
     * { box-sizing: border-box; }
     body { margin: 0; background: var(--bg); color: var(--ink); font-family: Ubuntu, Optima, Segoe, 'Segoe UI', Candara, Calibri, Arial, sans-serif; }
@@ -175,8 +176,8 @@
         const D = window.UNIFIED_ARCHITECTURE;
         const ROOT = '../';
         const esc = value => String(value ?? '').replace(/[&<>"']/g, ch => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'}[ch]));
-        const KEYS = {product: 'products', brick: 'bricks', data: 'dataAssets', customer: 'customers', kpi: 'kpis', team: 'teams'};
-        const LABEL = {product: 'Product', brick: 'Product brick', data: 'Data asset', customer: 'Customer', kpi: 'Customer KPI', team: 'Team'};
+        const KEYS = {product: 'products', brick: 'bricks', data: 'dataAssets', customer: 'customers', kpi: 'kpis', team: 'teams', stressor: 'stressors'};
+        const LABEL = {product: 'Product', brick: 'Product brick', data: 'Data asset', customer: 'Customer', kpi: 'Customer KPI', team: 'Team', stressor: 'Scenario'};
         const views = Object.fromEntries(D.views.map(v => [v.id, v]));
         const viewsOf = type => D.views.filter(v => v.type === type);
         const viewOf = ref => views[String(ref).split(':')[0]];
@@ -229,6 +230,7 @@
             product: '<path d="M12 2.8l8 4.4v9.6l-8 4.4-8-4.4V7.2z"/><path d="M4 7.2l8 4.4 8-4.4M12 11.6v9.6"/>',
             portfolio: '<rect x="3" y="3.5" width="7.5" height="7.5" rx="1.2"/><rect x="13.5" y="3.5" width="7.5" height="7.5" rx="1.2"/><rect x="3" y="13" width="7.5" height="7.5" rx="1.2"/><rect x="13.5" y="13" width="7.5" height="7.5" rx="1.2"/>',
             links: '<circle cx="5" cy="6" r="2.2"/><circle cx="5" cy="18" r="2.2"/><circle cx="19" cy="6" r="2.2"/><circle cx="19" cy="18" r="2.2"/><circle cx="12" cy="12" r="2.2"/><path d="M7 7l3.3 3.6M7 17l3.3-3.6M17 7l-3.3 3.6M17 17l-3.3-3.6"/>',
+            stress: '<path d="M13 2.5L5 13.5h6l-1 8 8.5-11.5h-6z"/>',
             evidence: '<path d="M4 20V10M9.3 20V4M14.6 20v-7M20 20V7"/><path d="M2.5 20.5h19"/>',
         };
         const icon = (name, color = '#111827', width = 1.5) => `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="${color}" stroke-width="${width}" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${ICONS[name]}</svg>`;
@@ -237,9 +239,10 @@
             portfolio: {title: 'Portfolio views', color: 'var(--portfolio)', hex: '#1d4ed8'},
             links: {title: 'Links', color: 'var(--links)', hex: '#0f766e'},
             evidence: {title: 'Evidence', color: 'var(--evidence)', hex: '#b45309'},
+            stress: {title: 'Stress test', color: 'var(--stress)', hex: '#be123c'},
         };
 
-        /* active: 'home', 'links', 'evidence' or a view id. Several views of one type share a menu. */
+        /* active: 'home', 'links', 'evidence', 'stress' or a view id. Several views of one type share a menu. */
         function nav(active) {
             const link = (on, href, color, title) => `<a class="view${on ? ' active' : ''}" href="${esc(href)}" style="--c:${color}"><i></i>${esc(title)}</a>`;
             const group = type => {
@@ -251,7 +254,7 @@
             setText('nav', `<nav class="ua-nav" aria-label="Views"><a class="brand" href="${ROOT}index.html">${icon('unified')}<span>${esc(D.architecture.name)}</span></a>` +
                 `<a class="view${active === 'home' ? ' active' : ''}" href="${ROOT}index.html">Home</a><span class="sep"></span>` +
                 group('product') + group('portfolio') +
-                ['links', 'evidence'].map(v => link(v === active, ROOT + v + '/index.html', VIEW[v].color, VIEW[v].title)).join('') +
+                ['links', 'evidence', ...(D.stress.scenarios.length || D.stress.failures.length ? ['stress'] : [])].map(v => link(v === active, ROOT + v + '/index.html', VIEW[v].color, VIEW[v].title)).join('') +
                 '<span class="nav-extra" id="nav_extra"></span></nav>');
             const menus = [...document.querySelectorAll('.ua-nav details')];
             document.addEventListener('click', event => menus.forEach(m => { if (!m.contains(event.target)) m.open = false; }));
@@ -304,7 +307,7 @@
     const KIND = {lifecycle: 'Retiring yet actively developed', cost: 'Cost rising on retiring systems', health: 'Unhealthy applications',
         standards: 'Development on containment standards', hosting: 'Hosting differs from the model', ownership: 'Built by another unit',
         alignment: 'Product and portfolio views disagree', licence: 'Low licence utilisation', footprint: 'No observed footprint', mapping: 'Links to review',
-        rating: 'Views rate the same item differently', dependency: 'Depends on something being retired', migration: 'Migration does not add up', timing: 'Dates do not fit', 'double-cost': 'Cost may be counted twice', capability: 'Capability without support', outcome: 'Customer outcomes at risk'};
+        rating: 'Views rate the same item differently', dependency: 'Depends on something being retired', migration: 'Migration does not add up', timing: 'Dates do not fit', 'double-cost': 'Cost may be counted twice', capability: 'Capability without support', outcome: 'Customer outcomes at risk', stress: 'Scenarios and risks'};
     const SEV = {high: '#dc2626', medium: '#d97706', low: '#94a3b8'};
     const unique = list => [...new Set(list)];
     const appsBehind = brick => unique(D.links.brickLinks.filter(l => l.brick === brick).flatMap(l => l.applications || []));
@@ -316,9 +319,10 @@
         if (item && item.kind === 'kpi') return `<div class="three">${col('product', 'Product view', A.chip(item.customer) + ' ' + A.chip(subject))}${col('portfolio', 'Portfolio view', others)}` +
             col('evidence', 'Observed', '<span class="muted">nothing</span>') + '</div>';
         if (item) {
-            const apps = appsBehind(subject);
+            const scenario = D.stress.scenarios.find(s => s.stressor === subject);
+            const apps = scenario ? scenario.applications : appsBehind(subject);
             const obs = A.distinct(apps).reduce((t, a) => { const o = A.observed(a) || {}; return {cost: t.cost + (o.monthlyCost || 0), commits: t.commits + (o.commits90d || 0)}; }, {cost: 0, commits: 0});
-            return `<div class="three">${col('product', 'Product view', A.chip(subject) + ' ' + A.pill('status', item.status) + others)}` +
+            return `<div class="three">${col('product', 'Product view', A.chip(subject) + ' ' + A.pill('status', item.status) + (scenario ? scenario.bricks.map(b => A.chip(b)).join('') : others))}` +
                 col('portfolio', 'Portfolio view', apps.map(a => A.chip(a) + A.pill('time', A.P[a].props.time)).join(' ')) +
                 col('evidence', 'Observed', apps.some(A.observed) ? `${A.compact(obs.cost)} / month · ${obs.commits} commits` : '<span class="muted">nothing</span>') + '</div>';
         }

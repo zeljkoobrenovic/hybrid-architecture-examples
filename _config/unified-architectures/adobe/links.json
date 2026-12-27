@@ -2455,6 +2455,22 @@
       ]
     }
   ],
+  "stressorLinks": [
+    {
+      "stressor": "agentic:stressor/ag-str-02",
+      "risks": [
+        "portfolio:risk-agent-action"
+      ],
+      "confidence": "high"
+    },
+    {
+      "stressor": "enterprise:stressor/brand-rule-conflict",
+      "risks": [
+        "portfolio:risk-brand"
+      ],
+      "confidence": "high"
+    }
+  ],
   "outcomeLinks": [
     {
       "kpi": "enterprise:kpi/itad/bo-itad-b1-c2",

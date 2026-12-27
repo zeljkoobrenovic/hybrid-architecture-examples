@@ -522,6 +522,24 @@
       ]
     }
   ],
+  "stressorLinks": [
+    {
+      "stressor": "odido-product:stressor/partner-interface-change",
+      "risks": [
+        "odido-portfolio:risk-partner-apis"
+      ],
+      "confidence": "medium",
+      "note": "The risk is a partner that is not ready, the scenario one that changes; both end in failed activations."
+    },
+    {
+      "stressor": "odido-product:stressor/billing-drift",
+      "risks": [
+        "odido-portfolio:risk-migration-billing"
+      ],
+      "confidence": "medium",
+      "note": "The migration is one cause of invoices with different terms."
+    }
+  ],
   "outcomeLinks": [
     {
       "kpi": "odido-product:kpi/mobi/mobi-c-07",

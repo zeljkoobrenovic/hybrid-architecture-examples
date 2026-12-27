@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Stress test (BUX unified architecture)</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Ubuntu:400,500,700&display=swap">
+<style>
+    :root {
+        --bg: #ffffff; --panel: #ffffff; --surface: #f8fafc; --surface-muted: #eef2f7;
+        --ink: #1f2430; --ink-soft: #5b6472; --muted: #6b7280; --line: #e5e7eb; --line-strong: #d1d5db;
+        --accent: #2563eb; --accent-ink: #1d4ed8; --accent-soft: #eff4ff; --accent-line: #c9dbff; --highlight: #dbeafe;
+        --radius: 14px; --shadow: 0 1px 2px rgba(16, 24, 40, .04), 0 6px 18px rgba(16, 24, 40, .06);
+        --shadow-hover: 0 2px 6px rgba(16, 24, 40, .08), 0 14px 30px rgba(16, 24, 40, .12);
+        --product: #7c3aed; --product-soft: #f5f3ff; --product-line: #ddd6fe;
+        --portfolio: #1d4ed8; --portfolio-soft: #eff6ff; --portfolio-line: #bfdbfe;
+        --links: #0f766e; --links-soft: #f0fdfa; --links-line: #99f6e4;
+        --evidence: #b45309; --evidence-soft: #fffbeb; --evidence-line: #fde68a;
+        --stress: #be123c; --stress-soft: #fff1f2; --stress-line: #fecdd3;
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--bg); color: var(--ink); font-family: Ubuntu, Optima, Segoe, 'Segoe UI', Candara, Calibri, Arial, sans-serif; }
+    a { color: inherit; text-decoration: none; }
+    button, input, select { font: inherit; color: inherit; }
+    .page { max-width: 1480px; margin: 0 auto; padding: 0 28px 40px; }
+    .muted { color: var(--muted); }
+    .small { font-size: 12.5px; }
+    code { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 11.5px; }
+
+    /* ---------- top navigation ---------- */
+    .ua-nav { display: flex; align-items: center; gap: 4px; flex-wrap: wrap; padding: 12px 0; border-bottom: 1px solid var(--line); font-size: 14px; }
+    .ua-nav .brand { display: flex; align-items: center; gap: 8px; font-weight: 500; margin-right: 14px; }
+    .ua-nav .brand svg { width: 26px; height: 26px; }
+    .ua-nav a.view { color: var(--muted); padding: 5px 11px; border-radius: 7px; display: inline-flex; align-items: center; gap: 6px; white-space: nowrap; }
+    .ua-nav a.view i { width: 8px; height: 8px; border-radius: 50%; background: var(--c); display: inline-block; }
+    .ua-nav a.view:hover { background: var(--surface); color: var(--ink); }
+    .ua-nav a.view.active { background: var(--highlight); color: var(--accent-ink); font-weight: 600; }
+    .ua-nav .nav-extra { margin-left: auto; font-size: 12.5px; color: var(--muted); }
+    .ua-nav .nav-extra a:hover { color: var(--ink); }
+    .ua-nav details.menu { position: relative; }
+    .ua-nav summary.view { color: var(--muted); padding: 5px 11px; border-radius: 7px; display: inline-flex; align-items: center; gap: 6px; white-space: nowrap; cursor: pointer; list-style: none; }
+    .ua-nav summary.view::-webkit-details-marker { display: none; }
+    .ua-nav summary.view::after { content: '\25BE'; }
+    .ua-nav summary.view i { width: 8px; height: 8px; border-radius: 50%; background: var(--c); }
+    .ua-nav summary.view b { font-weight: 500; font-size: 12px; }
+    .ua-nav summary.view:hover { background: var(--surface); color: var(--ink); }
+    .ua-nav summary.view.active { background: var(--highlight); color: var(--accent-ink); font-weight: 600; }
+    .ua-nav .menu > div { position: absolute; z-index: 20; top: calc(100% + 4px); left: 0; min-width: 240px; max-height: 70vh; overflow: auto; padding: 6px; background: #fff;
+        border: 1px solid var(--line); border-radius: 10px; box-shadow: var(--shadow-hover); }
+    .ua-nav .menu > div a.view { display: flex; }
+    .chip small { color: var(--muted); font-size: 11px; padding-left: 5px; border-left: 1px solid var(--edge); }
+    .ua-nav .sep { width: 1px; height: 20px; background: var(--line); margin: 0 6px; }
+
+    /* ---------- hero ---------- */
+    .hero { display: grid; grid-template-columns: 92px minmax(0, 1fr); gap: 22px; align-items: start; padding: 26px 0 14px; }
+    .hero-icon svg, .hero-icon img { width: 92px; height: 92px; }
+    .badge { display: inline-block; font-size: 11.5px; text-transform: uppercase; letter-spacing: .06em; color: var(--muted); border: 1px dashed var(--line-strong); border-radius: 999px; padding: 1px 9px; }
+    .hero h1 { margin: 6px 0 4px; font-size: 48px; line-height: 1.08; font-weight: 400; }
+    .hero .subtitle { margin: 0; color: var(--muted); font-size: 18px; line-height: 1.45; max-width: 1000px; }
+    .stats { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 12px; }
+    .stat { font-size: 12.5px; color: var(--accent-ink); background: var(--accent-soft); border: 1px solid var(--accent-line); border-radius: 999px; padding: 2px 10px; }
+    .stat b { font-weight: 700; }
+    @media (max-width: 800px) { .hero { grid-template-columns: 56px minmax(0, 1fr); } .hero-icon svg { width: 56px; height: 56px; } .hero h1 { font-size: 32px; } }
+
+    /* ---------- tabs ---------- */
+    .tabs { display: flex; gap: 2px; border-bottom: 1px solid var(--line); margin: 8px 0 18px; flex-wrap: wrap; }
+    .tabs button { border: 0; background: none; padding: 10px 16px; color: var(--muted); font-weight: 500; cursor: pointer; border-bottom: 2px solid transparent; margin-bottom: -1px; }
+    .tabs button.on { color: var(--accent-ink); border-bottom-color: var(--accent); }
+    .panel[hidden] { display: none; }
+
+    /* ---------- building blocks ---------- */
+    .section-title { margin: 26px 0 10px; font-size: 13px; letter-spacing: .08em; text-transform: uppercase; color: var(--ink-soft); font-weight: 500; }
+    .lead { color: var(--ink-soft); font-size: 14.5px; line-height: 1.55; max-width: 1000px; margin: 0 0 14px; }
+    .card { border: 1px solid var(--line); border-radius: var(--radius); background: var(--panel); padding: 14px 16px; box-shadow: var(--shadow); }
+    .grid { display: grid; gap: 14px; grid-template-columns: repeat(auto-fill, minmax(var(--min, 320px), 1fr)); }
+    .toolbar { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin: 0 0 14px; }
+    .toolbar input[type="search"], .toolbar select { border: 1px solid var(--line-strong); border-radius: 8px; padding: 6px 10px; background: #fff; font-size: 13.5px; }
+    .toolbar input[type="search"] { min-width: 240px; }
+    .toolbar label { font-size: 13.5px; color: var(--ink-soft); display: inline-flex; gap: 6px; align-items: center; }
+    .segmented { display: inline-flex; border: 1px solid var(--line-strong); border-radius: 8px; overflow: hidden; }
+    .segmented button { border: 0; background: #fff; padding: 6px 12px; font-size: 13px; cursor: pointer; color: var(--ink-soft); }
+    .segmented button + button { border-left: 1px solid var(--line-strong); }
+    .segmented button.on { background: var(--accent-soft); color: var(--accent-ink); font-weight: 500; }
+    .chip { display: inline-flex; align-items: center; gap: 5px; max-width: 100%; padding: 2px 9px 2px 7px; margin: 2px 3px 2px 0; border-radius: 999px; font-size: 12.5px; line-height: 1.35;
+        background: var(--soft); border: 1px solid var(--edge); color: var(--ink); }
+    .chip::before { content: ''; width: 7px; height: 7px; border-radius: 50%; background: var(--c); flex: none; }
+    .chip.product { --c: var(--product); --soft: var(--product-soft); --edge: var(--product-line); }
+    .chip.portfolio { --c: var(--portfolio); --soft: var(--portfolio-soft); --edge: var(--portfolio-line); }
+    a.chip:hover { border-color: var(--c); }
+    .pill { display: inline-block; font-size: 11px; line-height: 1.5; border-radius: 999px; padding: 0 7px; margin: 0 3px 0 0; border: 1px solid color-mix(in srgb, var(--pill) 35%, transparent);
+        background: color-mix(in srgb, var(--pill) 10%, white); color: color-mix(in srgb, var(--pill) 80%, black); white-space: nowrap; }
+    .sev { display: inline-block; font-size: 10.5px; border-radius: 999px; padding: 1px 8px; font-weight: 500; text-transform: uppercase; letter-spacing: .04em; }
+    .sev.high { background: #fde2e1; color: #991b1b; }
+    .sev.medium { background: #fdf0d5; color: #92400e; }
+    .sev.low { background: #e8eef6; color: #334155; }
+    table.data { width: 100%; border-collapse: collapse; font-size: 13.5px; background: #fff; border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; }
+    table.data th { text-align: left; font-weight: 500; color: var(--ink-soft); background: var(--surface); padding: 9px 10px; border-bottom: 1px solid var(--line); font-size: 12.5px; }
+    table.data td { padding: 8px 10px; border-bottom: 1px solid var(--line); vertical-align: top; }
+    table.data tr:last-child td { border-bottom: 0; }
+    .num { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+    .empty-note { color: var(--muted); font-size: 13.5px; padding: 14px; border: 1px dashed var(--line-strong); border-radius: 10px; }
+    .note-box { background: #fff7ed; border: 1px solid #fed7aa; color: #9a3412; border-radius: 10px; padding: 8px 12px; font-size: 13px; margin: 0 0 14px; }
+    .footer { margin-top: 36px; padding-top: 14px; border-top: 1px solid var(--line); font-size: 12px; color: var(--muted); line-height: 1.5; }
+</style>
+
+    <style>
+        .split { display: grid; grid-template-columns: 380px minmax(0, 1fr); gap: 22px; align-items: start; }
+        @media (max-width: 950px) { .split { grid-template-columns: 1fr; } }
+        .pick { border: 1px solid var(--line); border-radius: var(--radius); overflow: auto; max-height: 72vh; }
+        .pick button { display: flex; width: 100%; gap: 10px; justify-content: space-between; align-items: baseline; text-align: left; border: 0; border-bottom: 1px solid var(--line); background: #fff; padding: 9px 12px; cursor: pointer; font-size: 13.5px; }
+        .pick button small { display: block; color: var(--muted); font-size: 11.5px; }
+        .pick button b { font-weight: 500; white-space: nowrap; font-size: 12.5px; color: var(--stress); }
+        .pick button:hover { background: var(--surface); }
+        .pick button.on { background: var(--stress-soft); box-shadow: inset 3px 0 0 var(--stress); }
+        .story h2 { margin: 0 0 6px; font-size: 26px; font-weight: 400; }
+        .story .facts { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 12px; margin: 14px 0; }
+        .story h4 { margin: 0 0 4px; font-size: 11px; text-transform: uppercase; letter-spacing: .06em; color: var(--muted); font-weight: 500; }
+        .story .facts p { margin: 0; font-size: 13.5px; line-height: 1.5; color: var(--ink-soft); }
+        .step { border-left: 3px solid var(--c); padding: 2px 0 10px 14px; margin-left: 6px; }
+        .step h4 b { color: var(--ink); }
+        .step .none { font-size: 13px; color: var(--muted); }
+        .step p { margin: 4px 0 0; font-size: 12.5px; color: var(--muted); }
+        .row { margin: 3px 0; font-size: 12.5px; color: var(--muted); }
+    </style>
+</head>
+<body>
+<div class="page">
+    <div id="nav"></div>
+    <header class="hero" id="hero"></header>
+    <div class="tabs" id="tabs">
+        <button data-tab="scenarios">Scenarios</button>
+        <button data-tab="failures">What if it fails?</button>
+        <button data-tab="risks">Risks</button>
+    </div>
+    <section class="panel" id="panel_scenarios">
+        <p class="lead" id="scenario_note"></p>
+        <div class="toolbar"><input type="search" id="sq" placeholder="Find a scenario..."></div>
+        <div class="split"><div class="pick" id="slist"></div><div class="story" id="story"></div></div>
+    </section>
+    <section class="panel" id="panel_failures" hidden>
+        <p class="lead">Fail one system, technology or vendor and see who notices. A brick stops when every application behind it is down. When only some are, it loses a part, which may still be the part it cannot do without. This reads the links only: it knows nothing about standby systems, workarounds or interfaces, so treat it as the question to ask, not the answer.</p>
+        <div class="toolbar"><div class="segmented" id="fkind"></div><input type="search" id="fq" placeholder="Find a system..."><label><input type="checkbox" id="untested"> only without a scenario or risk</label></div>
+        <div class="split"><div class="pick" id="flist"></div><div class="story" id="failure"></div></div>
+    </section>
+    <section class="panel" id="panel_risks" hidden>
+        <p class="lead">The risks of the portfolio views, highest score first (likelihood × impact, 1–25), and the scenarios that test them. "Same systems" means only that both name the same application; link them when they describe the same event.</p>
+        <div id="risk_table"></div>
+    </section>
+    <div id="footer"></div>
+</div>
+<script src="../architecture.js"></script>
+<script>
+    /* Shared helpers. Reads window.UNIFIED_ARCHITECTURE (architecture.js). ROOT is the path from
+       this page to the architecture folder. Every ref starts with its view id: "<view>:<rest>". */
+    const A = (() => {
+        const D = window.UNIFIED_ARCHITECTURE;
+        const ROOT = '../';
+        const esc = value => String(value ?? '').replace(/[&<>"']/g, ch => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'}[ch]));
+        const KEYS = {product: 'products', brick: 'bricks', data: 'dataAssets', customer: 'customers', kpi: 'kpis', team: 'teams', stressor: 'stressors'};
+        const LABEL = {product: 'Product', brick: 'Product brick', data: 'Data asset', customer: 'Customer', kpi: 'Customer KPI', team: 'Team', stressor: 'Scenario'};
+        const views = Object.fromEntries(D.views.map(v => [v.id, v]));
+        const viewsOf = type => D.views.filter(v => v.type === type);
+        const viewOf = ref => views[String(ref).split(':')[0]];
+        const several = type => viewsOf(type).length > 1;
+        const productIndex = {};
+        Object.entries(KEYS).forEach(([kind, key]) => D[key].forEach(item => productIndex[item.ref] = {...item, kind}));
+        const P = D.elements;
+        const ofType = (type, view) => Object.values(P).filter(e => e.type === type && (!view || e.view === view));
+        const productItem = ref => productIndex[ref];
+        const item = ref => productIndex[ref] || P[ref];
+        /* Whether an application supports a capability, or a part of it, in its portfolio view. */
+        const supports = (app, capability) => ((P[app] || {props: {}}).props.capabilityIds || []).some(ref => {
+            while (ref && ref !== capability) ref = (P[ref] || {}).parent;
+            return !!ref;
+        });
+        /* Products that use an application directly, not through one of their bricks. */
+        const directProducts = app => D.products.filter(p => p.applications.some(a => a.direct && a.ref === app)).map(p => p.ref);
+        const typeName = ref => productIndex[ref] ? LABEL[productIndex[ref].kind] : P[ref] ? viewOf(ref).typeNames[P[ref].type] : 'Item';
+        /* siteUrl points straight into a view's site; viewUrl shows that page under the nav (views/<id>/ frame page). */
+        const siteUrl = (view, page) => ROOT + views[view].site + page;
+        const viewUrl = (view, page = 'start/index.html') => ROOT + 'views/' + view + '/index.html#' + page;
+        const url = ref => item(ref) ? viewUrl(viewOf(ref).id, item(ref).page) : '';
+
+        /* The view's title is added only when there are several views of that type. */
+        function chip(ref, label) {
+            const found = item(ref), view = viewOf(ref), type = view ? view.type : 'product';
+            const text = esc(label || (found ? found.name : ref)) + (view && several(type) ? `<small>${esc(view.title)}</small>` : '');
+            return found ? `<a class="chip ${type}" href="${esc(url(ref))}" title="${esc(typeName(ref) + ' in ' + view.title)}">${text}</a>` : `<span class="chip ${type}">${text}</span>`;
+        }
+        const COLORS = {
+            time: {invest: '#16a34a', tolerate: '#d97706', migrate: '#2563eb', eliminate: '#dc2626'},
+            status: {invest: '#16a34a', sustaining: '#2563eb', explore: '#7c3aed', sunset: '#d97706', divest: '#dc2626'},
+            lifecycle: {planned: '#7c3aed', active: '#16a34a', 'phasing-out': '#d97706', retired: '#9ca3af'},
+            standard: {standard: '#16a34a', emerging: '#7c3aed', containment: '#d97706', retired: '#dc2626'},
+            confidence: {high: '#16a34a', medium: '#d97706', low: '#dc2626'},
+        };
+        const pill = (vocab, value) => value ? `<span class="pill" style="--pill:${(COLORS[vocab] || {})[value] || '#64748b'}">${esc(value)}</span>` : '';
+        const money = value => 'EUR ' + Math.round(value || 0).toLocaleString('en-US');
+        const compact = value => value >= 1e6 ? (value / 1e6).toFixed(1) + 'M' : value >= 1e3 ? Math.round(value / 1e3) + 'k' : String(Math.round(value || 0));
+        /* Items linked by same-as are one real thing: count it once when adding up. */
+        const sameAs = ref => (D.same[ref] || []).filter(x => x !== ref);
+        const distinct = refs => [...new Map(refs.map(ref => [(D.same[ref] || [ref])[0], ref])).values()];
+        const viewLinksOf = ref => D.links.viewLinks.filter(l => l.from === ref || l.to === ref);
+        const rating = ref => { const i = item(ref) || {}, p = i.props || {}; return pill('time', p.time) + pill('standard', p.standardStatus) + pill('status', i.status); };
+        const observed = id => D.reconciliation.observed[id] || null;
+        const setText = (id, html) => { const node = document.getElementById(id); if (node) node.innerHTML = html; };
+
+        const ICONS = {
+            unified: '<circle cx="12" cy="12" r="9.5"/><path d="M2.5 12h19M12 2.5c2.6 2.6 3.9 5.8 3.9 9.5s-1.3 6.9-3.9 9.5M12 2.5C9.4 5.1 8.1 8.3 8.1 12s1.3 6.9 3.9 9.5"/>',
+            product: '<path d="M12 2.8l8 4.4v9.6l-8 4.4-8-4.4V7.2z"/><path d="M4 7.2l8 4.4 8-4.4M12 11.6v9.6"/>',
+            portfolio: '<rect x="3" y="3.5" width="7.5" height="7.5" rx="1.2"/><rect x="13.5" y="3.5" width="7.5" height="7.5" rx="1.2"/><rect x="3" y="13" width="7.5" height="7.5" rx="1.2"/><rect x="13.5" y="13" width="7.5" height="7.5" rx="1.2"/>',
+            links: '<circle cx="5" cy="6" r="2.2"/><circle cx="5" cy="18" r="2.2"/><circle cx="19" cy="6" r="2.2"/><circle cx="19" cy="18" r="2.2"/><circle cx="12" cy="12" r="2.2"/><path d="M7 7l3.3 3.6M7 17l3.3-3.6M17 7l-3.3 3.6M17 17l-3.3-3.6"/>',
+            stress: '<path d="M13 2.5L5 13.5h6l-1 8 8.5-11.5h-6z"/>',
+            evidence: '<path d="M4 20V10M9.3 20V4M14.6 20v-7M20 20V7"/><path d="M2.5 20.5h19"/>',
+        };
+        const icon = (name, color = '#111827', width = 1.5) => `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="${color}" stroke-width="${width}" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${ICONS[name]}</svg>`;
+        const VIEW = {
+            product: {title: 'Product views', color: 'var(--product)', hex: '#7c3aed'},
+            portfolio: {title: 'Portfolio views', color: 'var(--portfolio)', hex: '#1d4ed8'},
+            links: {title: 'Links', color: 'var(--links)', hex: '#0f766e'},
+            evidence: {title: 'Evidence', color: 'var(--evidence)', hex: '#b45309'},
+            stress: {title: 'Stress test', color: 'var(--stress)', hex: '#be123c'},
+        };
+
+        /* active: 'home', 'links', 'evidence', 'stress' or a view id. Several views of one type share a menu. */
+        function nav(active) {
+            const link = (on, href, color, title) => `<a class="view${on ? ' active' : ''}" href="${esc(href)}" style="--c:${color}"><i></i>${esc(title)}</a>`;
+            const group = type => {
+                const list = viewsOf(type), color = VIEW[type].color;
+                const links = list.map(v => link(v.id === active, viewUrl(v.id), color, v.title)).join('');
+                const current = list.find(v => v.id === active);
+                return list.length < 2 ? links : `<details class="menu"><summary class="view${current ? ' active' : ''}" style="--c:${color}"><i></i>${esc(current ? current.title : VIEW[type].title)} <b>${list.length}</b></summary><div>${links}</div></details>`;
+            };
+            setText('nav', `<nav class="ua-nav" aria-label="Views"><a class="brand" href="${ROOT}index.html">${icon('unified')}<span>${esc(D.architecture.name)}</span></a>` +
+                `<a class="view${active === 'home' ? ' active' : ''}" href="${ROOT}index.html">Home</a><span class="sep"></span>` +
+                group('product') + group('portfolio') +
+                ['links', 'evidence', ...(D.stress.scenarios.length || D.stress.failures.length ? ['stress'] : [])].map(v => link(v === active, ROOT + v + '/index.html', VIEW[v].color, VIEW[v].title)).join('') +
+                '<span class="nav-extra" id="nav_extra"></span></nav>');
+            const menus = [...document.querySelectorAll('.ua-nav details')];
+            document.addEventListener('click', event => menus.forEach(m => { if (!m.contains(event.target)) m.open = false; }));
+        }
+        function hero({view, badge, title, subtitle, stats}) {
+            setText('hero', `<div class="hero-icon">${icon(view, VIEW[view] ? VIEW[view].hex : '#111827')}</div><div><span class="badge">${esc(badge)}</span>` +
+                `<h1>${esc(title)}</h1><p class="subtitle">${esc(subtitle)}</p>` +
+                `<div class="stats">${(stats || []).map(([v, l]) => `<span class="stat"><b>${esc(v)}</b> ${esc(l)}</span>`).join('')}</div></div>`);
+        }
+        function tabs(containerId, initial) {
+            const bar = document.getElementById(containerId);
+            const buttons = [...bar.querySelectorAll('button[data-tab]')];
+            function open(name, push = true) {
+                if (!buttons.some(b => b.dataset.tab === name)) name = buttons[0].dataset.tab;
+                buttons.forEach(b => {
+                    b.classList.toggle('on', b.dataset.tab === name);
+                    document.getElementById('panel_' + b.dataset.tab).hidden = b.dataset.tab !== name;
+                });
+                if (push) history.replaceState(null, '', '#' + name);
+                window.dispatchEvent(new CustomEvent('ua-tab', {detail: name}));
+            }
+            bar.addEventListener('click', event => { const b = event.target.closest('button[data-tab]'); if (b) open(b.dataset.tab); });
+            window.addEventListener('hashchange', () => open(location.hash.slice(1), false));
+            open(location.hash.slice(1) || initial, false);
+            return open;
+        }
+        const footer = () => setText('footer', `<div class="footer">${esc(D.architecture.disclaimer || '')}<br>${D.views.map(v => `${esc(v.title)}: ${esc(v.name)} (${v.type === 'product' ? 'Productscape' : 'ea-factory'})`).join(' · ')}. Built with unified-architecture-factory.</div>`);
+
+        return {D, ROOT, P, views, viewsOf, viewOf, supports, directProducts, several, esc, ofType, item, productItem, typeName, url, siteUrl, viewUrl, chip, pill, rating, sameAs, distinct, viewLinksOf, money, compact, observed,
+            setText, icon, VIEW, nav, hero, tabs, footer};
+    })();
+</script>
+
+<script>
+    const D = A.D, S = D.stress, chips = list => list.map(x => A.chip(x)).join(' ');
+    const risks = A.ofType('risk'), score = r => (r.props.likelihood || 0) * (r.props.impact || 0);
+    const portfolio = A.viewsOf('portfolio').length > 0;
+    const HEX = {product: A.VIEW.product.hex, portfolio: A.VIEW.portfolio.hex};
+    A.nav('stress');
+    A.hero({view: 'stress', badge: 'What if', title: 'Stress test',
+        subtitle: 'What happens when something breaks: from a scenario to the systems and people behind it, and from a failing system to the customers in front of it.',
+        stats: [[S.scenarios.length, 'scenarios'], [S.failures.length, 'possible failures'], [risks.length, 'risks'], [S.scenarios.filter(s => s.risks.length).length, 'scenarios linked to a risk']].filter(x => x[0])});
+    const step = (color, title, list, none, note = '') => `<div class="step" style="--c:${color}"><h4>${title} <b>${list.length || ''}</b></h4>${chips(list) || `<div class="none">${none}</div>`}${note ? `<p>${note}</p>` : ''}</div>`;
+    const riskRow = r => `<div class="row">${A.chip(r)} <b>${score(A.P[r])}</b>/25 ${A.pill('risk', A.P[r].props.status)}</div>`;
+    const find = (id, text) => { const q = document.getElementById(id).value.trim().toLowerCase(); return !q || text.toLowerCase().includes(q); };
+
+    // ---------- scenarios ----------
+    A.setText('scenario_note', 'Scenarios come from the product views and carry no probability: the question is what survives, not how likely it is.' +
+        (portfolio ? ' Everything below the bricks follows from the links.' : ''));
+    let current = S.scenarios.length ? S.scenarios[0].stressor : '';
+    function drawScenarios() {
+        const list = S.scenarios.filter(s => { const x = A.item(s.stressor); return find('sq', [x.name, x.group, A.viewOf(x.ref).title].join(' ')); });
+        A.setText('slist', list.map(s => {
+            const x = A.item(s.stressor);
+            return `<button data-ref="${A.esc(s.stressor)}" class="${s.stressor === current ? 'on' : ''}"><span>${A.esc(x.name)}<small>${A.esc([x.group, A.several('product') ? A.viewOf(x.ref).title : ''].filter(Boolean).join(' · '))}</small></span><b>${s.products.length} product${s.products.length === 1 ? '' : 's'}</b></button>`;
+        }).join('') || '<div class="empty-note">No scenarios.</div>');
+        const s = S.scenarios.find(x => x.stressor === current);
+        if (!s) return;
+        const x = A.item(current), others = A.sameAs(current);
+        A.setText('story', `<h2>${A.esc(x.name)}</h2>${A.chip(current, 'Open the scenario')} ${A.pill('stress', x.status)}${others.length ? ' <span class="small muted">also</span> ' + chips(others) : ''}` +
+            `<div class="facts">${[['How we notice', x.detection], ['What we do', x.response], ['What to keep in the design', x.residue]].filter(f => f[1]).map(([t, v]) => `<div class="card"><h4>${t}</h4><p>${A.esc(v)}</p></div>`).join('')}</div>` +
+            step(HEX.product, 'Customers', s.customers, 'none known') + step(HEX.product, 'Products', s.products, 'none') + step(HEX.product, 'Bricks hit', s.bricks, 'the scenario names no brick') +
+            (portfolio ? step(HEX.portfolio, 'Applications behind them', s.applications, 'no link from these bricks') + step(HEX.portfolio, 'Who owns those', s.owners, 'no owner') +
+                step(HEX.portfolio, 'Open work that changes them', s.workPackages, 'nothing planned', s.workPackages.length ? 'They change the same systems; whether they include this response is for their owners to say.' : '') +
+                `<div class="step" style="--c:${HEX.portfolio}"><h4>Risks</h4>${s.risks.map(riskRow).join('') || '<div class="none">no risk linked to this scenario</div>'}` +
+                (s.nearRisks.length ? `<p>On the same systems, perhaps the same event:</p>${s.nearRisks.map(riskRow).join('')}` : '') + '</div>' : ''));
+    }
+    document.getElementById('slist').addEventListener('click', event => { const b = event.target.closest('button'); if (b) { current = b.dataset.ref; drawScenarios(); } });
+    document.getElementById('sq').addEventListener('input', drawScenarios);
+    drawScenarios();
+
+    // ---------- failures ----------
+    const KINDS = {application: 'Applications', technology: 'Technologies', vendor: 'Vendors'};
+    let kind = 'application', failing = null;
+    A.setText('fkind', Object.entries(KINDS).filter(([k]) => S.failures.some(f => f.kind === k)).map(([k, label]) => `<button data-k="${k}" class="${k === kind ? 'on' : ''}">${label}</button>`).join(''));
+    const label = f => f.ref && A.several('portfolio') ? A.viewOf(f.ref).title : '';
+    function drawFailures() {
+        const list = S.failures.filter(f => f.kind === kind && find('fq', f.name + ' ' + label(f)) && (!document.getElementById('untested').checked || (!f.scenarios.length && !f.risks.length)));
+        if (!list.includes(failing)) failing = list[0];
+        A.setText('flist', list.map(f => `<button data-i="${S.failures.indexOf(f)}" class="${f === failing ? 'on' : ''}"><span>${A.esc(f.name)}<small>${A.esc([label(f), !f.scenarios.length && !f.risks.length ? 'no scenario or risk' : ''].filter(Boolean).join(' · '))}</small></span>` +
+            `<b>${[f.lost.length && f.lost.length + ' stop', f.hurt.length && f.hurt.length + ' lose a part'].filter(Boolean).join(' · ') || f.products.length + ' products'}</b></button>`).join('') || '<div class="empty-note">Nothing matches.</div>');
+        const f = failing;
+        const down = f ? f.applications.filter(a => a !== f.ref) : [];
+        A.setText('failure', !f ? '' : `<h2>${A.esc(f.name)} fails</h2>${f.ref ? A.chip(f.ref, 'Open its page') : ''}` + '<div style="height:12px"></div>' +
+            (down.length ? step(HEX.portfolio, f.kind === 'application' ? 'Goes down with it' : 'Applications that go down', down, '') : '') +
+            step('#dc2626', 'Bricks that stop', f.lost, 'none') + step('#d97706', 'Bricks that lose a part', f.hurt, 'none') +
+            step(HEX.product, 'Products affected', f.products, 'none') + step(HEX.product, 'Customers who notice', f.customers, 'none known') +
+            step('#be123c', 'Scenarios that reach these systems', f.scenarios, 'none: nobody has asked this question yet') +
+            `<div class="step" style="--c:#be123c"><h4>Risks</h4>${f.risks.map(riskRow).join('') || '<div class="none">none registered</div>'}</div>`);
+    }
+    document.getElementById('fkind').addEventListener('click', event => {
+        const b = event.target.closest('button'); if (!b) return;
+        kind = b.dataset.k;
+        document.querySelectorAll('#fkind button').forEach(x => x.classList.toggle('on', x === b));
+        drawFailures();
+    });
+    document.getElementById('flist').addEventListener('click', event => { const b = event.target.closest('button'); if (b) { failing = S.failures[b.dataset.i]; drawFailures(); } });
+    document.getElementById('fq').addEventListener('input', drawFailures);
+    document.getElementById('untested').addEventListener('change', drawFailures);
+    drawFailures();
+
+    // ---------- risks ----------
+    const none = '<span class="muted small">none</span>';
+    A.setText('risk_table', `<table class="data"><thead><tr><th>Risk</th><th class="num">Score</th><th>Status</th><th>Scenario</th><th>Scenarios on the same systems</th><th>Mitigated by</th></tr></thead><tbody>` +
+        risks.sort((a, b) => score(b) - score(a)).map(r => `<tr><td>${A.chip(r.ref)}<div class="small muted">${A.esc(r.props.mitigation || '')}</div></td><td class="num"><b>${score(r) || '?'}</b></td><td>${A.pill('risk', r.props.status)}</td>` +
+            `<td>${chips(S.scenarios.filter(s => s.risks.includes(r.ref)).map(s => s.stressor)) || none}</td><td>${chips(S.scenarios.filter(s => s.nearRisks.includes(r.ref)).map(s => s.stressor)) || none}</td><td>${chips(r.props.mitigatedByIds || []) || none}</td></tr>`).join('') + '</tbody></table>');
+
+    document.querySelector('[data-tab="failures"]').hidden = !S.failures.length;
+    document.querySelector('[data-tab="risks"]').hidden = !risks.length;
+    A.tabs('tabs', 'scenarios');
+    A.footer();
+</script>
+</body>
+</html>
