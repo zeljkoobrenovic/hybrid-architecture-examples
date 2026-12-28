@@ -19,6 +19,7 @@
         --stress: #be123c; --stress-soft: #fff1f2; --stress-line: #fecdd3;
     }
     * { box-sizing: border-box; }
+    html { scrollbar-gutter: stable; } /* the nav stays put between pages that scroll and pages that do not */
     body { margin: 0; background: var(--bg); color: var(--ink); font-family: Ubuntu, Optima, Segoe, 'Segoe UI', Candara, Calibri, Arial, sans-serif; }
     a { color: inherit; text-decoration: none; }
     button, input, select { font: inherit; color: inherit; }
@@ -34,7 +35,7 @@
     .ua-nav a.view { color: var(--muted); padding: 5px 11px; border-radius: 7px; display: inline-flex; align-items: center; gap: 6px; white-space: nowrap; }
     .ua-nav a.view i { width: 8px; height: 8px; border-radius: 50%; background: var(--c); display: inline-block; }
     .ua-nav a.view:hover { background: var(--surface); color: var(--ink); }
-    .ua-nav a.view.active { background: var(--highlight); color: var(--accent-ink); font-weight: 600; }
+    .ua-nav a.view.active { background: var(--highlight); color: var(--accent-ink); }
     .ua-nav .nav-extra { margin-left: auto; font-size: 12.5px; color: var(--muted); }
     .ua-nav .nav-extra a:hover { color: var(--ink); }
     .ua-nav details.menu { position: relative; }
@@ -44,7 +45,7 @@
     .ua-nav summary.view i { width: 8px; height: 8px; border-radius: 50%; background: var(--c); }
     .ua-nav summary.view b { font-weight: 500; font-size: 12px; }
     .ua-nav summary.view:hover { background: var(--surface); color: var(--ink); }
-    .ua-nav summary.view.active { background: var(--highlight); color: var(--accent-ink); font-weight: 600; }
+    .ua-nav summary.view.active { background: var(--highlight); color: var(--accent-ink); }
     .ua-nav .menu > div { position: absolute; z-index: 20; top: calc(100% + 4px); left: 0; min-width: 240px; max-height: 70vh; overflow: auto; padding: 6px; background: #fff;
         border: 1px solid var(--line); border-radius: 10px; box-shadow: var(--shadow-hover); }
     .ua-nav .menu > div a.view { display: flex; }
@@ -107,14 +108,17 @@
         /* Each view is a whole site of its own; this page keeps the shared
            nav on top and shows the site underneath. The hash holds the site page (#start/index.html). */
         html, body { height: 100%; }
+        html { scrollbar-gutter: auto; }
         body { display: flex; flex-direction: column; overflow: hidden; }
-        .frame-head { padding: 0 28px; background: var(--bg); flex: none; }
-        .frame-head .ua-nav { max-width: none; }
+        /* Same column as .page elsewhere, so the nav does not move; the padding stands in for their scrollbar. */
+        .frame-head { background: var(--bg); border-bottom: 1px solid var(--line); flex: none; padding-right: var(--scrollbar, 0px); }
+        .frame-head .page { padding-bottom: 0; }
+        .frame-head .ua-nav { border-bottom-color: transparent; }
         iframe.view-frame { flex: 1 1 auto; width: 100%; border: 0; display: block; background: #fff; }
     </style>
 </head>
 <body>
-<div class="frame-head"><div id="nav"></div></div>
+<div class="frame-head"><div class="page"><div id="nav"></div></div></div>
 <iframe class="view-frame" id="frame" title="View"></iframe>
 <script src="../../architecture.js"></script>
 <script>
@@ -197,7 +201,7 @@
                 const list = viewsOf(type), color = VIEW[type].color;
                 const links = list.map(v => link(v.id === active, viewUrl(v.id), color, v.title)).join('');
                 const current = list.find(v => v.id === active);
-                return list.length < 2 ? links : `<details class="menu"><summary class="view${current ? ' active' : ''}" style="--c:${color}"><i></i>${esc(current ? current.title : VIEW[type].title)} <b>${list.length}</b></summary><div>${links}</div></details>`;
+                return list.length < 2 ? links : `<details class="menu"><summary class="view${current ? ' active' : ''}" style="--c:${color}"><i></i>${esc(VIEW[type].title)} <b>${list.length}</b></summary><div>${links}</div></details>`;
             };
             setText('nav', `<nav class="ua-nav" aria-label="Views"><a class="brand" href="${ROOT}index.html">${icon('unified')}<span>${esc(D.architecture.name)}</span></a>` +
                 `<a class="view${active === 'home' ? ' active' : ''}" href="${ROOT}index.html">Home</a><span class="sep"></span>` +
@@ -239,6 +243,9 @@
 <script>
     const VIEW = 'creative';
     const D = A.D, frame = document.getElementById('frame');
+    const probe = document.body.appendChild(Object.assign(document.createElement('div'), {style: 'position:absolute;visibility:hidden;width:99px;overflow-y:scroll'}));
+    document.documentElement.style.setProperty('--scrollbar', probe.offsetWidth - probe.clientWidth + 'px');
+    probe.remove();
     A.nav(VIEW);
     const base = A.siteUrl(VIEW, '');
     const baseAbs = new URL(base, location.href).href;
@@ -248,7 +255,7 @@
     let current = null;
 
     function setExtra(href) {
-        A.setText('nav_extra', `<a href="${A.esc(href)}" target="_top" title="Leave the unified architecture and open this page on its own">Open on its own ↗</a>`);
+        A.setText('nav_extra', (A.several(A.views[VIEW].type) ? A.esc(A.views[VIEW].title) + ' · ' : '') + `<a href="${A.esc(href)}" target="_top" title="Leave the unified architecture and open this page on its own">Open on its own ↗</a>`);
     }
     function show(page) {
         page = safe(decodeURIComponent(page || ''));
