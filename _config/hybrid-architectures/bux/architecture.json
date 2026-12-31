@@ -1,6 +1,6 @@
 {
   "name": "BUX",
-  "title": "BUX and ABN AMRO unified architecture",
+  "title": "BUX and ABN AMRO hybrid architecture",
   "description": "A neobroker and the banking group that owns it: BUX as products (investors, tiers, plans and the bricks they are built from), BUX as a portfolio (capabilities, applications, standards), and the ABN AMRO group platforms BUX is moving onto. The three views have separate owners and plans; explicit links and evidence show where those plans collide.",
   "disclaimer": "Illustrative. All three views are independent models built from a few public facts and invention; the links are judgment calls; every evidence number (cost, commits, incidents, licences, head count) is synthetic. Nothing here describes BUX's or ABN AMRO's actual organisation, systems or plans.",
   "views": [

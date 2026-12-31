@@ -2,7 +2,7 @@
 """Generate SYNTHETIC evidence for the illustrative BUX architecture.
 
 Writes evidence files in the Productscape fragment format (plus `subjects` and fact
-`key`s) to _config/unified-architectures/bux/evidence/, reading the portfolio view's sources from
+`key`s) to _config/hybrid-architectures/bux/evidence/, reading the portfolio view's sources from
 ../ea-examples and the links from links.json. Everything here is invented: account
 names, costs, repositories, commit counts, incidents, licence counts and head counts are
 plausible numbers derived from the EA model with a fixed seed, plus a few deliberately
@@ -20,7 +20,7 @@ planted findings so the reconciliation view has something to show:
 - one cost seen from both sides: BUX's clearing recharge and the group's charge to BUX
 
 People data is aggregated to organization units; there are no individual records.
-Run from the unified-architecture-examples root: python3 tools/synthetic-evidence/generate_bux_evidence.py
+Run from the hybrid-architecture-examples root: python3 tools/synthetic-evidence/generate_bux_evidence.py
 """
 import datetime
 import json
@@ -30,7 +30,7 @@ import random
 ROOT = Path(__file__).resolve().parents[2]
 ARCH = ROOT.parent / 'ea-examples/_config/architectures/financial-services/bux'  # the portfolio view's sources
 GROUP_ARCH = ARCH.parent / 'abn-amro-group'  # the group portfolio view's sources
-ARCHITECTURE = ROOT / '_config/unified-architectures/bux'
+ARCHITECTURE = ROOT / '_config/hybrid-architectures/bux'
 OUT = ARCHITECTURE / 'evidence'
 GENERATED_AT = '2026-12-15T06:00:00Z'
 TODAY = datetime.date(2026, 12, 15)
