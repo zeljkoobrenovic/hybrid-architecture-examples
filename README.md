@@ -26,9 +26,9 @@ workspace/
 ```
 
 ```sh
-python3 unified.py list
-python3 unified.py validate --all --strict
-python3 unified.py build --all
+python3 hybrid.py list
+python3 hybrid.py validate --all --strict
+python3 hybrid.py build --all
 python3 -m http.server 8000 --directory ..
 ```
 
